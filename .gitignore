@@ -1,0 +1,9 @@
+# 系统文件
+.DS_Store
+
+# WordPress 个人作业3 安装目录（不纳入团队代码仓库，避免提交 wp-config.php 密码与 34MB 核心文件）
+个人作业3-WordPress/
+
+# 临时文件
+*.log
+*.tmp

@@ -8,6 +8,25 @@
  * 说明  : 解析 URL，将请求分发到对应的控制器与方法（MVC 中的调度层）
  */
 
+/**
+ * 注册自动加载器：按类名在 core / controllers / models 目录中查找对应文件
+ * 这样无需手动 require 每个类，框架自动按需加载
+ */
+spl_autoload_register(function ($class) {
+    $dirs = [
+        APP_ROOT . '/app/core/',
+        APP_ROOT . '/app/controllers/',
+        APP_ROOT . '/app/models/',
+    ];
+    foreach ($dirs as $dir) {
+        $file = $dir . $class . '.php';
+        if (file_exists($file)) {
+            require_once $file;
+            return;
+        }
+    }
+});
+
 class App
 {
     /** 默认控制器 */

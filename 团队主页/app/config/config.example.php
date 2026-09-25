@@ -19,7 +19,7 @@ return [
         'host'     => '127.0.0.1',
         'port'     => 3306,
         'username' => 'root',
-        'password' => '12345678',        // 本机 MySQL root 密码
+        'password' => '你的MySQL密码',        // 本机 MySQL root 密码
         'database' => 'yilu_team',       // 团队项目数据库名
         'charset'  => 'utf8mb4',
     ],
