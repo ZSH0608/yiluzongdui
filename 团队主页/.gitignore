@@ -1,0 +1,20 @@
+# 一路纵队团队主页 —— Git 忽略规则
+# 临时/日志/系统文件
+.DS_Store
+*.log
+*.tmp
+
+# 数据库配置（含本机密码，不提交；团队使用 config.example.php 模板）
+/app/config/config.php
+
+# 用户上传的文件
+/public/assets/uploads/*
+!/public/assets/uploads/.gitkeep
+
+# WordPress（个人作业3若建在本目录下）
+/wordpress/
+/wp-content/uploads/
+
+# 依赖与缓存
+/vendor/
+node_modules/

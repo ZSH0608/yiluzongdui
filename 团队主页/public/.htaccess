@@ -1,0 +1,11 @@
+# 文件名: .htaccess
+# 功能  : Apache 伪静态规则（可选），将路径重写到入口文件
+# 团队  : 一路纵队
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # 已存在的文件或目录直接访问，不重写
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php/$1 [QSA,L]
+</IfModule>

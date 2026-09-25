@@ -1,0 +1,29 @@
+/* ============================================================
+   文件名 : style.css
+   功能   : 前台基础样式
+   团队   : 一路纵队
+   日期   : 2026-09-25
+   ============================================================ */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background: #f5f6fa;
+}
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+.site-header { background: #0b3d2e; color: #fff; padding: 16px 0; }
+.site-header .container { display: flex; justify-content: space-between; align-items: center; }
+.site-header h1 a { color: #fff; text-decoration: none; font-size: 22px; }
+.site-header nav a { color: #cfe8dc; text-decoration: none; margin-left: 18px; }
+.site-header nav a:hover { color: #fff; }
+
+.site-main { min-height: 60vh; padding: 32px 0; }
+.site-main .hero { text-align: center; padding: 60px 0; }
+.site-main .hero h2 { font-size: 30px; color: #0b3d2e; margin-bottom: 12px; }
+
+.site-footer { background: #222; color: #999; text-align: center; padding: 16px 0; font-size: 13px; }
