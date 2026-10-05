@@ -11,6 +11,9 @@
 // 定义项目根目录（供后续 include 使用）
 define('APP_ROOT', dirname(__DIR__));
 
+// 开启会话（后台登录、留言等使用）
+session_start();
+
 // 加载框架核心类
 require_once APP_ROOT . '/app/core/App.php';
 

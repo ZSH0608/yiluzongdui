@@ -56,6 +56,12 @@ class App
         if (isset($_GET['a'])) {
             $this->action = strtolower($_GET['a']);
         }
+        // 收集查询字符串中的其它参数（如 id、page）作为控制器方法参数
+        foreach ($_GET as $key => $value) {
+            if ($key !== 'c' && $key !== 'a') {
+                $this->params[] = $value;
+            }
+        }
 
         // 方式二：PATH_INFO 路由（若服务器已开启 rewrite 或使用 php -S）
         if (isset($_SERVER['PATH_INFO']) && $_SERVER['PATH_INFO'] !== '' && $_SERVER['PATH_INFO'] !== '/') {

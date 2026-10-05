@@ -27,18 +27,34 @@ class View
     }
 
     /**
-     * 生成分页 HTML（简单版）
-     * @param int $total    总记录数
-     * @param int $pageSize 每页条数
-     * @param int $page     当前页
+     * 生成控制器/方法路由链接
+     * @param string $controller 控制器名（小写，如 nation）
+     * @param string $action     方法名（如 index）
+     * @param array  $params     额外参数
      */
-    public static function pagination($total, $pageSize, $page)
+    public static function url($controller, $action, $params = [])
+    {
+        $query = http_build_query(array_merge(['c' => $controller, 'a' => $action], $params));
+        return 'index.php?' . $query;
+    }
+
+    /**
+     * 生成分页 HTML（Bootstrap 5 风格，保留 c/a 参数）
+     * @param int    $total    总记录数
+     * @param int    $pageSize 每页条数
+     * @param int    $page     当前页
+     * @param string $baseUrl  分页链接前缀（含 ?c=&a=）
+     */
+    public static function pagination($total, $pageSize, $page, $baseUrl = 'index.php')
     {
         $totalPages = max(1, (int)ceil($total / $pageSize));
-        $html = '<nav><ul class="pagination">';
+        if ($totalPages <= 1) {
+            return '';
+        }
+        $html = '<nav aria-label="分页"><ul class="pagination">';
         for ($i = 1; $i <= $totalPages; $i++) {
-            $active = $i == $page ? ' class="active"' : '';
-            $html .= "<li{$active}><a href=\"?page={$i}\">{$i}</a></li>";
+            $active = $i == $page ? ' active' : '';
+            $html .= '<li class="page-item' . $active . '"><a class="page-link" href="' . $baseUrl . '&page=' . $i . '">' . $i . '</a></li>';
         }
         $html .= '</ul></nav>';
         return $html;

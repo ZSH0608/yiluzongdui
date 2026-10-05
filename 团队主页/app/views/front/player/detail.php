@@ -1,0 +1,32 @@
+<?php
+/**
+ * 文件名: detail.php
+ * 功能  : 球员详情视图（头像 + 中文名 + 球衣号 + 中文俱乐部）
+ * 团队  : 一路纵队
+ * 日期  : 2026-10-04
+ */
+?>
+<div class="container">
+    <div class="card-custom">
+        <div class="row align-items-center">
+            <div class="col-md-3 text-center">
+                <img src="<?php echo View::asset('uploads/avatars/' . $player['id'] . '.svg'); ?>" onerror="this.onerror=null;this.src='<?php echo View::asset('uploads/avatars/default.svg'); ?>';" class="player-avatar-lg" alt="">
+            </div>
+            <div class="col-md-9">
+                <h2 class="mb-1"><?php echo Translate::player($player['name']); ?></h2>
+                <?php if ($player['name'] !== Translate::player($player['name'])): ?>
+                    <div class="text-muted small mb-2"><?php echo View::e($player['name']); ?></div>
+                <?php endif; ?>
+                <table class="table">
+                    <tr><th style="width:140px;">所属球队</th><td><a href="<?php echo View::url('nation', 'detail', ['id' => $nation['id']]); ?>"><?php echo View::e($nation['name_cn']); ?></a></td></tr>
+                    <tr><th>球衣号码</th><td><?php echo View::e($player['number'] ?: '—'); ?> 号</td></tr>
+                    <tr><th>位置</th><td><?php echo View::e($player['position']); ?></td></tr>
+                    <tr><th>所属俱乐部</th><td><?php echo Translate::club($player['club']); ?></td></tr>
+                    <tr><th>年龄 / 身高</th><td><?php echo $player['age'] !== null ? (int)$player['age'] . ' 岁' : '—'; ?> / <?php echo View::e($player['height'] ?: '—'); ?> cm</td></tr>
+                    <tr><th>市场身价</th><td><?php echo $player['market_value'] !== null ? number_format((float)$player['market_value'], 0) . ' 万欧元' : '—'; ?></td></tr>
+                </table>
+            </div>
+        </div>
+    </div>
+    <button class="btn btn-outline-secondary mt-3" onclick="history.back()">← 返回</button>
+</div>

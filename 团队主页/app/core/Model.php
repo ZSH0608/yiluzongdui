@@ -60,7 +60,7 @@ class Model
     /**
      * 插入数据，返回自增主键
      */
-    protected function insert(array $data)
+    public function insert(array $data)
     {
         $fields = array_keys($data);
         $placeholders = array_fill(0, count($fields), '?');
@@ -89,9 +89,18 @@ class Model
     }
 
     /**
+     * 统计记录数
+     */
+    public function count($where = '1=1', $params = [])
+    {
+        $row = $this->queryOne("SELECT COUNT(*) AS c FROM `{$this->table}` WHERE {$where}", $params);
+        return (int)$row['c'];
+    }
+
+    /**
      * 更新记录
      */
-    protected function update(array $data, $where, $params = [])
+    public function update(array $data, $where, $params = [])
     {
         $sets = [];
         foreach ($data as $k => $v) {
@@ -104,7 +113,7 @@ class Model
     /**
      * 删除记录
      */
-    protected function delete($where, $params = [])
+    public function delete($where, $params = [])
     {
         return $this->execute("DELETE FROM `{$this->table}` WHERE {$where}", $params);
     }
