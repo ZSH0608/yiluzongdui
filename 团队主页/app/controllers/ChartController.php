@@ -17,7 +17,25 @@ class ChartController extends Controller
         $this->render('front/chart/screen', [
             'title'      => '数据大屏',
             'topNations' => array_slice($topNations, 0, 8),
+            'analysisFilters' => (new MatchAnalysisModel())->filters(),
         ]);
+    }
+
+    /** 两张图共用比赛范围：只统计已结束比赛，小组筛选只命中小组赛。 */
+    public function analysis()
+    {
+        $stage = $_GET['stage'] ?? '';
+        $group = $_GET['group'] ?? '0';
+        if (!is_string($stage) || !is_string($group) || !ctype_digit($group) || strlen($stage) > 30) {
+            http_response_code(400);
+            $this->json(['code' => 1, 'message' => '筛选参数无效']);
+        }
+        try {
+            $this->json(['code' => 0, 'data' => (new MatchAnalysisModel())->summarize($stage, (int)$group)]);
+        } catch (Throwable $e) {
+            http_response_code(500);
+            $this->json(['code' => 1, 'message' => '暂时无法读取比赛统计，请稍后重试']);
+        }
     }
 
     /** 小组积分榜（横向条形图） */
@@ -155,6 +173,9 @@ class ChartController extends Controller
             $raw[$id] = ['fifa' => $fifaScore, 'winRate' => $winRate, 'goalsPer' => $goalsPer, 'market' => $market];
         }
 
+        if (!$marketVals) {
+            $this->json(['code' => 0, 'data' => ['indicator' => [], 'series' => []]]);
+        }
         $maxM = max($marketVals);
         $minM = min($marketVals);
         $rangeM = ($maxM - $minM) ?: 1;

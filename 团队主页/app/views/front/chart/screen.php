@@ -8,10 +8,12 @@
 ?>
 <div class="container-fluid px-4">
     <h2 class="page-title">📊 世界杯数据大屏</h2>
+    <?php include __DIR__ . '/analysis.php'; ?>
+    <h3 class="section-title">更多赛事视角</h3>
 
     <div class="row g-3">
         <div class="col-12 col-lg-6">
-            <div class="chart-box"><h5>🏆 球队实力雷达图（FIFA排名/胜率/场均进球/身价）</h5><div id="chartRadar" class="chart"></div></div>
+            <div class="chart-box"><h5>🏆 球队指标雷达图</h5><p class="analysis-note">胜率和场均进球来自小组赛；排名、身价为转换得分，不能视为综合实力排名。此处及以下图表不随上方筛选变化。</p><div id="chartRadar" class="chart"></div></div>
         </div>
         <div class="col-12 col-lg-6">
             <div class="chart-box"><h5>⚽ 射手榜 TOP10</h5><div id="chartGoal" class="chart"></div></div>
@@ -37,12 +39,16 @@
 <script>
 document.addEventListener('DOMContentLoaded', function () {
     function render(elId, url, optionFn) {
-        fetch(url).then(function (r) { return r.json(); }).then(function (res) {
-            if (res.code !== 0) { return; }
-            var chart = echarts.init(document.getElementById(elId));
+        var el = document.getElementById(elId);
+        el.textContent = '正在读取数据…';
+        fetch(url).then(function (r) { if (!r.ok) { throw new Error('HTTP'); } return r.json(); }).then(function (res) {
+            if (res.code !== 0) { throw new Error('API'); }
+            if (!res.data || !res.data.series || !res.data.series.length) { el.textContent = '暂无数据'; return; }
+            el.textContent = '';
+            var chart = echarts.init(el);
             chart.setOption(optionFn(res.data));
             window.addEventListener('resize', function () { chart.resize(); });
-        });
+        }).catch(function () { el.textContent = '数据暂不可用，请刷新重试'; });
     }
 
     // 雷达图

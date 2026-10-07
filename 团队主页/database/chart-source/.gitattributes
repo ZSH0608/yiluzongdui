@@ -1,0 +1,2 @@
+# Preserve upstream CSV bytes for the recorded SHA-256 on Windows and Unix.
+*.csv -text

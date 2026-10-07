@@ -21,7 +21,7 @@
                     <td><?php echo [1 => '🥇', 2 => '🥈', 3 => '🥉'][$rank] ?? $rank; ?></td>
                     <td>
                         <a class="text-dark" href="<?php echo View::url('player', 'detail', ['id' => $s['player_id']]); ?>">
-                            <img src="<?php echo View::asset('uploads/avatars/' . $s['player_id'] . '.svg'); ?>" onerror="this.onerror=null;this.src='<?php echo View::asset('uploads/avatars/default.svg'); ?>';" class="player-avatar-sm" alt="">
+                            <img src="<?php echo View::playerAvatar($s['player_id']); ?>" onerror="this.onerror=null;this.src='<?php echo View::asset('images/player-placeholder.svg'); ?>';" class="player-avatar-sm" alt="">
                             <?php echo Translate::player($s['player_name']); ?>
                         </a>
                     </td>

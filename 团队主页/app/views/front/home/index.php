@@ -8,10 +8,13 @@
 ?>
 <div class="container-fluid px-0">
     <section class="hero-video-wrap">
-        <video autoplay muted loop playsinline class="hero-video-bg">
+        <?php if (is_file(APP_ROOT . '/public/assets/uploads/videos/hero.mp4')): ?>
+        <video autoplay muted loop playsinline preload="metadata" poster="<?php echo View::asset('images/football-hero.svg'); ?>" class="hero-video-bg" aria-hidden="true">
             <source src="<?php echo View::asset('uploads/videos/hero.mp4'); ?>" type="video/mp4">
         </video>
+        <?php endif; ?>
         <div class="hero-video-overlay">
+            <div class="hero-eyebrow">一路纵队 · 世界杯数据与故事</div>
             <h1><?php echo View::e($team['team_name']); ?></h1>
             <div class="slogan"><?php echo View::e($team['slogan']); ?></div>
             <a class="btn btn-warning btn-lg fw-bold" href="<?php echo View::url('chart', 'screen'); ?>">📊 进入数据大屏</a>
@@ -28,9 +31,9 @@
     </div>
 
     <h3 class="section-title">👥 团队成员</h3>
-    <div class="row g-3 mb-4">
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3 mb-4">
         <?php foreach ($members as $m): ?>
-            <div class="col-6 col-md-2">
+            <div class="col">
                 <div class="card-custom text-center">
                     <div class="avatar-circle"><?php echo mb_substr(View::e($m['name']), 0, 1); ?></div>
                     <div class="fw-bold"><?php echo View::e($m['name']); ?></div>

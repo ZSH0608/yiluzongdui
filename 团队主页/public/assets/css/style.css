@@ -33,6 +33,8 @@ body.is-home .site-navbar { position: absolute; top: 0; left: 0; right: 0; z-ind
 body.is-home .site-navbar .navbar-brand { color: #fff; }
 body.is-home .site-navbar .nav-link { color: rgba(255,255,255,.92); }
 body.is-home .site-navbar .nav-link:hover, body.is-home .site-navbar .nav-link.active { color: #fff; }
+body.is-home .navbar-toggler { border-color: rgba(255,255,255,.6); color: #fff; }
+body.is-home .navbar-toggler-icon { filter: invert(1); }
 body.is-home .site-main { padding-top: 0; }
 
 /* Logo 小动画（一路纵队：一人领队、几人跟随，单列行进） */
@@ -94,6 +96,21 @@ body.is-home .site-main { padding-top: 0; }
 .chart { width: 100%; height: 360px; }
 .chart-sm { width: 100%; height: 300px; }
 
+/* Match insights: inherited green theme; chart axes always begin at zero. */
+.match-analysis { border-top: 3px solid var(--primary); padding-top: 22px; }
+.analysis-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 20px; flex-wrap: wrap; }
+.analysis-heading h3 { color: #173e32; font-weight: 750; }
+.analysis-kicker { color: #47735f; letter-spacing: .12em; font-size: .76rem; margin-bottom: 8px; }
+.analysis-filters { display: flex; align-items: end; gap: 12px; flex-wrap: wrap; }
+.analysis-filters label { font-size: .8rem; color: #56655e; min-width: 112px; }
+.analysis-filters select { margin-top: 6px; }
+.analysis-status { padding: 12px 16px; background: #e8f1eb; border-radius: 8px; color: #244d3e; font-size: .88rem; }
+.analysis-number { color: #47735f; display: block; font-size: .8rem; font-weight: 700; margin-bottom: 6px; }
+.analysis-note { color: #63716a; font-size: .83rem; line-height: 1.7; }
+.analysis-chart { height: 390px; width: 100%; color: #63716a; }
+.analysis-details { margin-top: 16px; padding: 16px; border: 1px solid #d8e1dc; border-radius: 10px; background: #fff; }
+.analysis-details summary { cursor: pointer; font-weight: 600; color: #244d3e; }
+
 /* 分页 */
 .pagination .page-link { color: var(--primary); }
 .pagination .active .page-link { background: var(--primary); border-color: var(--primary); color: #fff; }
@@ -120,7 +137,8 @@ body.is-home .site-main { padding-top: 0; }
 .login-card h2 { color: var(--primary); text-align: center; margin-bottom: 24px; }
 
 /* ---------- 视频 Hero ---------- */
-.hero-video-wrap { position: relative; height: 70vh; min-height: 460px; overflow: hidden; margin-bottom: 32px; }
+.hero-video-wrap { position: relative; height: 70vh; min-height: 460px; overflow: hidden; margin-bottom: 32px; background: #0b3d2e url('../images/football-hero.svg') center / cover no-repeat; }
+.hero-eyebrow { font-size: .85rem; letter-spacing: .22em; margin-bottom: 22px; color: #d3e6d8; }
 .hero-video-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero-video-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 24px; background: rgba(11, 61, 46, .35); color: #fff; }
 .hero-video-overlay h1 { font-family: Avenir, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 3.5rem; letter-spacing: 2px; margin-bottom: 10px; text-shadow: 0 2px 12px rgba(0,0,0,.55); }
@@ -157,7 +175,16 @@ body.is-home .site-main { padding-top: 0; }
 
 /* ---------- 响应式 ---------- */
 @media (max-width: 768px) {
+    .hero-video-wrap { height: 580px; min-height: 0; }
+    .hero-video-overlay h1 { font-size: 2.7rem; }
+    .hero-video-overlay .slogan { font-size: 1.1rem; max-width: 22em; }
+    body.is-home .navbar-collapse { background: #0b3d2e; border-radius: 12px; padding: 12px 18px; }
     .hero { padding: 36px 20px; }
     .hero h1 { font-size: 1.8rem; }
     .admin-sidebar { width: 160px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .logo-anim .lf { animation: none; }
+    .hero-video-bg { display: none; }
 }

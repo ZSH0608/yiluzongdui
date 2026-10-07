@@ -1,0 +1,1781 @@
+{
+  "source": {
+    "repository": "https://github.com/mominullptr/FIFA-World-Cup-2026-Dataset",
+    "revision": "2f61805ec8ac58e52882e8f0e2413a5cfa7f4d61",
+    "label": "项目引用的第三方赛事数据集快照；非实时官方接口",
+    "sha256": {
+      "matches.csv": "83d167fa78d6683b863d3e34ebe89731a4f9ccce8ba746277380f9ac0c5edd63",
+      "match_team_stats.csv": "9d2b99767cff0d38cd6329ca706110b4002928778862d109e6bd49f8766f0dfb"
+    }
+  },
+  "matches": {
+    "1": {
+      "date": "2026-06-11",
+      "home": 1,
+      "away": 2,
+      "home_score": 2,
+      "away_score": 0,
+      "teams": {
+        "1": {
+          "shots": 16,
+          "on_target": 4
+        },
+        "2": {
+          "shots": 3,
+          "on_target": 2
+        }
+      }
+    },
+    "2": {
+      "date": "2026-06-11",
+      "home": 3,
+      "away": 4,
+      "home_score": 2,
+      "away_score": 1,
+      "teams": {
+        "3": {
+          "shots": 12,
+          "on_target": 5
+        },
+        "4": {
+          "shots": 10,
+          "on_target": 3
+        }
+      }
+    },
+    "3": {
+      "date": "2026-06-12",
+      "home": 5,
+      "away": 6,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "5": {
+          "shots": 13,
+          "on_target": 4
+        },
+        "6": {
+          "shots": 8,
+          "on_target": 3
+        }
+      }
+    },
+    "4": {
+      "date": "2026-06-12",
+      "home": 13,
+      "away": 14,
+      "home_score": 4,
+      "away_score": 1,
+      "teams": {
+        "13": {
+          "shots": 16,
+          "on_target": 6
+        },
+        "14": {
+          "shots": 9,
+          "on_target": 1
+        }
+      }
+    },
+    "5": {
+      "date": "2026-06-13",
+      "home": 7,
+      "away": 8,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "7": {
+          "shots": 6,
+          "on_target": 3
+        },
+        "8": {
+          "shots": 26,
+          "on_target": 7
+        }
+      }
+    },
+    "6": {
+      "date": "2026-06-13",
+      "home": 9,
+      "away": 10,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "9": {
+          "shots": 12,
+          "on_target": 5
+        },
+        "10": {
+          "shots": 14,
+          "on_target": 3
+        }
+      }
+    },
+    "7": {
+      "date": "2026-06-13",
+      "home": 11,
+      "away": 12,
+      "home_score": 0,
+      "away_score": 1,
+      "teams": {
+        "11": {
+          "shots": 14,
+          "on_target": 1
+        },
+        "12": {
+          "shots": 12,
+          "on_target": 3
+        }
+      }
+    },
+    "8": {
+      "date": "2026-06-13",
+      "home": 15,
+      "away": 16,
+      "home_score": 2,
+      "away_score": 0,
+      "teams": {
+        "15": {
+          "shots": 9,
+          "on_target": 4
+        },
+        "16": {
+          "shots": 30,
+          "on_target": 7
+        }
+      }
+    },
+    "9": {
+      "date": "2026-06-14",
+      "home": 17,
+      "away": 18,
+      "home_score": 7,
+      "away_score": 1,
+      "teams": {
+        "17": {
+          "shots": 25,
+          "on_target": 12
+        },
+        "18": {
+          "shots": 8,
+          "on_target": 1
+        }
+      }
+    },
+    "10": {
+      "date": "2026-06-14",
+      "home": 21,
+      "away": 22,
+      "home_score": 2,
+      "away_score": 2,
+      "teams": {
+        "21": {
+          "shots": 10,
+          "on_target": 5
+        },
+        "22": {
+          "shots": 9,
+          "on_target": 5
+        }
+      }
+    },
+    "11": {
+      "date": "2026-06-14",
+      "home": 19,
+      "away": 20,
+      "home_score": 1,
+      "away_score": 0,
+      "teams": {
+        "19": {
+          "shots": 15,
+          "on_target": 4
+        },
+        "20": {
+          "shots": 12,
+          "on_target": 1
+        }
+      }
+    },
+    "12": {
+      "date": "2026-06-14",
+      "home": 23,
+      "away": 24,
+      "home_score": 5,
+      "away_score": 1,
+      "teams": {
+        "23": {
+          "shots": 13,
+          "on_target": 7
+        },
+        "24": {
+          "shots": 6,
+          "on_target": 2
+        }
+      }
+    },
+    "13": {
+      "date": "2026-06-15",
+      "home": 29,
+      "away": 30,
+      "home_score": 0,
+      "away_score": 0,
+      "teams": {
+        "29": {
+          "shots": 23,
+          "on_target": 8
+        },
+        "30": {
+          "shots": 6,
+          "on_target": 1
+        }
+      }
+    },
+    "14": {
+      "date": "2026-06-15",
+      "home": 25,
+      "away": 26,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "25": {
+          "shots": 15,
+          "on_target": 3
+        },
+        "26": {
+          "shots": 14,
+          "on_target": 3
+        }
+      }
+    },
+    "15": {
+      "date": "2026-06-15",
+      "home": 31,
+      "away": 32,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "31": {
+          "shots": 7,
+          "on_target": 3
+        },
+        "32": {
+          "shots": 27,
+          "on_target": 10
+        }
+      }
+    },
+    "16": {
+      "date": "2026-06-15",
+      "home": 27,
+      "away": 28,
+      "home_score": 2,
+      "away_score": 2,
+      "teams": {
+        "27": {
+          "shots": 17,
+          "on_target": 4
+        },
+        "28": {
+          "shots": 14,
+          "on_target": 8
+        }
+      }
+    },
+    "17": {
+      "date": "2026-06-16",
+      "home": 33,
+      "away": 34,
+      "home_score": 3,
+      "away_score": 1,
+      "teams": {
+        "33": {
+          "shots": 11,
+          "on_target": 8
+        },
+        "34": {
+          "shots": 6,
+          "on_target": 2
+        }
+      }
+    },
+    "18": {
+      "date": "2026-06-16",
+      "home": 35,
+      "away": 36,
+      "home_score": 1,
+      "away_score": 4,
+      "teams": {
+        "35": {
+          "shots": 11,
+          "on_target": 1
+        },
+        "36": {
+          "shots": 11,
+          "on_target": 5
+        }
+      }
+    },
+    "19": {
+      "date": "2026-06-16",
+      "home": 37,
+      "away": 38,
+      "home_score": 3,
+      "away_score": 0,
+      "teams": {
+        "37": {
+          "shots": 10,
+          "on_target": 6
+        },
+        "38": {
+          "shots": 7,
+          "on_target": 1
+        }
+      }
+    },
+    "20": {
+      "date": "2026-06-16",
+      "home": 39,
+      "away": 40,
+      "home_score": 3,
+      "away_score": 1,
+      "teams": {
+        "39": {
+          "shots": 10,
+          "on_target": 4
+        },
+        "40": {
+          "shots": 11,
+          "on_target": 3
+        }
+      }
+    },
+    "21": {
+      "date": "2026-06-17",
+      "home": 41,
+      "away": 42,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "41": {
+          "shots": 7,
+          "on_target": 1
+        },
+        "42": {
+          "shots": 8,
+          "on_target": 2
+        }
+      }
+    },
+    "22": {
+      "date": "2026-06-17",
+      "home": 45,
+      "away": 46,
+      "home_score": 4,
+      "away_score": 2,
+      "teams": {
+        "45": {
+          "shots": 22,
+          "on_target": 11
+        },
+        "46": {
+          "shots": 10,
+          "on_target": 5
+        }
+      }
+    },
+    "23": {
+      "date": "2026-06-17",
+      "home": 47,
+      "away": 48,
+      "home_score": 1,
+      "away_score": 0,
+      "teams": {
+        "47": {
+          "shots": 7,
+          "on_target": 2
+        },
+        "48": {
+          "shots": 11,
+          "on_target": 4
+        }
+      }
+    },
+    "24": {
+      "date": "2026-06-17",
+      "home": 43,
+      "away": 44,
+      "home_score": 1,
+      "away_score": 3,
+      "teams": {
+        "43": {
+          "shots": 8,
+          "on_target": 2
+        },
+        "44": {
+          "shots": 15,
+          "on_target": 4
+        }
+      }
+    },
+    "25": {
+      "date": "2026-06-18",
+      "home": 1,
+      "away": 3,
+      "home_score": 1,
+      "away_score": 0,
+      "teams": {
+        "1": {
+          "shots": 8,
+          "on_target": 4
+        },
+        "3": {
+          "shots": 9,
+          "on_target": 2
+        }
+      }
+    },
+    "26": {
+      "date": "2026-06-18",
+      "home": 4,
+      "away": 2,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "4": {
+          "shots": 14,
+          "on_target": 3
+        },
+        "2": {
+          "shots": 17,
+          "on_target": 4
+        }
+      }
+    },
+    "27": {
+      "date": "2026-06-18",
+      "home": 5,
+      "away": 7,
+      "home_score": 6,
+      "away_score": 0,
+      "teams": {
+        "5": {
+          "shots": 33,
+          "on_target": 11
+        },
+        "7": {
+          "shots": 2,
+          "on_target": 0
+        }
+      }
+    },
+    "28": {
+      "date": "2026-06-18",
+      "home": 8,
+      "away": 6,
+      "home_score": 4,
+      "away_score": 1,
+      "teams": {
+        "8": {
+          "shots": 13,
+          "on_target": 7
+        },
+        "6": {
+          "shots": 5,
+          "on_target": 3
+        }
+      }
+    },
+    "29": {
+      "date": "2026-06-19",
+      "home": 9,
+      "away": 11,
+      "home_score": 3,
+      "away_score": 0,
+      "teams": {
+        "9": {
+          "shots": 14,
+          "on_target": 6
+        },
+        "11": {
+          "shots": 4,
+          "on_target": 0
+        }
+      }
+    },
+    "30": {
+      "date": "2026-06-19",
+      "home": 12,
+      "away": 10,
+      "home_score": 0,
+      "away_score": 1,
+      "teams": {
+        "12": {
+          "shots": 6,
+          "on_target": 0
+        },
+        "10": {
+          "shots": 12,
+          "on_target": 4
+        }
+      }
+    },
+    "31": {
+      "date": "2026-06-19",
+      "home": 13,
+      "away": 15,
+      "home_score": 2,
+      "away_score": 0,
+      "teams": {
+        "13": {
+          "shots": 10,
+          "on_target": 2
+        },
+        "15": {
+          "shots": 5,
+          "on_target": 2
+        }
+      }
+    },
+    "32": {
+      "date": "2026-06-19",
+      "home": 16,
+      "away": 14,
+      "home_score": 0,
+      "away_score": 1,
+      "teams": {
+        "16": {
+          "shots": 32,
+          "on_target": 5
+        },
+        "14": {
+          "shots": 7,
+          "on_target": 2
+        }
+      }
+    },
+    "33": {
+      "date": "2026-06-20",
+      "home": 17,
+      "away": 19,
+      "home_score": 2,
+      "away_score": 1,
+      "teams": {
+        "17": {
+          "shots": 16,
+          "on_target": 8
+        },
+        "19": {
+          "shots": 9,
+          "on_target": 3
+        }
+      }
+    },
+    "34": {
+      "date": "2026-06-20",
+      "home": 20,
+      "away": 18,
+      "home_score": 0,
+      "away_score": 0,
+      "teams": {
+        "20": {
+          "shots": 28,
+          "on_target": 15
+        },
+        "18": {
+          "shots": 5,
+          "on_target": 1
+        }
+      }
+    },
+    "35": {
+      "date": "2026-06-20",
+      "home": 21,
+      "away": 23,
+      "home_score": 5,
+      "away_score": 1,
+      "teams": {
+        "21": {
+          "shots": 10,
+          "on_target": 7
+        },
+        "23": {
+          "shots": 16,
+          "on_target": 8
+        }
+      }
+    },
+    "36": {
+      "date": "2026-06-20",
+      "home": 24,
+      "away": 22,
+      "home_score": 0,
+      "away_score": 4,
+      "teams": {
+        "24": {
+          "shots": 3,
+          "on_target": 1
+        },
+        "22": {
+          "shots": 14,
+          "on_target": 5
+        }
+      }
+    },
+    "37": {
+      "date": "2026-06-21",
+      "home": 25,
+      "away": 27,
+      "home_score": 0,
+      "away_score": 0,
+      "teams": {
+        "25": {
+          "shots": 23,
+          "on_target": 8
+        },
+        "27": {
+          "shots": 7,
+          "on_target": 2
+        }
+      }
+    },
+    "38": {
+      "date": "2026-06-21",
+      "home": 28,
+      "away": 26,
+      "home_score": 1,
+      "away_score": 3,
+      "teams": {
+        "28": {
+          "shots": 11,
+          "on_target": 3
+        },
+        "26": {
+          "shots": 19,
+          "on_target": 7
+        }
+      }
+    },
+    "39": {
+      "date": "2026-06-21",
+      "home": 29,
+      "away": 31,
+      "home_score": 4,
+      "away_score": 0,
+      "teams": {
+        "29": {
+          "shots": 18,
+          "on_target": 8
+        },
+        "31": {
+          "shots": 5,
+          "on_target": 1
+        }
+      }
+    },
+    "40": {
+      "date": "2026-06-21",
+      "home": 32,
+      "away": 30,
+      "home_score": 2,
+      "away_score": 2,
+      "teams": {
+        "32": {
+          "shots": 17,
+          "on_target": 7
+        },
+        "30": {
+          "shots": 12,
+          "on_target": 4
+        }
+      }
+    },
+    "41": {
+      "date": "2026-06-22",
+      "home": 33,
+      "away": 35,
+      "home_score": 3,
+      "away_score": 0,
+      "teams": {
+        "33": {
+          "shots": 19,
+          "on_target": 5
+        },
+        "35": {
+          "shots": 4,
+          "on_target": 0
+        }
+      }
+    },
+    "42": {
+      "date": "2026-06-22",
+      "home": 36,
+      "away": 34,
+      "home_score": 3,
+      "away_score": 2,
+      "teams": {
+        "36": {
+          "shots": 12,
+          "on_target": 6
+        },
+        "34": {
+          "shots": 10,
+          "on_target": 4
+        }
+      }
+    },
+    "43": {
+      "date": "2026-06-22",
+      "home": 37,
+      "away": 39,
+      "home_score": 2,
+      "away_score": 0,
+      "teams": {
+        "37": {
+          "shots": 12,
+          "on_target": 5
+        },
+        "39": {
+          "shots": 6,
+          "on_target": 1
+        }
+      }
+    },
+    "44": {
+      "date": "2026-06-22",
+      "home": 40,
+      "away": 38,
+      "home_score": 1,
+      "away_score": 2,
+      "teams": {
+        "40": {
+          "shots": 6,
+          "on_target": 2
+        },
+        "38": {
+          "shots": 18,
+          "on_target": 6
+        }
+      }
+    },
+    "45": {
+      "date": "2026-06-23",
+      "home": 41,
+      "away": 43,
+      "home_score": 5,
+      "away_score": 0,
+      "teams": {
+        "41": {
+          "shots": 18,
+          "on_target": 8
+        },
+        "43": {
+          "shots": 5,
+          "on_target": 1
+        }
+      }
+    },
+    "46": {
+      "date": "2026-06-23",
+      "home": 44,
+      "away": 42,
+      "home_score": 1,
+      "away_score": 0,
+      "teams": {
+        "44": {
+          "shots": 14,
+          "on_target": 4
+        },
+        "42": {
+          "shots": 8,
+          "on_target": 2
+        }
+      }
+    },
+    "47": {
+      "date": "2026-06-23",
+      "home": 45,
+      "away": 47,
+      "home_score": 0,
+      "away_score": 0,
+      "teams": {
+        "45": {
+          "shots": 11,
+          "on_target": 3
+        },
+        "47": {
+          "shots": 9,
+          "on_target": 2
+        }
+      }
+    },
+    "48": {
+      "date": "2026-06-23",
+      "home": 48,
+      "away": 46,
+      "home_score": 0,
+      "away_score": 1,
+      "teams": {
+        "48": {
+          "shots": 7,
+          "on_target": 1
+        },
+        "46": {
+          "shots": 15,
+          "on_target": 4
+        }
+      }
+    },
+    "49": {
+      "date": "2026-06-24",
+      "home": 4,
+      "away": 1,
+      "home_score": 0,
+      "away_score": 3,
+      "teams": {
+        "4": {
+          "shots": 13,
+          "on_target": 1
+        },
+        "1": {
+          "shots": 11,
+          "on_target": 5
+        }
+      }
+    },
+    "50": {
+      "date": "2026-06-24",
+      "home": 2,
+      "away": 3,
+      "home_score": 1,
+      "away_score": 0,
+      "teams": {
+        "2": {
+          "shots": 13,
+          "on_target": 4
+        },
+        "3": {
+          "shots": 8,
+          "on_target": 3
+        }
+      }
+    },
+    "51": {
+      "date": "2026-06-24",
+      "home": 8,
+      "away": 5,
+      "home_score": 2,
+      "away_score": 1,
+      "teams": {
+        "8": {
+          "shots": 6,
+          "on_target": 4
+        },
+        "5": {
+          "shots": 13,
+          "on_target": 7
+        }
+      }
+    },
+    "52": {
+      "date": "2026-06-24",
+      "home": 6,
+      "away": 7,
+      "home_score": 3,
+      "away_score": 1,
+      "teams": {
+        "6": {
+          "shots": 14,
+          "on_target": 5
+        },
+        "7": {
+          "shots": 9,
+          "on_target": 3
+        }
+      }
+    },
+    "53": {
+      "date": "2026-06-25",
+      "home": 12,
+      "away": 9,
+      "home_score": 0,
+      "away_score": 3,
+      "teams": {
+        "12": {
+          "shots": 6,
+          "on_target": 2
+        },
+        "9": {
+          "shots": 18,
+          "on_target": 9
+        }
+      }
+    },
+    "54": {
+      "date": "2026-06-25",
+      "home": 10,
+      "away": 11,
+      "home_score": 4,
+      "away_score": 2,
+      "teams": {
+        "10": {
+          "shots": 21,
+          "on_target": 9
+        },
+        "11": {
+          "shots": 10,
+          "on_target": 5
+        }
+      }
+    },
+    "55": {
+      "date": "2026-06-25",
+      "home": 16,
+      "away": 13,
+      "home_score": 3,
+      "away_score": 2,
+      "teams": {
+        "16": {
+          "shots": 14,
+          "on_target": 7
+        },
+        "13": {
+          "shots": 13,
+          "on_target": 5
+        }
+      }
+    },
+    "56": {
+      "date": "2026-06-25",
+      "home": 14,
+      "away": 15,
+      "home_score": 0,
+      "away_score": 0,
+      "teams": {
+        "14": {
+          "shots": 8,
+          "on_target": 2
+        },
+        "15": {
+          "shots": 12,
+          "on_target": 5
+        }
+      }
+    },
+    "57": {
+      "date": "2026-06-26",
+      "home": 20,
+      "away": 17,
+      "home_score": 2,
+      "away_score": 1,
+      "teams": {
+        "20": {
+          "shots": 11,
+          "on_target": 5
+        },
+        "17": {
+          "shots": 16,
+          "on_target": 7
+        }
+      }
+    },
+    "58": {
+      "date": "2026-06-26",
+      "home": 18,
+      "away": 19,
+      "home_score": 0,
+      "away_score": 2,
+      "teams": {
+        "18": {
+          "shots": 7,
+          "on_target": 2
+        },
+        "19": {
+          "shots": 16,
+          "on_target": 7
+        }
+      }
+    },
+    "59": {
+      "date": "2026-06-26",
+      "home": 24,
+      "away": 21,
+      "home_score": 1,
+      "away_score": 3,
+      "teams": {
+        "24": {
+          "shots": 8,
+          "on_target": 3
+        },
+        "21": {
+          "shots": 18,
+          "on_target": 9
+        }
+      }
+    },
+    "60": {
+      "date": "2026-06-26",
+      "home": 22,
+      "away": 23,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "22": {
+          "shots": 13,
+          "on_target": 5
+        },
+        "23": {
+          "shots": 11,
+          "on_target": 4
+        }
+      }
+    },
+    "61": {
+      "date": "2026-06-27",
+      "home": 28,
+      "away": 25,
+      "home_score": 1,
+      "away_score": 5,
+      "teams": {
+        "28": {
+          "shots": 6,
+          "on_target": 2
+        },
+        "25": {
+          "shots": 22,
+          "on_target": 12
+        }
+      }
+    },
+    "62": {
+      "date": "2026-06-27",
+      "home": 26,
+      "away": 27,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "26": {
+          "shots": 11,
+          "on_target": 4
+        },
+        "27": {
+          "shots": 12,
+          "on_target": 4
+        }
+      }
+    },
+    "63": {
+      "date": "2026-06-27",
+      "home": 32,
+      "away": 29,
+      "home_score": 0,
+      "away_score": 1,
+      "teams": {
+        "32": {
+          "shots": 10,
+          "on_target": 3
+        },
+        "29": {
+          "shots": 15,
+          "on_target": 6
+        }
+      }
+    },
+    "64": {
+      "date": "2026-06-27",
+      "home": 30,
+      "away": 31,
+      "home_score": 0,
+      "away_score": 0,
+      "teams": {
+        "30": {
+          "shots": 15,
+          "on_target": 3
+        },
+        "31": {
+          "shots": 6,
+          "on_target": 3
+        }
+      }
+    },
+    "65": {
+      "date": "2026-06-26",
+      "home": 36,
+      "away": 33,
+      "home_score": 1,
+      "away_score": 4,
+      "teams": {
+        "36": {
+          "shots": 9,
+          "on_target": 5
+        },
+        "33": {
+          "shots": 17,
+          "on_target": 9
+        }
+      }
+    },
+    "66": {
+      "date": "2026-06-26",
+      "home": 34,
+      "away": 35,
+      "home_score": 5,
+      "away_score": 0,
+      "teams": {
+        "34": {
+          "shots": 28,
+          "on_target": 12
+        },
+        "35": {
+          "shots": 6,
+          "on_target": 1
+        }
+      }
+    },
+    "67": {
+      "date": "2026-06-27",
+      "home": 40,
+      "away": 37,
+      "home_score": 1,
+      "away_score": 3,
+      "teams": {
+        "40": {
+          "shots": 5,
+          "on_target": 1
+        },
+        "37": {
+          "shots": 12,
+          "on_target": 4
+        }
+      }
+    },
+    "68": {
+      "date": "2026-06-27",
+      "home": 38,
+      "away": 39,
+      "home_score": 3,
+      "away_score": 3,
+      "teams": {
+        "38": {
+          "shots": 12,
+          "on_target": 5
+        },
+        "39": {
+          "shots": 10,
+          "on_target": 3
+        }
+      }
+    },
+    "69": {
+      "date": "2026-06-28",
+      "home": 44,
+      "away": 41,
+      "home_score": 0,
+      "away_score": 0,
+      "teams": {
+        "44": {
+          "shots": 24,
+          "on_target": 6
+        },
+        "41": {
+          "shots": 13,
+          "on_target": 2
+        }
+      }
+    },
+    "70": {
+      "date": "2026-06-28",
+      "home": 42,
+      "away": 43,
+      "home_score": 3,
+      "away_score": 1,
+      "teams": {
+        "42": {
+          "shots": 19,
+          "on_target": 4
+        },
+        "43": {
+          "shots": 3,
+          "on_target": 1
+        }
+      }
+    },
+    "71": {
+      "date": "2026-06-28",
+      "home": 48,
+      "away": 45,
+      "home_score": 0,
+      "away_score": 2,
+      "teams": {
+        "48": {
+          "shots": 13,
+          "on_target": 2
+        },
+        "45": {
+          "shots": 17,
+          "on_target": 6
+        }
+      }
+    },
+    "72": {
+      "date": "2026-06-28",
+      "home": 46,
+      "away": 47,
+      "home_score": 2,
+      "away_score": 1,
+      "teams": {
+        "46": {
+          "shots": 8,
+          "on_target": 4
+        },
+        "47": {
+          "shots": 6,
+          "on_target": 1
+        }
+      }
+    },
+    "73": {
+      "date": "2026-06-29",
+      "home": 2,
+      "away": 5,
+      "home_score": 0,
+      "away_score": 1,
+      "teams": {
+        "2": {
+          "shots": 6,
+          "on_target": 1
+        },
+        "5": {
+          "shots": 12,
+          "on_target": 7
+        }
+      }
+    },
+    "74": {
+      "date": "2026-06-29",
+      "home": 9,
+      "away": 22,
+      "home_score": 2,
+      "away_score": 1,
+      "teams": {
+        "9": {
+          "shots": 19,
+          "on_target": 7
+        },
+        "22": {
+          "shots": 5,
+          "on_target": 2
+        }
+      }
+    },
+    "75": {
+      "date": "2026-06-30",
+      "home": 17,
+      "away": 14,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "17": {
+          "shots": 21,
+          "on_target": 6
+        },
+        "14": {
+          "shots": 7,
+          "on_target": 3
+        }
+      }
+    },
+    "76": {
+      "date": "2026-06-30",
+      "home": 21,
+      "away": 10,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "21": {
+          "shots": 6,
+          "on_target": 2
+        },
+        "10": {
+          "shots": 11,
+          "on_target": 5
+        }
+      }
+    },
+    "77": {
+      "date": "2026-06-30",
+      "home": 19,
+      "away": 36,
+      "home_score": 1,
+      "away_score": 2,
+      "teams": {
+        "19": {
+          "shots": 14,
+          "on_target": 5
+        },
+        "36": {
+          "shots": 9,
+          "on_target": 3
+        }
+      }
+    },
+    "78": {
+      "date": "2026-07-01",
+      "home": 33,
+      "away": 23,
+      "home_score": 3,
+      "away_score": 0,
+      "teams": {
+        "33": {
+          "shots": 25,
+          "on_target": 12
+        },
+        "23": {
+          "shots": 8,
+          "on_target": 3
+        }
+      }
+    },
+    "79": {
+      "date": "2026-07-01",
+      "home": 1,
+      "away": 20,
+      "home_score": 2,
+      "away_score": 0,
+      "teams": {
+        "1": {
+          "shots": 15,
+          "on_target": 3
+        },
+        "20": {
+          "shots": 7,
+          "on_target": 1
+        }
+      }
+    },
+    "80": {
+      "date": "2026-07-01",
+      "home": 45,
+      "away": 42,
+      "home_score": 2,
+      "away_score": 1,
+      "teams": {
+        "45": {
+          "shots": 16,
+          "on_target": 7
+        },
+        "42": {
+          "shots": 7,
+          "on_target": 2
+        }
+      }
+    },
+    "81": {
+      "date": "2026-07-02",
+      "home": 25,
+      "away": 34,
+      "home_score": 3,
+      "away_score": 2,
+      "teams": {
+        "25": {
+          "shots": 19,
+          "on_target": 5
+        },
+        "34": {
+          "shots": 19,
+          "on_target": 5
+        }
+      }
+    },
+    "82": {
+      "date": "2026-07-02",
+      "home": 13,
+      "away": 6,
+      "home_score": 2,
+      "away_score": 0,
+      "teams": {
+        "13": {
+          "shots": 8,
+          "on_target": 2
+        },
+        "6": {
+          "shots": 10,
+          "on_target": 3
+        }
+      }
+    },
+    "83": {
+      "date": "2026-07-03",
+      "home": 29,
+      "away": 39,
+      "home_score": 3,
+      "away_score": 0,
+      "teams": {
+        "29": {
+          "shots": 23,
+          "on_target": 10
+        },
+        "39": {
+          "shots": 5,
+          "on_target": 0
+        }
+      }
+    },
+    "84": {
+      "date": "2026-07-03",
+      "home": 41,
+      "away": 46,
+      "home_score": 2,
+      "away_score": 1,
+      "teams": {
+        "41": {
+          "shots": 15,
+          "on_target": 3
+        },
+        "46": {
+          "shots": 13,
+          "on_target": 7
+        }
+      }
+    },
+    "85": {
+      "date": "2026-07-03",
+      "home": 8,
+      "away": 38,
+      "home_score": 2,
+      "away_score": 0,
+      "teams": {
+        "8": {
+          "shots": 11,
+          "on_target": 5
+        },
+        "38": {
+          "shots": 8,
+          "on_target": 2
+        }
+      }
+    },
+    "86": {
+      "date": "2026-07-04",
+      "home": 15,
+      "away": 26,
+      "home_score": 1,
+      "away_score": 1,
+      "teams": {
+        "15": {
+          "shots": 11,
+          "on_target": 3
+        },
+        "26": {
+          "shots": 16,
+          "on_target": 5
+        }
+      }
+    },
+    "87": {
+      "date": "2026-07-04",
+      "home": 37,
+      "away": 30,
+      "home_score": 3,
+      "away_score": 2,
+      "teams": {
+        "37": {
+          "shots": 22,
+          "on_target": 11
+        },
+        "30": {
+          "shots": 16,
+          "on_target": 5
+        }
+      }
+    },
+    "88": {
+      "date": "2026-07-04",
+      "home": 44,
+      "away": 47,
+      "home_score": 1,
+      "away_score": 0,
+      "teams": {
+        "44": {
+          "shots": 20,
+          "on_target": 8
+        },
+        "47": {
+          "shots": 8,
+          "on_target": 0
+        }
+      }
+    },
+    "89": {
+      "date": "2026-07-04",
+      "home": 14,
+      "away": 33,
+      "home_score": 0,
+      "away_score": 1,
+      "teams": {
+        "14": {
+          "shots": 5,
+          "on_target": 1
+        },
+        "33": {
+          "shots": 15,
+          "on_target": 5
+        }
+      }
+    },
+    "90": {
+      "date": "2026-07-04",
+      "home": 5,
+      "away": 10,
+      "home_score": 0,
+      "away_score": 3,
+      "teams": {
+        "5": {
+          "shots": 10,
+          "on_target": 3
+        },
+        "10": {
+          "shots": 5,
+          "on_target": 4
+        }
+      }
+    },
+    "91": {
+      "date": "2026-07-05",
+      "home": 9,
+      "away": 36,
+      "home_score": 1,
+      "away_score": 2,
+      "teams": {
+        "9": {
+          "shots": 14,
+          "on_target": 4
+        },
+        "36": {
+          "shots": 9,
+          "on_target": 5
+        }
+      }
+    },
+    "92": {
+      "date": "2026-07-06",
+      "home": 1,
+      "away": 45,
+      "home_score": 2,
+      "away_score": 3,
+      "teams": {
+        "1": {
+          "shots": 20,
+          "on_target": 5
+        },
+        "45": {
+          "shots": 6,
+          "on_target": 5
+        }
+      }
+    },
+    "93": {
+      "date": "2026-07-06",
+      "home": 41,
+      "away": 29,
+      "home_score": 0,
+      "away_score": 1,
+      "teams": {
+        "41": {
+          "shots": 8,
+          "on_target": 3
+        },
+        "29": {
+          "shots": 15,
+          "on_target": 6
+        }
+      }
+    },
+    "94": {
+      "date": "2026-07-07",
+      "home": 13,
+      "away": 25,
+      "home_score": 1,
+      "away_score": 4,
+      "teams": {
+        "13": {
+          "shots": 10,
+          "on_target": 3
+        },
+        "25": {
+          "shots": 17,
+          "on_target": 8
+        }
+      }
+    },
+    "95": {
+      "date": "2026-07-07",
+      "home": 37,
+      "away": 26,
+      "home_score": 3,
+      "away_score": 2,
+      "teams": {
+        "37": {
+          "shots": 16,
+          "on_target": 7
+        },
+        "26": {
+          "shots": 9,
+          "on_target": 4
+        }
+      }
+    },
+    "96": {
+      "date": "2026-07-07",
+      "home": 8,
+      "away": 44,
+      "home_score": 0,
+      "away_score": 0,
+      "teams": {
+        "8": {
+          "shots": 11,
+          "on_target": 3
+        },
+        "44": {
+          "shots": 13,
+          "on_target": 4
+        }
+      }
+    },
+    "97": {
+      "date": "2026-07-09",
+      "home": 33,
+      "away": 10,
+      "home_score": 2,
+      "away_score": 0,
+      "teams": {
+        "33": {
+          "shots": 14,
+          "on_target": 6
+        },
+        "10": {
+          "shots": 7,
+          "on_target": 2
+        }
+      }
+    },
+    "98": {
+      "date": "2026-07-10",
+      "home": 29,
+      "away": 25,
+      "home_score": 2,
+      "away_score": 1,
+      "teams": {
+        "29": {
+          "shots": 16,
+          "on_target": 7
+        },
+        "25": {
+          "shots": 10,
+          "on_target": 4
+        }
+      }
+    },
+    "99": {
+      "date": "2026-07-11",
+      "home": 36,
+      "away": 45,
+      "home_score": 1,
+      "away_score": 2,
+      "teams": {
+        "36": {
+          "shots": 9,
+          "on_target": 3
+        },
+        "45": {
+          "shots": 14,
+          "on_target": 5
+        }
+      }
+    },
+    "100": {
+      "date": "2026-07-12",
+      "home": 37,
+      "away": 8,
+      "home_score": 3,
+      "away_score": 1,
+      "teams": {
+        "37": {
+          "shots": 18,
+          "on_target": 8
+        },
+        "8": {
+          "shots": 8,
+          "on_target": 2
+        }
+      }
+    },
+    "101": {
+      "date": "2026-07-14",
+      "home": 33,
+      "away": 29,
+      "home_score": 0,
+      "away_score": 2,
+      "teams": {
+        "33": {
+          "shots": 8,
+          "on_target": 2
+        },
+        "29": {
+          "shots": 15,
+          "on_target": 6
+        }
+      }
+    },
+    "102": {
+      "date": "2026-07-15",
+      "home": 45,
+      "away": 37,
+      "home_score": 1,
+      "away_score": 2,
+      "teams": {
+        "45": {
+          "shots": 10,
+          "on_target": 4
+        },
+        "37": {
+          "shots": 13,
+          "on_target": 5
+        }
+      }
+    },
+    "103": {
+      "date": "2026-07-18",
+      "home": 33,
+      "away": 45,
+      "home_score": 4,
+      "away_score": 6,
+      "teams": {
+        "33": {
+          "shots": 18,
+          "on_target": 9
+        },
+        "45": {
+          "shots": 21,
+          "on_target": 11
+        }
+      }
+    },
+    "104": {
+      "date": "2026-07-19",
+      "home": 29,
+      "away": 37,
+      "home_score": 1,
+      "away_score": 0,
+      "teams": {
+        "29": {
+          "shots": 12,
+          "on_target": 5
+        },
+        "37": {
+          "shots": 9,
+          "on_target": 3
+        }
+      }
+    }
+  }
+}

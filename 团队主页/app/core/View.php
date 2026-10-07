@@ -26,6 +26,14 @@ class View
         return 'assets/' . ltrim($path, '/');
     }
 
+    /** 未随项目上传的球员图片使用内置插画，避免头像和备用图片同时 404。 */
+    public static function playerAvatar($id)
+    {
+        $path = 'uploads/avatars/' . (int)$id . '.svg';
+        return self::asset(is_file(APP_ROOT . '/public/assets/' . $path)
+            ? $path : 'images/player-placeholder.svg');
+    }
+
     /**
      * 生成控制器/方法路由链接
      * @param string $controller 控制器名（小写，如 nation）

@@ -10,7 +10,7 @@
     <div class="card-custom">
         <div class="row align-items-center">
             <div class="col-md-3 text-center">
-                <img src="<?php echo View::asset('uploads/avatars/' . $player['id'] . '.svg'); ?>" onerror="this.onerror=null;this.src='<?php echo View::asset('uploads/avatars/default.svg'); ?>';" class="player-avatar-lg" alt="">
+                <img src="<?php echo View::playerAvatar($player['id']); ?>" onerror="this.onerror=null;this.src='<?php echo View::asset('images/player-placeholder.svg'); ?>';" class="player-avatar-lg" alt="">
             </div>
             <div class="col-md-9">
                 <h2 class="mb-1"><?php echo Translate::player($player['name']); ?></h2>
