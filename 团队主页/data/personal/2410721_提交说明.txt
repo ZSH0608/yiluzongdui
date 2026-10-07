@@ -1,0 +1,15 @@
+何熹淳 2410721 个人作业
+
+本目录中的三个作业 ZIP 为正式提交包，内含同名 PDF 报告、源码、截图及运行说明。
+作业 1：GET/POST、jQuery 事件、浏览器插件。
+作业 2：可编辑 diagrams.net 线框、前后台 HTML 原型及 Bootstrap 模板选型。
+作业 3：实际 WordPress Playground 安装、主题和插件、文章导出及完整站点快照。
+
+网站入口：导航“作业下载”，或 index.php?c=resource。
+三个文件通过 ResourceController::personal 下载；下载编号由 PersonalAssignment 清单限定。
+无需重新导入 install.sql，也无需将 data 目录设置成公开目录。
+请将这些 ZIP 与项目一起提交，保持文件名不变。
+
+WordPress 快照包含本课程本地演示账号及 SQLite 数据库，不含个人邮箱或 GitHub 凭据。
+该站点仅用于课程演示；具体启动、账号和恢复步骤见作业 3 包内说明。
+浏览器插件的阅读脚本已实测；完整工具栏安装流程尚未实测，报告已注明。
