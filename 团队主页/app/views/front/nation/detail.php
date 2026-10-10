@@ -8,7 +8,7 @@
 ?>
 <div class="container">
     <h2 class="page-title">
-        <img src="<?php echo View::e($nation['flag']); ?>" class="nation-flag-lg" alt="">
+        <img src="<?php echo View::e(View::flagSrc($nation['flag'], $nation['name_cn'])); ?>" class="nation-flag-lg" alt="<?php echo View::e($nation['name_cn']); ?>国旗">
         <?php echo View::e($nation['name_cn']); ?> <small class="text-muted"><?php echo View::e($nation['name_en']); ?></small>
     </h2>
     <div class="card-custom mb-4">
@@ -23,11 +23,19 @@
     <div class="row g-3">
         <?php foreach ($players as $p): ?>
             <div class="col-6 col-md-3 col-lg-2">
-                <a class="card-custom text-center d-block h-100" href="<?php echo View::url('player', 'detail', ['id' => $p['id']]); ?>">
-                    <img src="<?php echo View::playerAvatar($p['id']); ?>" onerror="this.onerror=null;this.src='<?php echo View::asset('images/player-placeholder.svg'); ?>';" class="player-avatar" alt="">
-                    <div class="fw-bold small"><?php echo Translate::player($p['name']); ?></div>
-                    <div class="text-muted small"><?php echo View::e($p['number'] ?: '—'); ?>号 · <?php echo View::e($p['position']); ?></div>
-                </a>
+                <?php $photoCredit = View::playerPhotoCredit($p['id']); ?>
+                <div class="card-custom text-center h-100">
+                    <a class="d-block text-dark text-decoration-none" href="<?php echo View::url('player', 'detail', ['id' => $p['id']]); ?>">
+                        <img src="<?php echo View::playerAvatar($p['id']); ?>" class="player-avatar" alt="<?php echo View::e(Translate::player($p['name'])); ?>球员照片" loading="lazy">
+                        <div class="fw-bold small"><?php echo Translate::player($p['name']); ?></div>
+                        <div class="text-muted small"><?php echo View::e($p['number'] ?: '—'); ?>号 · <?php echo View::e($p['position']); ?></div>
+                    </a>
+                    <?php if ($photoCredit): ?>
+                        <a class="player-photo-credit" href="<?php echo View::e($photoCredit['source_url']); ?>" target="_blank" rel="noopener noreferrer">
+                            图片：<?php echo View::e($photoCredit['artist']); ?> · <?php echo View::e($photoCredit['license']); ?>
+                        </a>
+                    <?php endif; ?>
+                </div>
             </div>
         <?php endforeach; ?>
     </div>

@@ -23,7 +23,7 @@
                     <?php $rank = 1; foreach ($standings[$gn] as $s): ?>
                         <tr class="<?php echo $rank <= 2 ? 'table-success' : ''; ?>">
                             <td class="text-center"><?php echo $rank++; ?></td>
-                            <td><a class="text-dark" href="<?php echo View::url('nation', 'detail', ['id' => $s['nation_id']]); ?>"><img class="flag-sm" src="<?php echo View::e($s['flag']); ?>" alt=""><?php echo View::e($s['name_cn']); ?></a></td>
+                            <td><a class="text-dark" href="<?php echo View::url('nation', 'detail', ['id' => $s['nation_id']]); ?>"><img class="flag-sm" src="<?php echo View::e(View::flagSrc($s['flag'], $s['name_cn'])); ?>" alt="<?php echo View::e($s['name_cn']); ?>国旗"><?php echo View::e($s['name_cn']); ?></a></td>
                             <td class="text-center"><?php echo (int)$s['played']; ?></td>
                             <td class="text-center"><?php echo (int)$s['win']; ?></td>
                             <td class="text-center"><?php echo (int)$s['loss']; ?></td>

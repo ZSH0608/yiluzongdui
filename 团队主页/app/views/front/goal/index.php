@@ -21,11 +21,17 @@
                     <td><?php echo [1 => '🥇', 2 => '🥈', 3 => '🥉'][$rank] ?? $rank; ?></td>
                     <td>
                         <a class="text-dark" href="<?php echo View::url('player', 'detail', ['id' => $s['player_id']]); ?>">
-                            <img src="<?php echo View::playerAvatar($s['player_id']); ?>" onerror="this.onerror=null;this.src='<?php echo View::asset('images/player-placeholder.svg'); ?>';" class="player-avatar-sm" alt="">
+                            <img src="<?php echo View::playerAvatar($s['player_id']); ?>" class="player-avatar-sm" alt="<?php echo View::e(Translate::player($s['player_name'])); ?>球员照片" loading="lazy">
                             <?php echo Translate::player($s['player_name']); ?>
                         </a>
+                        <?php $photoCredit = View::playerPhotoCredit($s['player_id']); ?>
+                        <?php if ($photoCredit): ?>
+                            <a class="player-photo-credit d-inline-block" href="<?php echo View::e($photoCredit['source_url']); ?>" target="_blank" rel="noopener noreferrer">
+                                图片：<?php echo View::e($photoCredit['artist']); ?> · <?php echo View::e($photoCredit['license']); ?>
+                            </a>
+                        <?php endif; ?>
                     </td>
-                    <td><a class="text-dark" href="<?php echo View::url('nation', 'detail', ['id' => $s['nation_id']]); ?>"><img class="flag-sm" src="<?php echo View::e($s['nation_flag']); ?>" alt=""><?php echo View::e($s['nation_name']); ?></a></td>
+                    <td><a class="text-dark" href="<?php echo View::url('nation', 'detail', ['id' => $s['nation_id']]); ?>"><img class="flag-sm" src="<?php echo View::e(View::flagSrc($s['nation_flag'], $s['nation_name'])); ?>" alt="<?php echo View::e($s['nation_name']); ?>国旗"><?php echo View::e($s['nation_name']); ?></a></td>
                     <td><?php echo View::e($s['position']); ?></td>
                     <td><span class="badge bg-warning text-dark fs-6"><?php echo (int)$s['goals']; ?></span></td>
                 </tr>

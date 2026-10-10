@@ -10,7 +10,13 @@
     <div class="card-custom">
         <div class="row align-items-center">
             <div class="col-md-3 text-center">
-                <img src="<?php echo View::playerAvatar($player['id']); ?>" onerror="this.onerror=null;this.src='<?php echo View::asset('images/player-placeholder.svg'); ?>';" class="player-avatar-lg" alt="">
+                <?php $photoCredit = View::playerPhotoCredit($player['id']); ?>
+                <img src="<?php echo View::playerAvatar($player['id']); ?>" class="player-avatar-lg" alt="<?php echo View::e(Translate::player($player['name'])); ?>球员照片">
+                <?php if ($photoCredit): ?>
+                    <a class="player-photo-credit mt-2" href="<?php echo View::e($photoCredit['source_url']); ?>" target="_blank" rel="noopener noreferrer">
+                        图片：<?php echo View::e($photoCredit['artist']); ?> · <?php echo View::e($photoCredit['license']); ?>
+                    </a>
+                <?php endif; ?>
             </div>
             <div class="col-md-9">
                 <h2 class="mb-1"><?php echo Translate::player($player['name']); ?></h2>

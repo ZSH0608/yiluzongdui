@@ -26,12 +26,12 @@
                         ?>
                         <div class="bracket-match <?php echo $cls; ?>">
                             <div class="bracket-team <?php echo $homeWin ? 'winner' : ''; ?>">
-                                <img class="flag-sm" src="<?php echo View::e($m['home_flag']); ?>" alt="">
+                                <img class="flag-sm" src="<?php echo View::e(View::flagSrc($m['home_flag'], $m['home_name'])); ?>" alt="<?php echo View::e($m['home_name']); ?>国旗">
                                 <span><?php echo View::e($m['home_name']); ?></span>
                                 <span class="score"><?php echo (int)$m['home_score']; ?></span>
                             </div>
                             <div class="bracket-team <?php echo $awayWin ? 'winner' : ''; ?>">
-                                <img class="flag-sm" src="<?php echo View::e($m['away_flag']); ?>" alt="">
+                                <img class="flag-sm" src="<?php echo View::e(View::flagSrc($m['away_flag'], $m['away_name'])); ?>" alt="<?php echo View::e($m['away_name']); ?>国旗">
                                 <span><?php echo View::e($m['away_name']); ?></span>
                                 <span class="score"><?php echo (int)$m['away_score']; ?></span>
                             </div>
@@ -54,9 +54,9 @@
                         <?php foreach ($groupMatches[$g['group_name']] as $m): ?>
                             <tr>
                                 <td class="text-muted small text-nowrap"><?php echo View::e($m['match_time']); ?></td>
-                                <td class="text-end"><img class="flag-sm" src="<?php echo View::e($m['home_flag']); ?>" alt=""><?php echo View::e($m['home_name']); ?></td>
+                                <td class="text-end"><img class="flag-sm" src="<?php echo View::e(View::flagSrc($m['home_flag'], $m['home_name'])); ?>" alt="<?php echo View::e($m['home_name']); ?>国旗"><?php echo View::e($m['home_name']); ?></td>
                                 <td class="text-center fw-bold"><?php echo (int)$m['home_score']; ?>-<?php echo (int)$m['away_score']; ?></td>
-                                <td><img class="flag-sm" src="<?php echo View::e($m['away_flag']); ?>" alt=""><?php echo View::e($m['away_name']); ?></td>
+                                <td><img class="flag-sm" src="<?php echo View::e(View::flagSrc($m['away_flag'], $m['away_name'])); ?>" alt="<?php echo View::e($m['away_name']); ?>国旗"><?php echo View::e($m['away_name']); ?></td>
                             </tr>
                         <?php endforeach; ?>
                         </tbody>

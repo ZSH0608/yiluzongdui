@@ -26,12 +26,97 @@ class View
         return 'assets/' . ltrim($path, '/');
     }
 
-    /** 未随项目上传的球员图片使用内置插画，避免头像和备用图片同时 404。 */
+    /** 优先使用数据库国旗地址；为空时按中文国名读取项目内置国旗。 */
+    public static function flagSrc($flag, $countryName)
+    {
+        if (!empty($flag)) {
+            return $flag;
+        }
+
+        static $countryCodes = [
+            '墨西哥' => 'mx',
+            '南非' => 'za',
+            '韩国' => 'kr',
+            '捷克' => 'cz',
+            '加拿大' => 'ca',
+            '波黑' => 'ba',
+            '卡塔尔' => 'qa',
+            '瑞士' => 'ch',
+            '巴西' => 'br',
+            '摩洛哥' => 'ma',
+            '海地' => 'ht',
+            '苏格兰' => 'gb-sct',
+            '美国' => 'us',
+            '巴拉圭' => 'py',
+            '澳大利亚' => 'au',
+            '土耳其' => 'tr',
+            '德国' => 'de',
+            '库拉索' => 'cw',
+            '科特迪瓦' => 'ci',
+            '厄瓜多尔' => 'ec',
+            '荷兰' => 'nl',
+            '日本' => 'jp',
+            '瑞典' => 'se',
+            '突尼斯' => 'tn',
+            '比利时' => 'be',
+            '埃及' => 'eg',
+            '伊朗' => 'ir',
+            '新西兰' => 'nz',
+            '西班牙' => 'es',
+            '佛得角' => 'cv',
+            '沙特阿拉伯' => 'sa',
+            '乌拉圭' => 'uy',
+            '法国' => 'fr',
+            '塞内加尔' => 'sn',
+            '伊拉克' => 'iq',
+            '挪威' => 'no',
+            '阿根廷' => 'ar',
+            '阿尔及利亚' => 'dz',
+            '奥地利' => 'at',
+            '约旦' => 'jo',
+            '葡萄牙' => 'pt',
+            '刚果民主共和国' => 'cd',
+            '乌兹别克斯坦' => 'uz',
+            '哥伦比亚' => 'co',
+            '英格兰' => 'gb-eng',
+            '克罗地亚' => 'hr',
+            '加纳' => 'gh',
+            '巴拿马' => 'pa',
+        ];
+
+        $code = $countryCodes[$countryName] ?? null;
+        return $code === null ? '' : self::asset('images/flags/' . $code . '.png');
+    }
+
+    /** 优先使用管理员上传或已授权的本地球员照片；缺失时显示备用插画。 */
     public static function playerAvatar($id)
     {
-        $path = 'uploads/avatars/' . (int)$id . '.svg';
-        return self::asset(is_file(APP_ROOT . '/public/assets/' . $path)
-            ? $path : 'images/player-placeholder.svg');
+        $id = (int)$id;
+        foreach (['uploads/avatars', 'images/players'] as $directory) {
+            foreach (['jpg', 'jpeg', 'png', 'webp', 'svg'] as $extension) {
+                $path = $directory . '/' . $id . '.' . $extension;
+                if (is_file(APP_ROOT . '/public/assets/' . $path)) {
+                    return self::asset($path);
+                }
+            }
+        }
+
+        return self::asset('images/player-placeholder.svg');
+    }
+
+    /** 已打包球员照片的作者、许可和 Wikimedia Commons 来源。 */
+    public static function playerPhotoCredit($id)
+    {
+        static $credits = null;
+        if ($credits === null) {
+            $creditFile = APP_ROOT . '/public/assets/images/players/attribution.json';
+            $decodedCredits = is_file($creditFile)
+                ? json_decode(file_get_contents($creditFile), true)
+                : [];
+            $credits = is_array($decodedCredits) ? $decodedCredits : [];
+        }
+
+        return $credits[(string)(int)$id] ?? null;
     }
 
     /**
