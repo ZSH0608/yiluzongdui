@@ -14,6 +14,26 @@ class MemberModel extends Model
     /** 查询某团队的成员（按排序） */
     public function getByTeam($teamId = 1)
     {
-        return $this->query("SELECT * FROM `member` WHERE team_id = ? ORDER BY order_no ASC, id ASC", [$teamId]);
+        $rows = $this->query("SELECT * FROM `member` WHERE team_id = ? ORDER BY order_no ASC, id ASC", [$teamId]);
+        if ((int)$teamId !== 1) { return $rows; }
+        foreach ($rows as &$row) {
+            if ($row['student_id'] === '2410721' || $row['name'] === '何熹淳') {
+                $row = array_merge($row, XichunProfile::data($row['id']));
+                return $rows;
+            }
+        }
+        unset($row);
+        $rows[] = XichunProfile::data();
+        return $rows;
+    }
+
+    public function findById($id)
+    {
+        if ((int)$id === 2410721) { return XichunProfile::data(); }
+        $row = parent::findById($id);
+        if ($row && ($row['student_id'] === '2410721' || $row['name'] === '何熹淳')) {
+            return array_merge($row, XichunProfile::data($row['id']));
+        }
+        return $row;
     }
 }

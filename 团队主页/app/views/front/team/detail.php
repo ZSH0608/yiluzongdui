@@ -17,7 +17,7 @@
                 <h3><?php echo View::e($member['name']); ?> <span class="badge bg-success"><?php echo View::e($member['role']); ?></span></h3>
                 <table class="table">
                     <tr><th style="width:120px;">学号</th><td><?php echo View::e($member['student_id'] ?: '—'); ?></td></tr>
-                    <tr><th>邮箱</th><td><?php echo View::e($member['email'] ?: '—'); ?></td></tr>
+                    <?php if ($member['email']): ?><tr><th>邮箱</th><td><?php echo View::e($member['email']); ?></td></tr><?php endif; ?>
                     <tr><th>个人主页</th><td><?php echo $member['github'] ? '<a href="' . View::e($member['github']) . '" target="_blank">' . View::e($member['github']) . '</a>' : '—'; ?></td></tr>
                 </table>
             </div>

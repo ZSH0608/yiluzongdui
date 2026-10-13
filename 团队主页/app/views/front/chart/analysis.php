@@ -1,9 +1,7 @@
 <?php /* 何熹淳 2410721：射正率与进球时段，复用项目 ECharts。 */ ?>
 <section class="match-analysis mb-4" aria-labelledby="analysisTitle">
     <div class="analysis-heading">
-        <div><p class="analysis-kicker">MATCH INSIGHTS · 比赛观察</p>
-            <h3 id="analysisTitle">射门有多准，进球在何时？</h3>
-            <p class="text-muted mb-0">先统一比赛范围，再比较射门准确性与进球记录。</p></div>
+        <div><h3 id="analysisTitle">比赛统计</h3></div>
         <form id="analysisFilters" class="analysis-filters">
             <label>赛事阶段<select id="analysisStage" class="form-select form-select-sm">
                 <option value="">全部阶段</option>
@@ -20,19 +18,19 @@
             <button class="btn btn-sm btn-outline-success" type="submit">刷新数据</button>
         </form>
     </div>
-    <p id="analysisStatus" class="analysis-status" role="status" aria-live="polite">正在读取数据库中的已结束比赛…</p>
+    <p id="analysisStatus" class="analysis-status" role="status" aria-live="polite">加载中…</p>
     <div class="row g-3">
         <div class="col-12 col-xl-6"><div class="chart-box h-100">
             <span class="analysis-number">01</span><h4 class="h5">球队射正率对比</h4>
             <p class="analysis-note">累计射正次数 ÷ 累计射门次数 × 100%；展示有射门数据球队的前 10 名。</p>
             <div id="chartShooting" class="analysis-chart" role="img" aria-label="球队射正率柱状图，下方提供完整数据表"></div>
-            <p class="analysis-note mb-0">射正不等于进球，也不代表整体攻防能力。悬停查看射正／射门次数与覆盖场次；零射门显示“—”。</p>
+            <p class="analysis-note mb-0">悬停查看射正、射门次数和统计场次；零射门显示“—”。</p>
         </div></div>
         <div class="col-12 col-xl-6"><div class="chart-box h-100">
-            <span class="analysis-number">02</span><h4 class="h5">进球原始分钟分布</h4>
-            <p class="analysis-note">同一筛选范围内，按 goal 表记录的整数分钟计数，包含乌龙球，不计点球大战。</p>
-            <div id="chartGoalTiming" class="analysis-chart" role="img" aria-label="进球原始分钟分布柱状图，下方提供完整数据表"></div>
-            <p class="analysis-note mb-0">源表未区分补时与加时：例如 91 分钟不能直接标为加时。柱高表示进球数量，不是每分钟进球概率。</p>
+            <span class="analysis-number">02</span><h4 class="h5">进球时间分布</h4>
+            <p class="analysis-note">按记录分钟统计，含乌龙球，不含点球大战。</p>
+            <div id="chartGoalTiming" class="analysis-chart" role="img" aria-label="进球时间分布柱状图，下方提供完整数据表"></div>
+            <p class="analysis-note mb-0">分钟记录未区分补时与加时；图中数值为进球数。</p>
         </div></div>
     </div>
     <details class="analysis-details"><summary>查看原始次数、覆盖情况与数据来源</summary>
