@@ -2,6 +2,8 @@
 
 本目录中的图片均来自 Wikimedia Commons 上可确认许可的照片，并缩放为网页缩略图。球员详情、阵容卡片及射手榜也会显示作者与来源链接。使用或再分发时请保留对应作者、许可和来源链接。
 
+资讯页横幅照片 `../news-hero-yamal.jpg`：Lamine Yamal Lucas Digne during France v Spain at the 2026 FIFA World Cup，Bryan Berlin / WikiPortraits，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)，[来源](https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Lucas_Digne_France_v_Spain_7.24.26-157.jpg)。图片缩放自原始高分辨率文件，保留原作者与相同许可。
+
 - **Álvaro Fidalgo** (`8.png`) — Selección Nacional de México，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0), [来源](https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Fidalgo.png)。
 - **Carlos Acevedo** (`12.png`) — Selección Nacional de México，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0), [来源](https://commons.wikimedia.org/wiki/File:Carlos_Acevedo.png)。
 - **Israel Reyes** (`15.png`) — PelucheEn ElEstuche，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0), [来源](https://commons.wikimedia.org/wiki/File:Israel_Reyes.png)。

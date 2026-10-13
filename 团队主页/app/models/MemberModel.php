@@ -16,19 +16,30 @@ class MemberModel extends Model
     {
         $rows = $this->query("SELECT * FROM `member` WHERE team_id = ? ORDER BY order_no ASC, id ASC", [$teamId]);
         if ((int)$teamId !== 1) { return $rows; }
+        $hasYangProfile = false;
+        $hasXichunProfile = false;
         foreach ($rows as &$row) {
+            if ((int)$row['id'] === 4 || $row['name'] === '队员丙（占位）') {
+                $row = array_merge($row, YangProfile::data($row['id']));
+                $hasYangProfile = true;
+            }
             if ($row['student_id'] === '2410721' || $row['name'] === '何熹淳') {
                 $row = array_merge($row, XichunProfile::data($row['id']));
-                return $rows;
+                $hasXichunProfile = true;
             }
         }
         unset($row);
-        $rows[] = XichunProfile::data();
+        if (!$hasYangProfile) { $rows[] = YangProfile::data(); }
+        if (!$hasXichunProfile) { $rows[] = XichunProfile::data(); }
         return $rows;
     }
 
     public function findById($id)
     {
+        if ((int)$id === 4) {
+            $row = parent::findById($id);
+            return $row ? array_merge($row, YangProfile::data($row['id'])) : YangProfile::data();
+        }
         if ((int)$id === 2410721) { return XichunProfile::data(); }
         $row = parent::findById($id);
         if ($row && ($row['student_id'] === '2410721' || $row['name'] === '何熹淳')) {

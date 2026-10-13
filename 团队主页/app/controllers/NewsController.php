@@ -16,6 +16,42 @@ class NewsController extends Controller
         $category = trim($_GET['category'] ?? '');
         $newsModel = new NewsModel();
         $news = $newsModel->getPublished($page, 10, $total, $category);
+
+        $nations = (new NationModel())->getAllWithGroup();
+        $players = [];
+        foreach ($news as $article) {
+            if ($article['category'] === '球星') {
+                $players = (new PlayerModel())->getAllWithNation(1, 2000, $playerTotal);
+                break;
+            }
+        }
+
+        foreach ($news as &$article) {
+            $article['visual'] = ['type' => $article['category'], 'image' => '', 'alt' => ''];
+            if ($article['category'] === '球队') {
+                foreach ($nations as $nation) {
+                    if (mb_strpos($article['title'], $nation['name_cn']) !== false) {
+                        $article['visual']['image'] = View::flagSrc($nation['flag'], $nation['name_cn']);
+                        $article['visual']['alt'] = $nation['name_cn'] . '国旗';
+                        break;
+                    }
+                }
+            } elseif ($article['category'] === '球星') {
+                foreach ($players as $player) {
+                    $translatedName = Translate::player($player['name']);
+                    if (
+                        mb_strpos($article['title'], $translatedName) !== false
+                        || mb_strpos($article['title'], $player['name']) !== false
+                    ) {
+                        $article['visual']['image'] = View::playerAvatar($player['id']);
+                        $article['visual']['alt'] = $translatedName . '球员形象';
+                        break;
+                    }
+                }
+            }
+        }
+        unset($article);
+
         $this->render('front/news/index', [
             'title'    => '资讯',
             'news'     => $news,
