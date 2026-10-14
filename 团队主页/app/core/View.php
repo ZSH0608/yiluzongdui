@@ -139,6 +139,13 @@ class View
         return $credits[(string)(int)$id] ?? null;
     }
 
+    /** 种子赛程使用 UTC；显示时显式转换为北京时间，避免服务器时区影响。 */
+    public static function matchTime($value, $format = 'n月j日')
+    {
+        $time = new DateTimeImmutable($value, new DateTimeZone('UTC'));
+        return $time->setTimezone(new DateTimeZone('Asia/Shanghai'))->format($format);
+    }
+
     /**
      * 生成控制器/方法路由链接
      * @param string $controller 控制器名（小写，如 nation）
