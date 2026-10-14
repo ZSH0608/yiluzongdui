@@ -6,12 +6,12 @@
  * 日期  : 2026-10-05
  */
 ?>
-<div class="container">
+<div class="container match-page">
     <h2 class="page-title">赛程与对阵图</h2>
 
     <?php include __DIR__ . '/bracket.php'; ?>
 
-    <h3 class="section-title mt-4">🗓️ 小组赛赛程</h3>
+    <h3 id="group-schedule" class="section-title mt-4">🗓️ 小组赛赛程</h3>
     <div class="row g-3">
         <?php foreach ($groups as $g): ?>
             <div class="col-12 col-md-6">
@@ -21,7 +21,7 @@
                         <tbody>
                         <?php foreach ($groupMatches[$g['group_name']] as $m): ?>
                             <tr>
-                                <td class="text-muted small text-nowrap"><?php echo View::e($m['match_time']); ?></td>
+                                <td class="text-muted small text-nowrap"><?php echo View::e(View::matchTime($m['match_time'], 'Y-m-d H:i')); ?></td>
                                 <td class="text-end"><img class="flag-sm" src="<?php echo View::e(View::flagSrc($m['home_flag'], $m['home_name'])); ?>" alt="<?php echo View::e($m['home_name']); ?>国旗"><?php echo View::e($m['home_name']); ?></td>
                                 <td class="text-center fw-bold"><?php echo (int)$m['home_score']; ?>-<?php echo (int)$m['away_score']; ?></td>
                                 <td><img class="flag-sm" src="<?php echo View::e(View::flagSrc($m['away_flag'], $m['away_name'])); ?>" alt="<?php echo View::e($m['away_name']); ?>国旗"><?php echo View::e($m['away_name']); ?></td>
