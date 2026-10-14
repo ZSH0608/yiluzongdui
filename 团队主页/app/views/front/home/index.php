@@ -1,7 +1,7 @@
 <?php
 /**
  * 文件名: index.php
- * 功能  : 前台首页视图（视频 Hero + 数据概览 + 团队 + 资讯）
+ * 功能  : 前台首页视图（视频 Hero + 团队 + 资讯）
  * 团队  : 一路纵队
  * 日期  : 2026-10-04
  */
@@ -23,19 +23,19 @@
 </div>
 
 <div class="container">
-    <div class="row g-3 mb-4">
-        <div class="col-6 col-md-3"><div class="stat-card"><div class="num"><?php echo $stats['nations']; ?></div><div class="label">参赛球队</div></div></div>
-        <div class="col-6 col-md-3"><div class="stat-card"><div class="num"><?php echo $stats['players']; ?></div><div class="label">参赛球员</div></div></div>
-        <div class="col-6 col-md-3"><div class="stat-card"><div class="num"><?php echo $stats['matches']; ?></div><div class="label">比赛场次</div></div></div>
-        <div class="col-6 col-md-3"><div class="stat-card"><div class="num"><?php echo $stats['goals']; ?></div><div class="label">总进球数</div></div></div>
-    </div>
-
     <h3 class="section-title">👥 团队成员</h3>
     <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3 mb-4">
         <?php foreach ($members as $m): ?>
             <div class="col">
                 <div class="card-custom text-center">
-                    <div class="avatar-circle"><?php echo mb_substr(View::e($m['name']), 0, 1); ?></div>
+                    <?php $memberAvatar = View::memberAvatar($m['avatar'] ?? ''); ?>
+                    <div class="avatar-circle<?php echo $memberAvatar ? ' has-photo' : ''; ?>">
+                        <?php if ($memberAvatar): ?>
+                            <img src="<?php echo View::e($memberAvatar); ?>" alt="<?php echo View::e($m['name']); ?>头像">
+                        <?php else: ?>
+                            <?php echo mb_substr(View::e($m['name']), 0, 1); ?>
+                        <?php endif; ?>
+                    </div>
                     <div class="fw-bold"><?php echo View::e($m['name']); ?></div>
                     <div class="text-muted small"><?php echo View::e($m['role']); ?></div>
                     <a class="small" href="<?php echo View::url('team', 'detail', ['id' => $m['id']]); ?>">查看详情</a>

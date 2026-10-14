@@ -43,8 +43,8 @@ $menuItems = [
             <span class="fw-bold"><?php echo isset($title) ? View::e($title) : '后台管理'; ?></span>
             <div>
                 <span class="me-3">欢迎，<?php echo View::e($_SESSION['admin_name'] ?? ''); ?></span>
-                <a class="btn btn-sm btn-outline-light" href="<?php echo View::url('admin', 'logout'); ?>">退出登录</a>
-                <a class="btn btn-sm btn-outline-light ms-1" href="index.php">前台</a>
+                <a class="btn btn-sm admin-topbar-btn" href="<?php echo View::url('admin', 'logout'); ?>">退出登录</a>
+                <a class="btn btn-sm admin-topbar-btn ms-1" href="index.php">前台</a>
             </div>
         </header>
         <div class="admin-content p-4">

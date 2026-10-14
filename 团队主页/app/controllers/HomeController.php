@@ -21,23 +21,11 @@ class HomeController extends Controller
         $newsModel   = new NewsModel();
         $news        = $newsModel->getPublished(1, 5, $total);
 
-        $nationModel = new NationModel();
-        $playerModel = new PlayerModel();
-        $matchModel  = new MatchModel();
-        $goalModel   = new GoalModel();
-        $stats = [
-            'nations' => $nationModel->count(),
-            'players' => $playerModel->count(),
-            'matches' => $matchModel->count(),
-            'goals'   => $goalModel->count(),
-        ];
-
         $this->render('front/home/index', [
             'title'   => '一路纵队 - 世界杯团队主页',
             'team'    => $team,
             'members' => $members,
             'news'    => $news,
-            'stats'   => $stats,
         ]);
     }
 }

@@ -26,6 +26,5 @@
     <?php endforeach; ?>
 </div>
 <div class="admin-card mt-4">
-    <h5>欢迎使用一路纵队团队主页后台</h5>
-    <p class="text-muted mb-0">左侧菜单可管理球队、球员、比赛、积分榜、资讯、留言、资源与管理员账号。</p>
+    <h5>欢迎使用一路纵队团队主页后台！</h5>
 </div>

@@ -11,7 +11,14 @@
     <div class="card-custom">
         <div class="row">
             <div class="col-md-3 text-center">
-                <div class="avatar-circle mx-auto" style="width:120px;height:120px;font-size:3rem;"><?php echo mb_substr(View::e($member['name']), 0, 1); ?></div>
+                <?php $memberAvatar = View::memberAvatar($member['avatar'] ?? ''); ?>
+                <div class="avatar-circle avatar-circle-lg mx-auto<?php echo $memberAvatar ? ' has-photo' : ''; ?>">
+                    <?php if ($memberAvatar): ?>
+                        <img src="<?php echo View::e($memberAvatar); ?>" alt="<?php echo View::e($member['name']); ?>头像">
+                    <?php else: ?>
+                        <?php echo mb_substr(View::e($member['name']), 0, 1); ?>
+                    <?php endif; ?>
+                </div>
             </div>
             <div class="col-md-9">
                 <h3><?php echo View::e($member['name']); ?> <span class="badge bg-success"><?php echo View::e($member['role']); ?></span></h3>

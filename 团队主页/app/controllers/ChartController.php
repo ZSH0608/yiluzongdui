@@ -12,11 +12,8 @@ class ChartController extends Controller
     /** 数据大屏 */
     public function screen()
     {
-        $nationModel = new NationModel();
-        $topNations  = $nationModel->findAll('1=1', [], 'fifa_rank ASC');
         $this->render('front/chart/screen', [
-            'title'      => '数据大屏',
-            'topNations' => array_slice($topNations, 0, 8),
+            'title'           => '数据大屏',
             'analysisFilters' => (new MatchAnalysisModel())->filters(),
         ]);
     }
@@ -55,38 +52,76 @@ class ChartController extends Controller
         ]]);
     }
 
-    /** 射手榜 TOP10 */
-    public function goal()
-    {
-        $goalModel = new GoalModel();
-        $scorers = $goalModel->getTopScorers(10);
-        $categories = [];
-        $data = [];
-        foreach ($scorers as $s) {
-            $categories[] = $s['player_name'];
-            $data[] = (int)$s['goals'];
-        }
-        $this->json(['code' => 0, 'data' => [
-            'categories' => $categories,
-            'series'     => [['name' => '进球数', 'data' => $data]],
-        ]]);
-    }
-
-    /** 球员身价 TOP15 */
+    /** 球员身价榜（默认 TOP10 倒序；可通过 ids 追加球员） */
     public function market()
     {
         $playerModel = new PlayerModel();
-        $rows = $playerModel->getTopMarketValue(15);
-        $categories = [];
-        $data = [];
+        $ids = isset($_GET['ids']) ? array_filter(array_map('intval', explode(',', (string)$_GET['ids']))) : [];
+        $rows = $ids ? $playerModel->getByIdsOrdered($ids) : $playerModel->getTopMarketValue(10);
+        $items = [];
         foreach ($rows as $r) {
-            $categories[] = $r['name'];
-            $data[] = (float)$r['market_value'];
+            $items[] = [
+                'id'           => (int)$r['id'],
+                'name'         => $r['name'],
+                'name_cn'      => Translate::player($r['name']),
+                'nation_name'  => $r['nation_name'] ?? '',
+                'market_value' => (float)$r['market_value'],
+                'avatar'       => View::playerAvatar($r['id']),
+            ];
         }
+        // ECharts 类目轴自下而上，倒序传入使身价最高者显示在顶部
+        $items = array_reverse($items);
         $this->json(['code' => 0, 'data' => [
-            'categories' => $categories,
-            'series'     => [['name' => '身价(万欧)', 'data' => $data]],
+            'items'  => $items,
+            'series' => [['name' => '身价(万欧)', 'data' => array_column($items, 'market_value')]],
         ]]);
+    }
+
+    /** 身价榜「添加球员」选择面板数据（中文名） */
+    public function playerOptions()
+    {
+        $q = trim((string)($_GET['q'] ?? ''));
+        $playerModel = new PlayerModel();
+        // 中文关键词：先取一批高身价球员再按译名过滤；英文关键词走 SQL LIKE
+        $isCn = $q !== '' && preg_match('/[\x{4e00}-\x{9fff}]/u', $q);
+        $rows = $isCn
+            ? $playerModel->getTopMarketValue(200)
+            : $playerModel->searchForPicker($q, 60);
+
+        $list = [];
+        foreach ($rows as $r) {
+            $nameCn = Translate::player($r['name']);
+            if ($isCn && mb_strpos($nameCn, $q) === false && mb_strpos($r['nation_name'] ?? '', $q) === false) {
+                continue;
+            }
+            $list[] = [
+                'id'           => (int)$r['id'],
+                'name_cn'      => $nameCn,
+                'nation_name'  => $r['nation_name'] ?? '',
+                'market_value' => (float)$r['market_value'],
+                'avatar'       => View::playerAvatar($r['id']),
+            ];
+            if (count($list) >= 40) {
+                break;
+            }
+        }
+        $this->json(['code' => 0, 'data' => $list]);
+    }
+
+    /** 雷达图「添加球队」选择面板 */
+    public function nationOptions()
+    {
+        $nationModel = new NationModel();
+        $rows = $nationModel->findAll('1=1', [], 'fifa_rank ASC');
+        $list = [];
+        foreach ($rows as $r) {
+            $list[] = [
+                'id'      => (int)$r['id'],
+                'name_cn' => $r['name_cn'],
+                'flag'    => View::flagSrc($r['flag'], $r['name_cn']),
+            ];
+        }
+        $this->json(['code' => 0, 'data' => $list]);
     }
 
     /** 赞助商行业分布（饼图） */
@@ -132,16 +167,21 @@ class ChartController extends Controller
         ]]);
     }
 
-    /** 球队实力雷达图（FIFA排名/近期胜率/场均进球/阵容身价 四维） */
+    /** 球队实力雷达图（默认空；由前端传入 ids 后绘制对比） */
     public function radar()
     {
-        $ids = isset($_GET['ids']) ? array_filter(array_map('intval', explode(',', $_GET['ids']))) : [];
-        $nationModel = new NationModel();
-        if (count($ids) < 2) {
-            $top = $nationModel->findAll('1=1', [], 'fifa_rank ASC');
-            $ids = array_slice(array_column($top, 'id'), 0, 4);
+        $ids = isset($_GET['ids']) ? array_filter(array_map('intval', explode(',', (string)$_GET['ids']))) : [];
+        $indicator = [
+            ['name' => 'FIFA排名得分', 'max' => 100],
+            ['name' => '近期胜率(%)', 'max' => 100],
+            ['name' => '场均进球', 'max' => 4],
+            ['name' => '阵容身价', 'max' => 100],
+        ];
+        if (!$ids) {
+            $this->json(['code' => 0, 'data' => ['indicator' => $indicator, 'series' => []]]);
         }
 
+        $nationModel   = new NationModel();
         $standingModel = new StandingModel();
         $playerModel   = new PlayerModel();
         $standings = $standingModel->getAllWithNation();
@@ -174,18 +214,12 @@ class ChartController extends Controller
         }
 
         if (!$marketVals) {
-            $this->json(['code' => 0, 'data' => ['indicator' => [], 'series' => []]]);
+            $this->json(['code' => 0, 'data' => ['indicator' => $indicator, 'series' => []]]);
         }
         $maxM = max($marketVals);
         $minM = min($marketVals);
         $rangeM = ($maxM - $minM) ?: 1;
 
-        $indicator = [
-            ['name' => 'FIFA排名得分', 'max' => 100],
-            ['name' => '近期胜率(%)', 'max' => 100],
-            ['name' => '场均进球', 'max' => 4],
-            ['name' => '阵容身价', 'max' => 100],
-        ];
         $series = [];
         foreach ($ids as $id) {
             if (!isset($raw[$id])) {

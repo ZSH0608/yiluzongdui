@@ -9,17 +9,25 @@
  */
 class AdminPlayerController extends AdminController
 {
-    /** 球员列表（分页） */
+    /** 球员列表（分页 + 球员名/球队名搜索） */
     public function index()
     {
         $this->auth();
         $page = max(1, (int)($_GET['page'] ?? 1));
         $pageSize = 20;
+        $q = trim((string)($_GET['q'] ?? ''));
+        if (mb_strlen($q) > 40) {
+            $q = mb_substr($q, 0, 40);
+        }
         $playerModel = new PlayerModel();
-        $players = $playerModel->getAllWithNation($page, $pageSize, $total);
+        $players = $playerModel->getAllWithNation($page, $pageSize, $total, $q);
         $this->render('admin/player/index', [
-            'title' => '球员管理', 'players' => $players,
-            'page' => $page, 'pageSize' => $pageSize, 'total' => $total,
+            'title'    => '球员管理',
+            'players'  => $players,
+            'page'     => $page,
+            'pageSize' => $pageSize,
+            'total'    => $total,
+            'q'        => $q,
         ], 'layouts/admin');
     }
 

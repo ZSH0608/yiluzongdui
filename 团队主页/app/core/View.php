@@ -88,6 +88,26 @@ class View
         return $code === null ? '' : self::asset('images/flags/' . $code . '.png');
     }
 
+    /** 成员头像：avatar 字段为相对 assets 路径时返回可用 URL，否则空字符串。 */
+    public static function memberAvatar($avatar)
+    {
+        $avatar = trim((string)$avatar);
+        if ($avatar === '') {
+            return '';
+        }
+        if (preg_match('#^https?://#i', $avatar)) {
+            return $avatar;
+        }
+        $avatar = ltrim(str_replace('\\', '/', $avatar), '/');
+        if (strpos($avatar, 'assets/') === 0) {
+            $avatar = substr($avatar, 7);
+        }
+        if (is_file(APP_ROOT . '/public/assets/' . $avatar)) {
+            return self::asset($avatar);
+        }
+        return '';
+    }
+
     /** 优先使用管理员上传或已授权的本地球员照片；缺失时显示备用插画。 */
     public static function playerAvatar($id)
     {
@@ -132,7 +152,7 @@ class View
     }
 
     /**
-     * 生成分页 HTML（Bootstrap 5 风格，保留 c/a 参数）
+     * 生成分页 HTML（窗口页码 + 可换行多行，保留 c/a 等查询参数）
      * @param int    $total    总记录数
      * @param int    $pageSize 每页条数
      * @param int    $page     当前页
@@ -140,16 +160,54 @@ class View
      */
     public static function pagination($total, $pageSize, $page, $baseUrl = 'index.php')
     {
-        $totalPages = max(1, (int)ceil($total / $pageSize));
+        $totalPages = max(1, (int)ceil($total / max(1, (int)$pageSize)));
         if ($totalPages <= 1) {
             return '';
         }
-        $html = '<nav aria-label="分页"><ul class="pagination">';
-        for ($i = 1; $i <= $totalPages; $i++) {
+        $page = max(1, min((int)$page, $totalPages));
+        $sep = strpos($baseUrl, '?') === false ? '?' : '&';
+
+        $pages = self::paginationWindow($page, $totalPages, 2);
+        $html = '<nav class="pager-wrap" aria-label="分页">';
+        $html .= '<div class="pager-meta">第 ' . $page . ' / ' . $totalPages . ' 页</div>';
+        $html .= '<ul class="pagination pagination-multiline">';
+
+        $prevDisabled = $page <= 1 ? ' disabled' : '';
+        $prevHref = $page <= 1 ? '#' : $baseUrl . $sep . 'page=' . ($page - 1);
+        $html .= '<li class="page-item' . $prevDisabled . '"><a class="page-link" href="' . $prevHref . '">上一页</a></li>';
+
+        $prev = 0;
+        foreach ($pages as $i) {
+            if ($prev && $i > $prev + 1) {
+                $html .= '<li class="page-item disabled"><span class="page-link">…</span></li>';
+            }
             $active = $i == $page ? ' active' : '';
-            $html .= '<li class="page-item' . $active . '"><a class="page-link" href="' . $baseUrl . '&page=' . $i . '">' . $i . '</a></li>';
+            $html .= '<li class="page-item' . $active . '"><a class="page-link" href="' . $baseUrl . $sep . 'page=' . $i . '">' . $i . '</a></li>';
+            $prev = $i;
         }
+
+        $nextDisabled = $page >= $totalPages ? ' disabled' : '';
+        $nextHref = $page >= $totalPages ? '#' : $baseUrl . $sep . 'page=' . ($page + 1);
+        $html .= '<li class="page-item' . $nextDisabled . '"><a class="page-link" href="' . $nextHref . '">下一页</a></li>';
         $html .= '</ul></nav>';
         return $html;
+    }
+
+    /** 生成带首尾与当前窗口的页码列表 */
+    private static function paginationWindow($page, $totalPages, $radius = 2)
+    {
+        $set = [1, $totalPages];
+        for ($i = $page - $radius; $i <= $page + $radius; $i++) {
+            if ($i >= 1 && $i <= $totalPages) {
+                $set[] = $i;
+            }
+        }
+        // 页数不多时全部展开，交给 CSS 多行换行展示
+        if ($totalPages <= 20) {
+            $set = range(1, $totalPages);
+        }
+        $set = array_values(array_unique($set));
+        sort($set, SORT_NUMERIC);
+        return $set;
     }
 }

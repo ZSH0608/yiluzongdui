@@ -22,7 +22,14 @@
         <?php foreach ($members as $m): ?>
             <div class="col-6 col-md-4 col-lg-3">
                 <div class="card-custom text-center h-100">
-                    <div class="avatar-circle"><?php echo mb_substr(View::e($m['name']), 0, 1); ?></div>
+                    <?php $memberAvatar = View::memberAvatar($m['avatar'] ?? ''); ?>
+                    <div class="avatar-circle<?php echo $memberAvatar ? ' has-photo' : ''; ?>">
+                        <?php if ($memberAvatar): ?>
+                            <img src="<?php echo View::e($memberAvatar); ?>" alt="<?php echo View::e($m['name']); ?>头像">
+                        <?php else: ?>
+                            <?php echo mb_substr(View::e($m['name']), 0, 1); ?>
+                        <?php endif; ?>
+                    </div>
                     <div class="fw-bold"><?php echo View::e($m['name']); ?></div>
                     <div class="text-muted small mb-1"><?php echo View::e($m['role']); ?></div>
                     <?php if ($m['student_id']): ?><div class="text-muted small"><?php echo View::e($m['student_id']); ?></div><?php endif; ?>
