@@ -1,0 +1,276 @@
+# 球员图片来源
+
+Wikimedia Commons 照片保留原作者和许可；FotMob、Sporting CP 官方照片标明原权利人，不标记为开放许可。
+
+- 8 · Álvaro Fidalgo：[来源](https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Fidalgo.png) · Selección Nacional de México · CC BY 3.0
+- 12 · Carlos Acevedo：[来源](https://commons.wikimedia.org/wiki/File:Carlos_Acevedo.png) · Selección Nacional de México · CC BY 3.0
+- 15 · Israel Reyes：[来源](https://commons.wikimedia.org/wiki/File:Israel_Reyes.png) · PelucheEn ElEstuche · CC BY 3.0
+- 16 · Julián Andrés Quiñones：[来源](https://commons.wikimedia.org/wiki/File:Juli%C3%A1n_Qui%C3%B1ones.png) · Selección Nacional de México · CC BY 3.0
+- 17 · Orbelín Pineda：[来源](https://commons.wikimedia.org/wiki/File:Orbel%C3%ADn_Pineda.png) · Selección Nacional de México · CC BY 3.0
+- 37 · Themba Zwane：[来源](https://commons.wikimedia.org/wiki/File:Red_Card_M%C3%A9xico_vs_South_Africa_2026_(cropped).jpg) · Omar David Sandoval Sida · CC BY 4.0
+- 38 · Thapelo Maseko：[来源](https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066145739.jpg) · Carlo Bruil Fotografie · CC BY 2.0
+- 80 · David Zima：[来源](https://commons.wikimedia.org/wiki/File:David_Zima_CZE-KUW_2021-11-11_(cropped).jpg) · Tadeáš Bednarz · CC BY-SA 4.0
+- 88 · Patrik Schick：[来源](https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3672_by_Stepro.jpg) · Steffen Prößdorf · CC BY-SA 4.0
+- 89 · Jan Kuchta：[来源](https://commons.wikimedia.org/wiki/File:Jan_Kuchta_2022.jpg) · Антон Зайцев · CC BY-SA 3.0
+- 125 · Jonathan Osorio：[来源](https://commons.wikimedia.org/wiki/File:Jonathan_Osorio_Canada_v_Qatar_18_June_2026-029.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 130 · Jayden Nelson：[来源](https://commons.wikimedia.org/wiki/File:Jayden_Nelson_Canada_v_Qatar_18_June_2026-032.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 131 · Nikola Vasilj：[来源](https://commons.wikimedia.org/wiki/File:2025-04-23_-_FC_St_Pauli_-_Nikola_Vasilj_(cropped).jpg) · Lanthan2003 · CC BY-SA 4.0
+- 183 · Gregor Kobel：[来源](https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93090.jpg) · Sandro Halank, Wikimedia Commons · CC BY-SA 4.0
+- 186 · Nico Elvedi：[来源](https://commons.wikimedia.org/wiki/File:Wales-Switzerland_match_at_Euro_2020_in_Baku_(cropped).jpg) · Press Service of the President of the Republic of Azerbaijan · CC BY 4.0
+- 192 · Granit Xhaka：[来源](https://commons.wikimedia.org/wiki/File:Granit_Xhaka_(cropped).jpg) · @cfcunofficial (Chelsea Debs) London from London, UK · CC BY-SA 2.0
+- 193 · Dan Ndoye：[来源](https://commons.wikimedia.org/wiki/File:Lens_-_Nice_(23-01-2021)_52.jpg) · Supporterhéninois · CC0
+- 214 · Sandro Alex：[来源](https://commons.wikimedia.org/wiki/File:Sandro_Alex_em_fevereiro_de_2015.jpg) · Luis Macedo · CC BY 3.0
+- 215 · José Vinicius (Vinícius Júnior)：[来源](https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 235 · Yassine Bounou：[来源](https://commons.wikimedia.org/wiki/File:Yassine_Bounou_Brazil_V_Morocco_13_June_2026-169.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 236 · Achraf Hakimi：[来源](https://commons.wikimedia.org/wiki/File:Achraf_Hakimi_Morocco_v_Norway_7_June_2026-16.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 237 · Noussair Mazraoui：[来源](https://commons.wikimedia.org/wiki/File:Noussair_Mazraoui_France_v_Morocco_9_July_2026-125_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 238 · Sofyan Amrabat：[来源](https://commons.wikimedia.org/wiki/File:Sofyan_Amrabat_Brazil_V_Morocco_13_June_2026-63.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 240 · Ayyoub Bouaddi：[来源](https://commons.wikimedia.org/wiki/File:Ayyoub_Bouaddi_Morocco_v_Norway_7_June_2026-71_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 241 · Chemsdine Talbi：[来源](https://commons.wikimedia.org/wiki/File:Chemsdine_Talbi_Brazil_V_Morocco_13_June_2026-203.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 243 · Soufiane Rahimi：[来源](https://commons.wikimedia.org/wiki/File:Soufiane_Rahimi_France_v_Morocco_9_July_2026-205.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 245 · Ismael Saibari：[来源](https://commons.wikimedia.org/wiki/File:Ismael_Saibari_Brazil_V_Morocco_13_June_2026-152.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 247 · Zakaria El Ouahdi：[来源](https://commons.wikimedia.org/wiki/File:Zakaria_El_Ouahdi_France_v_Morocco_9_July_2026-202.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 249 · Samir El Mourabet：[来源](https://commons.wikimedia.org/wiki/File:Samir_El_Mourabet_vs_Paraguay_(cropped).jpg) · Abdelali Bentarki · CC BY 4.0
+- 252 · Chadi Riad：[来源](https://commons.wikimedia.org/wiki/File:Chadi_Riad_France_v_Morocco_9_July_2026-079.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 253 · Youssef Belammari：[来源](https://commons.wikimedia.org/wiki/File:Youssef_Belammari_France_v_Morocco_9_July_2026-136.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 254 · Ayoub El Kaabi：[来源](https://commons.wikimedia.org/wiki/File:Ayoub_El_Kaabi_France_v_Morocco_9_July_2026-131.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 256 · Ahmed Reda Tagnaouti：[来源](https://commons.wikimedia.org/wiki/File:Ahmed_Reda_Tagnaouti_Morocco_v_Norway_7_June_2026-18.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 257 · Bilal El Khannouss：[来源](https://commons.wikimedia.org/wiki/File:Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 259 · Redouane Halhal：[来源](https://commons.wikimedia.org/wiki/File:Redouane_Halhal_France_v_Morocco_9_July_2026-134.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 261 · Johny Placide：[来源](https://commons.wikimedia.org/wiki/File:Johny_Placide_in_Tsarsko_selo.jpg) · Biser Todorov · CC BY-SA 4.0
+- 269 · Duckens Nazon：[来源](https://commons.wikimedia.org/wiki/File:2025_Iran_Football_Premier_League_Esteghlal_and_Zob_Ahan_football_match_3_Mehr_(cropped).jpg) · Fouad Ashtari · CC BY 4.0
+- 277 · Danley Jean Jacques：[来源](https://commons.wikimedia.org/wiki/File:Danley_Jean_Jacques_Philadelphia_Union_New_York_City_FC_Nov_23_2025-062_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 278 · Wilson Isidor：[来源](https://commons.wikimedia.org/wiki/File:Wilson_Isidor_2022.jpg) · Антон Зайцев · CC BY-SA 3.0
+- 282 · Jean-Kévin Duverne：[来源](https://commons.wikimedia.org/wiki/File:RC_Lens_-_FC_Nantes_(28-10-2023)_17.jpg) · Supporterhéninois · CC0
+- 292 · Kieran Tierney：[来源](https://commons.wikimedia.org/wiki/File:Kieran_Tierney_Scotland_v_Bolivia_6_June_2026-6.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 297 · Ryan Christie：[来源](https://commons.wikimedia.org/wiki/File:Ryan_Christie_Scotland_v_Bolivia_6_June_2026-33.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 305 · Lewis Ferguson：[来源](https://commons.wikimedia.org/wiki/File:Lewis_Ferguson_Scotland_v_Bolivia_6_June_2026-52.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 306 · Lawrence Shankland：[来源](https://commons.wikimedia.org/wiki/File:Lawrence_Shankland_Scotland_v_Bolivia_6_June_2026-66.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 310 · Anthony Ralston：[来源](https://commons.wikimedia.org/wiki/File:Anthony_Ralston_Scotland_v_Bolivia_6_June_2026-9_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 317 · Antonee Robinson：[来源](https://commons.wikimedia.org/wiki/File:Antonee_Robinson_Australia_v_USA_19_June_2026-24_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 327 · Cristian Roldan：[来源](https://commons.wikimedia.org/wiki/File:Cristian_Roldan_Belgium_v_USA_6_July_2026-031.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 338 · Alejandro Zendejas：[来源](https://commons.wikimedia.org/wiki/File:Alex_Zendejas_Belgium_v_USA_6_July_2026-271.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 345 · Ramón Sosa：[来源](https://commons.wikimedia.org/wiki/File:Ramon_Sosa_France_v_Paraguay_4_July_2026-049.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 364 · Alexandro Maidana：[来源](https://commons.wikimedia.org/wiki/File:Alexandro_Maidana_France_v_Paraguay_4_July_2026-019.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 367 · Alessandro Circati：[来源](https://commons.wikimedia.org/wiki/File:Alessandro_Circati_Australia_v_USA_19_June_2026-17.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 374 · Ajdin Hrustic：[来源](https://commons.wikimedia.org/wiki/File:Ajdin_Hrustic_Australia_v_USA_19_June_2026-262.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 380 · Aziz Behich：[来源](https://commons.wikimedia.org/wiki/File:Aziz_Behich_Australia_v_USA_19_June_2026-22.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 381 · Nestory Irankunda：[来源](https://commons.wikimedia.org/wiki/File:Nestory_Irankunda_Australia_v_USA_19_June_2026-241_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 384 · Cristian Volpato：[来源](https://commons.wikimedia.org/wiki/File:Cristian_Volpato_Australia_v_USA_19_June_2026-89.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 389 · Lucas Herrington：[来源](https://commons.wikimedia.org/wiki/File:Lucas_Herrington_Australia_v_USA_19_June_2026-98_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 393 · Merih Demiral：[来源](https://commons.wikimedia.org/wiki/File:Merih_Demiral_2026.jpg) · OmarZi64 · CC BY 4.0
+- 412 · Kaan Ayhan：[来源](https://commons.wikimedia.org/wiki/File:Kaan-Ayhan-08-2019.jpg) · Fuguito · CC BY-SA 4.0
+- 415 · Samet Akaydin：[来源](https://commons.wikimedia.org/wiki/File:SAMETAKAYD%C4%B0N_4.jpg) · http://www.keciorengucu.org.tr/tr/futbolcular-4/samet-akaydin-485.html · CC BY-SA 4.0
+- 419 · Waldemar Anton：[来源](https://commons.wikimedia.org/wiki/File:Waldemar_Anton_Ecuador_v_Germany_25_June_2026-062.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 426 · Jamal Musiala：[来源](https://commons.wikimedia.org/wiki/File:Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 427 · Nick Woltemade：[来源](https://commons.wikimedia.org/wiki/File:Nick_Woltemade_Ecuador_v_Germany_25_June_2026-069.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 428 · Oliver Baumann：[来源](https://commons.wikimedia.org/wiki/File:Oliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 430 · Maximilian Beier：[来源](https://commons.wikimedia.org/wiki/File:Maximilian_Beier_Ecuador_v_Germany_25_June_2026-152.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 436 · Nadiem Amiri：[来源](https://commons.wikimedia.org/wiki/File:Nadiem_Amiri_Ecuador_v_Germany_25_June_2026-158.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 438 · David Raum：[来源](https://commons.wikimedia.org/wiki/File:David_Raum_Ecuador_v_Germany_25_June_2026-117.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 440 · Malick Thiaw：[来源](https://commons.wikimedia.org/wiki/File:Malick_Thiaw_Ecuador_v_Germany_25_June_2026-230_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 442 · Deniz Undav：[来源](https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 448 · Godfried Roemeratoe：[来源](https://commons.wikimedia.org/wiki/File:Godfried_Roemeratoe.JPG) · Hans Reefman · CC BY-SA 4.0
+- 469 · Yahia Fofana：[来源](https://commons.wikimedia.org/wiki/File:Yahia_Fofana_Cote_D%27Ivoire_v_Ecuador_14_June_2026-170_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 470 · Ousmane Diomande：[来源](https://commons.wikimedia.org/wiki/File:Ousmane_Diomand%C3%A9_Cote_D%27Ivoire_v_Ecuador_14_June_2026-58.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 478 · Simon Adingra：[来源](https://commons.wikimedia.org/wiki/File:Simon_Adingra_Cote_D%27Ivoire_v_Ecuador_14_June_2026-60.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 479 · Yan Diomande：[来源](https://commons.wikimedia.org/wiki/File:Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 483 · Amad Diallo：[来源](https://commons.wikimedia.org/wiki/File:Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_(cropped_2).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 493 · Parfait Guiagon：[来源](https://commons.wikimedia.org/wiki/File:Parfait_Guiagon_Cote_D%27Ivoire_v_Ecuador_14_June_2026-27_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 503 · John Yeboah：[来源](https://commons.wikimedia.org/wiki/File:John_Yeboah_Cote_D%27Ivoire_v_Ecuador_14_June_2026-132_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 521 · Bart Verbruggen：[来源](https://commons.wikimedia.org/wiki/File:Bart_Verbruggen.png) · AFC Bournemouth · CC BY 4.0
+- 530 · Memphis Depay：[来源](https://commons.wikimedia.org/wiki/File:Memphis_Depay_2019.jpg) · Derivative work:  Joe Sins · CC BY-SA 4.0
+- 538 · Donyell Malen：[来源](https://commons.wikimedia.org/wiki/File:DONYELL_MALEN_%E2%80%93_2023.08.12_(02).jpg) · Sandro Halank, Wikimedia Commons · CC BY-SA 4.0
+- 540 · Teun Koopmeiners：[来源](https://commons.wikimedia.org/wiki/File:Teun_Koopmeiners_Manchester_United_v_Atalanta_BC,_20_October_2021_(12)_(cropped).jpg) · Ardfern · CC BY-SA 4.0
+- 547 · Zion Suzuki：[来源](https://commons.wikimedia.org/wiki/File:ZION_SUZUKI_-_JPN_vs_THA_-_Friendly_Match_-_2024.01.01.jpg) · RuinDig/Yuki Uchida · CC BY 4.0
+- 548 · Yukinari Sugawara：[来源](https://commons.wikimedia.org/wiki/File:4822940_AE7I9740_-_Yukinari_Sugawara.jpg) · Foad Ashtari · CC BY 4.0
+- 553 · Ao Tanaka：[来源](https://commons.wikimedia.org/wiki/File:Ao_Tanaka_13092025_(1)_(cropped).jpg) · Timmy96 · CC0
+- 554 · Takefusa Kubo：[来源](https://commons.wikimedia.org/wiki/File:Takefusa_Kubo.jpg) · Ali Mohammed Mahdi · CC BY-SA 4.0
+- 557 · Daizen Maeda：[来源](https://commons.wikimedia.org/wiki/File:Celtic-20240722-018_(cropped).jpg) · Hameltion · CC BY-SA 4.0
+- 559 · Keito Nakamura：[来源](https://commons.wikimedia.org/wiki/File:Nakamura_asse_sr_2425.png) · Paté kroute · CC0
+- 561 · Daichi Kamada：[来源](https://commons.wikimedia.org/wiki/File:2022128173756_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0725_-_AK8I7460_(Daichi_Kamada_cropped).jpg) · Sven Mandel · CC BY-SA 4.0
+- 563 · Yuito Suzuki：[来源](https://commons.wikimedia.org/wiki/File:Suzuki_(2023).png) · 3point.dk · CC BY 3.0
+- 564 · Ayase Ueda：[来源](https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda_02).jpg) · Carlo Bruil Fotografie · CC BY 2.0
+- 568 · Takehiro Tomiyasu：[来源](https://commons.wikimedia.org/wiki/File:Takehiro_Tomiyasu,_2019_AFC_Asian_Cup_1.jpg) · Amir Ostovari · CC BY 4.0
+- 569 · Tomoki Hayakawa：[来源](https://commons.wikimedia.org/wiki/File:J1League-Football-2026-2027---YokohamaFM-and-Kashima---2026-08-07_00057_(cropped)-Tomoki-Hayakawa.jpg) · RuinDig/Yuki Uchida · CC BY 4.0
+- 581 · Alexander Isak：[来源](https://commons.wikimedia.org/wiki/File:Alexander_Isak_-_Sweden_-_Greece21_(cropped).jpg) · Mikael Hervestad · CC BY-SA 4.0
+- 585 · Ken Sema：[来源](https://commons.wikimedia.org/wiki/File:Ken_Sema_France_v_Sweden_6.30.26-007.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 586 · Hjalmar Ekdal：[来源](https://commons.wikimedia.org/wiki/File:Hjalmar_Ekdal_France_v_Sweden_6.30.26-015.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 590 · Yasin Ayari：[来源](https://commons.wikimedia.org/wiki/File:Yasin_Ayari_-_Sweden_-_Greece20_(cropped).jpg) · Mikael Hervestad · CC BY-SA 4.0
+- 594 · Besfort Zeneli：[来源](https://commons.wikimedia.org/wiki/File:Besfort_Zeneli_France_v_Sweden_6.30.26-148.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 606 · Elias Saad：[来源](https://commons.wikimedia.org/wiki/File:2025-04-23_-_FC_St_Pauli_-_Elias_Saad.jpg) · Lanthan2003 · CC BY-SA 4.0
+- 607 · Hazem Mastouri：[来源](https://commons.wikimedia.org/wiki/File:Hazem_Mastouri_2026.jpg) · Анна Мейер · CC BY-SA 3.0
+- 608 · Hannibal Mejbri：[来源](https://commons.wikimedia.org/wiki/File:Hannibal_Mejbri_26042025_(1).jpg) · Timmy96 · CC0
+- 611 · Rani Khedira：[来源](https://commons.wikimedia.org/wiki/File:Rani_Khedira_2023.jpg) · Nonametells · CC BY-SA 4.0
+- 616 · Rayan Elloumi：[来源](https://commons.wikimedia.org/wiki/File:Rayan_Elloumi,_Vancouver_Whitecaps_FC_v_Sporting_Kansas_City_2026-04-17_(cropped).jpg) · IDontHaveSkype · CC BY 4.0
+- 618 · Yan Valery：[来源](https://commons.wikimedia.org/wiki/File:Sheffield_Wednesday%27s_Starting_Eleven_18102025_(1)_(cropped).jpg) · Timmy96 · CC0
+- 631 · Kevin De Bruyne：[来源](https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 633 · Romelu Lukaku：[来源](https://commons.wikimedia.org/wiki/File:Romelu_Lukaku_Belgium_v_USA_6_July_2026-038.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 634 · Leandro Trossard：[来源](https://commons.wikimedia.org/wiki/File:Leandro_Trossard_Belgium_v_USA_6_July_2026-258.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 636 · Senne Lammens：[来源](https://commons.wikimedia.org/wiki/File:Senne_Lammens_USMNT_v_Belgium_Mar_28_2026-98_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 640 · Koni De Winter：[来源](https://commons.wikimedia.org/wiki/File:Koni_De_Winter_USMNT_v_Belgium_Mar_28_2026-36_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 644 · Hans Vanaken：[来源](https://commons.wikimedia.org/wiki/File:Hans_Vanaken_Belgium_v_USA_6_July_2026-035.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 645 · Timothy Castagne：[来源](https://commons.wikimedia.org/wiki/File:Timothy_Castagne_USMNT_v_Belgium_Mar_28_2026-17_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 649 · Nathan Ngoy：[来源](https://commons.wikimedia.org/wiki/File:Nathan_Ngoy_Belgium_v_USA_6_July_2026-009.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 650 · Matias Fernandez-Pardo：[来源](https://commons.wikimedia.org/wiki/File:Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 678 · Saleh Hardani：[来源](https://commons.wikimedia.org/wiki/File:Esteghlal_Celebrate_IPL_Title_Win_at_Azadi_Stadium_-_020.jpg) · Mehdi Zare · CC BY 4.0
+- 680 · Shojae Khalilzadeh：[来源](https://commons.wikimedia.org/wiki/File:Shoja_Khalilzadeh_at_Fars_News_Agency.jpg) · Majid Moradian · CC BY 4.0
+- 681 · Milad Mohammadi：[来源](https://commons.wikimedia.org/wiki/File:Milad_Mohammadi_for_Iran.jpg) · TheFarbod · CC BY-SA 4.0
+- 682 · Saeid Ezatolahi：[来源](https://commons.wikimedia.org/wiki/File:Saeid_Ezatolahi_at_Iran_training_2018.jpg) · Shahabodin Vajedi · CC BY 4.0
+- 683 · Alireza Jahanbakhsh：[来源](https://commons.wikimedia.org/wiki/File:2022_FIFA_World_Cup_England_6%E2%80%932_Iran_-_(26)_(cropped).jpg) · مهدی مریزاد · CC BY 4.0
+- 685 · Mehdi Taremi：[来源](https://commons.wikimedia.org/wiki/File:Iran_-_Japan,_AFC_Asian_Cup_2019_42_(cropped).jpg) · Parto Joghataee · CC BY 4.0
+- 686 · Mehdi Ghayedi：[来源](https://commons.wikimedia.org/wiki/File:Esteghlal_FC_vs_Tractor_FC,_18_May_2023_-_04.jpg) · Amir Ostovari · CC BY 4.0
+- 687 · Ali Alipour：[来源](https://commons.wikimedia.org/wiki/File:Persepolis_F.C._v_Shahr_Khodro_F.C.,_27_February_2020_(13)_(cropped).jpg) · Mahdi Zare - Akbar Dadashzadeh · CC BY 4.0
+- 693 · Arya Yousefi：[来源](https://commons.wikimedia.org/wiki/File:YousefiCropped.jpg) · Hanfth · CC BY-SA 4.0
+- 694 · Amirhossein Hosseinzadeh：[来源](https://commons.wikimedia.org/wiki/File:Esteghlal_FC_in_training,_29_September_2021_-_09.jpg) · mojnews · CC BY 4.0
+- 695 · Ali Nemati：[来源](https://commons.wikimedia.org/wiki/File:Mes_Rafsanjan_F.C._vs_Persepolis_F.C.,_19_November_2021_2.jpg) · Mahdi Zare · CC BY 4.0
+- 699 · Ramin Rezaeian：[来源](https://commons.wikimedia.org/wiki/File:Ramin_Rezaeian_in_Sepahan.jpg) · Meysam Ahmadi · CC BY 4.0
+- 712 · Sarpreet Singh：[来源](https://commons.wikimedia.org/wiki/File:Sarpreet_Singh_Training_2019-07-28_FC_Bayern_Munich.png) · Mrsmiis · CC BY-SA 4.0
+- 718 · Finn Surman：[来源](https://commons.wikimedia.org/wiki/File:Finn_Surman.jpg) · Macosal · CC BY-SA 4.0
+- 719 · Kosta Barbarouses：[来源](https://commons.wikimedia.org/wiki/File:Kosta_Barbarousas_Training.JPG) · Olidaman · CC BY-SA 3.0
+- 729 · David Raya：[来源](https://commons.wikimedia.org/wiki/File:David_Raya_Argentina_v_Spain_19_July_2026-003_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 730 · Marc Pubill：[来源](https://commons.wikimedia.org/wiki/File:Marc_Pubill_Argentina_v_Spain_19_July_2026-312.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 733 · Marcos Llorente：[来源](https://commons.wikimedia.org/wiki/File:Marcos_Llorente_France_v_Spain_7.24.26-020.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 734 · Mikel Merino：[来源](https://commons.wikimedia.org/wiki/File:Mikel_Merino_France_v_Spain_7.24.26-241_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 735 · Ferran Torres：[来源](https://commons.wikimedia.org/wiki/File:Ferran_Torres_France_v_Spain_7.24.26-237_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 741 · Joan Garcia：[来源](https://commons.wikimedia.org/wiki/File:P20260719DT-1994_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_(cropped).jpg) · The White House · Public domain
+- 742 · Aymeric Laporte：[来源](https://commons.wikimedia.org/wiki/File:Aymeric_Laporte_Argentina_v_Spain_19_July_2026-067_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 749 · Mikel Oyarzabal：[来源](https://commons.wikimedia.org/wiki/File:Mikel_Oyarzabal_France_v_Spain_7.24.26-161_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 752 · Marc Cucurella：[来源](https://commons.wikimedia.org/wiki/File:Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 754 · Borja Iglesias：[来源](https://commons.wikimedia.org/wiki/File:Borja_Iglesias_Argentina_v_Spain_19_July_2026-253_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 817 · Facundo Pellistri：[来源](https://commons.wikimedia.org/wiki/File:Facundo_Pellistri_WC2022.jpg) · Hossein Zohrevand · CC BY 4.0
+- 819 · Guillermo Varela：[来源](https://commons.wikimedia.org/wiki/File:Guillermo_Varela_2022.jpg) · Антон Зайцев · CC BY-SA 3.0
+- 822 · Mathías Olivera：[来源](https://commons.wikimedia.org/wiki/File:Math%C3%ADas_Olivera_WC2022.jpg) · Hossein Zohrevand · CC BY 4.0
+- 831 · Juan Manuel Sanabria：[来源](https://commons.wikimedia.org/wiki/File:Juan_Manuel_Sanabria_speaking_with_Salt_City_FC.png) · Salt City FC · CC BY 4.0
+- 835 · Lucas Digne：[来源](https://commons.wikimedia.org/wiki/File:Lucas_Digne_France_v_Norway_26_June_26-043.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 839 · Masour Ousmane Dembele：[来源](https://commons.wikimedia.org/wiki/File:Ousmane_Dembele_France_v_Senegal_16_June_2026-341_(cropped)_2.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 842 · Kylian Mbappe：[来源](https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 844 · Bradley Jean-Manuel Essolisa Barcola：[来源](https://commons.wikimedia.org/wiki/File:Bradley_Barcola_France_v_Spain_7.24.26-112_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 854 · Jean-Philippe Mateta：[来源](https://commons.wikimedia.org/wiki/File:Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-408_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 857 · Maghnes Akliouche：[来源](https://commons.wikimedia.org/wiki/File:Maghnes_Akliouche_France_v_Senegal_16_June_2026-512.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 860 · Mamadou Sarr：[来源](https://commons.wikimedia.org/wiki/File:Sarr_asse_rcsa_2425.jpg) · Paté kroute · CC0
+- 861 · Kalidou Koulibaly：[来源](https://commons.wikimedia.org/wiki/File:Kalidou_Koulibaly_France_v_Senegal_16_June_2026-370_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 865 · Assane Diao：[来源](https://commons.wikimedia.org/wiki/File:Assane_Diao_France_v_Senegal_16_June_2026-241.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 866 · Lamine Camara：[来源](https://commons.wikimedia.org/wiki/File:Lamine_Camara_France_v_Senegal_16_June_2026-445.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 869 · Nicolas Jackson：[来源](https://commons.wikimedia.org/wiki/File:Nicolas_Jackson_France_v_Senegal_16_June_2026-369_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 875 · Pape Matar Sarr：[来源](https://commons.wikimedia.org/wiki/File:Pape_Matar_Sarr_France_v_Senegal_16_June_2026-227.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 878 · Ibrahim Mbaye：[来源](https://commons.wikimedia.org/wiki/File:Ibrahim_Mbaye_France_v_Senegal_16_June_2026-256.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 880 · Bara Sapoko Ndiaye：[来源](https://commons.wikimedia.org/wiki/File:Bara_Ndiaye_France_v_Senegal_16_June_2026-229_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 881 · Mory Diaw：[来源](https://commons.wikimedia.org/wiki/File:Mory_Diaw_2015_(cropped_2).jpg) · Liondartois · CC BY-SA 4.0
+- 883 · El Hadji Malick Diouf：[来源](https://commons.wikimedia.org/wiki/File:El_Hadji_Malick_Diouf_France_v_Senegal_16_June_2026-384_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 912 · Morten Thorsby：[来源](https://commons.wikimedia.org/wiki/File:Morten_Thorsby_France_v_Norway_26_June_26-027.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 916 · Patrick Berg：[来源](https://commons.wikimedia.org/wiki/File:Patrick_Berg_France_v_Norway_26_June_26-018.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 919 · Erling Braut Haaland：[来源](https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 922 · Sander Tangvik：[来源](https://commons.wikimedia.org/wiki/File:Sander_Tangvik_Morocco_v_Norway_7_June_2026-46.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 923 · Egil Selvik：[来源](https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_07_(cropped).jpg) · MichaelEmilio · CC BY 4.0
+- 924 · Fredrik Aursnes：[来源](https://commons.wikimedia.org/wiki/File:Fredrik_Aursnes_France_v_Norway_26_June_26-148_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 928 · Kristian Thorstvedt：[来源](https://commons.wikimedia.org/wiki/File:Kristian_Thorstvedt_France_v_Norway_26_June_26-015.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 932 · Oscar Bobb：[来源](https://commons.wikimedia.org/wiki/File:Oscar_Bobb_France_v_Norway_26_June_26-045.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 933 · Jens Petter Hauge：[来源](https://commons.wikimedia.org/wiki/File:Jens_Petter_Hauge_France_v_Norway_26_June_26-016.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 936 · Julian Ryerson：[来源](https://commons.wikimedia.org/wiki/File:Julian_Ryerson_Morocco_v_Norway_7_June_2026-200_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 945 · Julián Alvarez：[来源](https://commons.wikimedia.org/wiki/File:Julian_Alvarez_Argentina_v_Spain_19_July_2026-052_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 946 · Lionel Andrés Messi：[来源](https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 947 · Giovani Lo Celso：[来源](https://commons.wikimedia.org/wiki/File:Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 953 · Giuliano Simeone：[来源](https://commons.wikimedia.org/wiki/File:Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 956 · Alexis Mac Allister：[来源](https://commons.wikimedia.org/wiki/File:Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 962 · Nahuel Molina：[来源](https://commons.wikimedia.org/wiki/File:Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 966 · Mohamed Amine Tougai：[来源](https://commons.wikimedia.org/wiki/File:Mohamed_Amine_Tougai.jpg) · Bahbouhe · CC BY-SA 4.0
+- 973 · Anis Hadj Moussa：[来源](https://commons.wikimedia.org/wiki/File:MCI_VS_FER_2024_(Anis_Hadj_Moussa).jpg) · Hainotdeptrai · CC0
+- 976 · Hicham Boudaoui：[来源](https://commons.wikimedia.org/wiki/File:Boudaoui_asse_ogcn_2425.png) · Paté kroute · CC0
+- 981 · Nabil Bentaleb：[来源](https://commons.wikimedia.org/wiki/File:RC_Lens_-_Lille_OSC_(08-10-2023)_19_(cropped).jpg) · Supporterhéninois · CC0
+- 982 · Adil Boulbina：[来源](https://commons.wikimedia.org/wiki/File:Adel_Boulbina.jpg) · Nadjib Berbouchi · CC0
+- 984 · Ibrahim Maza：[来源](https://commons.wikimedia.org/wiki/File:Ibrahim_Maza_27_mars_2026.png) · Shawarmael7alouin · CC0
+- 989 · Alexander Schlager：[来源](https://commons.wikimedia.org/wiki/File:FC_Salzburg_vs._Atletico_Madrid_(2025-01-29_UEFA_Championsleague)_47.jpg) · Werner100359 · CC BY-SA 4.0
+- 991 · Kevin Danso：[来源](https://commons.wikimedia.org/wiki/File:Kevin_Danso_ASSE_RCL_2425.jpg) · Paté kroute · CC0
+- 992 · Xaver Schlager：[来源](https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Xaver_Schlager_850_1680.jpg) · Granada · CC BY-SA 4.0
+- 993 · Stefan Posch：[来源](https://commons.wikimedia.org/wiki/File:Austria_national_under-21_football_team_-_Teamcamp_June_2017_(110).jpg) · Steindy (talk) 10:41, 30 June 2017 (UTC) · CC BY-SA 4.0
+- 994 · Nicolas Seiwald：[来源](https://commons.wikimedia.org/wiki/File:Meisterteller%C3%BCbergabe_Saison_2021-22_(2022-05-21)_49.jpg) · Werner100359 · CC BY-SA 4.0
+- 996 · David Alaba：[来源](https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg) · Granada · CC BY-SA 4.0
+- 997 · Marcel Sabitzer：[来源](https://commons.wikimedia.org/wiki/File:Marcel_Sabitzer_2020_(cropped).jpg) · Steffen Prößdorf · CC BY-SA 4.0
+- 999 · Michael Gregoritsch：[来源](https://commons.wikimedia.org/wiki/File:Michael_Gregoritsch_U21_Austria_vs._Albania_2014-03-05_01.jpg) · Please report references to kulacgmx.at. · CC BY-SA 3.0
+- 1001 · Patrick Pentz：[来源](https://commons.wikimedia.org/wiki/File:Pentz_(2024).png) · 3point.dk · CC BY 3.0
+- 1003 · Philipp Lienhart：[来源](https://commons.wikimedia.org/wiki/File:Austria_national_under-21_football_team_-_Teamcamp_June_2017_(057).jpg) · Steindy (talk) 10:36, 30 June 2017 (UTC) · CC BY-SA 4.0
+- 1006 · Romano Schmid：[来源](https://commons.wikimedia.org/wiki/File:UEFA_Euro_2023_Qualifiers_Austria_vs._Finland_(2022-06-03)_30.jpg) · Werner100359 · CC BY-SA 4.0
+- 1008 · Konrad Laimer：[来源](https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_(cropped).jpg) · Steffen Prößdorf · CC BY-SA 4.0
+- 1009 · Patrick Wimmer：[来源](https://commons.wikimedia.org/wiki/File:U19_Austria_vs._Ireland(19._November_2019_)_42.jpg) · Werner100359 · CC BY-SA 4.0
+- 1010 · Alexander Prass：[来源](https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_WSG_Wattens_(24._Mai_2019)_06.jpg) · Werner100359 · CC BY-SA 4.0
+- 1011 · Marco Friedl：[来源](https://commons.wikimedia.org/wiki/File:Austria_national_under-21_football_team_-_Teamcamp_June_2017_(053).jpg) · Steindy (talk) 10:36, 30 June 2017 (UTC) · CC BY-SA 4.0
+- 1012 · Paul Wanner：[来源](https://commons.wikimedia.org/wiki/File:Paul_wanner-1772636856_(cropped).JPG) · Hans Reefman · CC BY-SA 4.0
+- 1013 · Michael Svoboda：[来源](https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_WSG_Swarowski_Tirol_(7._Dezember_2019)_62_(Michael_Svoboda).jpg) · Werner100359 · CC BY-SA 4.0
+- 1070 · Axel Tuanzebe：[来源](https://commons.wikimedia.org/wiki/File:Manchester_United_v_Everton,_7_August_2021_(36).jpg) · Ardfern · CC BY-SA 4.0
+- 1086 · Yoane Wissa：[来源](https://commons.wikimedia.org/wiki/File:CAN_2023RD_Congo_2-1_Guin%C3%A9e_9939_(cropped).jpg) · feguifoot · CC0
+- 1093 · Utkir Yusupov：[来源](https://commons.wikimedia.org/wiki/File:O%CA%BBtkir_Yusupov_(cropped).jpg) · UmirovaDilshoda · CC0
+- 1094 · Abdukodir Khusanov：[来源](https://commons.wikimedia.org/wiki/File:Abdukodir_Khusanov_(cropped).jpg) · olympic.uz · CC BY-SA 4.0
+- 1095 · Khojiakbar Alijonov：[来源](https://commons.wikimedia.org/wiki/File:FC_Pakhtakor_in_March_2019_(cropped).jpg) · Meysam Mah'abadi · CC BY 4.0
+- 1096 · Farrukh Sayfiev：[来源](https://commons.wikimedia.org/wiki/File:Iran_v_Uzbekistan_2-2,_25_March_2025,_Azadi_Stadium,_World_Cup_2026_qualifier_32_(cropped).jpg) · Meghdad Madadi · CC BY 4.0
+- 1098 · Akmal Mozgovoy：[来源](https://commons.wikimedia.org/wiki/File:Akmal_Mozgovoy_2.jpg) · Umarxon III · CC BY-SA 4.0
+- 1099 · Otabek Shukurov：[来源](https://commons.wikimedia.org/wiki/File:Otabek_Shukurov.webp) · NOC of Uzbekistan · CC BY 4.0
+- 1100 · Jamshid Iskanderov：[来源](https://commons.wikimedia.org/wiki/File:Jamshid_Iskanderov_(cropped).jpg) · UmirovaDilshoda · CC0
+- 1102 · Ruslanbek Jiyanov：[来源](https://commons.wikimedia.org/wiki/File:Ruslanbek_Jiyanov_(cropped).jpg) · NOC of Uzbekistan · CC BY 4.0
+- 1103 · Oston Urunov：[来源](https://commons.wikimedia.org/wiki/File:Oston_Urunov.jpg) · Ali Haddadi Asl - MehrNews · CC BY 4.0
+- 1105 · Sherzod Nasrullaev：[来源](https://commons.wikimedia.org/wiki/File:Sherzod_Nasrullayev.jpg) · NOC of Uzbekistan · CC BY 4.0
+- 1106 · Eldor Shomurodov：[来源](https://commons.wikimedia.org/wiki/File:Eldor_Shomurodov_14_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_20250731_(10)_(cropped).jpg) · Zafer · CC BY 4.0
+- 1108 · Botirali Ergashev：[来源](https://commons.wikimedia.org/wiki/File:Botirali_Ergashev_03.jpg) · Anvarkhoja · CC BY 4.0
+- 1109 · Dostonbek Khamdamov：[来源](https://commons.wikimedia.org/wiki/File:Dostonbek_Khamdamov_2018.jpg) · Екатерина Лаут · CC BY-SA 3.0
+- 1112 · Azizbek Amonov：[来源](https://commons.wikimedia.org/wiki/File:Esteghlal_Celebrate_IPL_Title_Win_at_Azadi_Stadium_-_145.jpg) · محمدصادق نیک گستر · CC BY 4.0
+- 1113 · Igor Sergeev：[来源](https://commons.wikimedia.org/wiki/File:Igor_Sergeev_Persepolis_v_Sepahan_23_January_2026.jpg) · Masoud Shahrestani · CC BY 4.0
+- 1114 · Abbosbek Fayzullaev：[来源](https://commons.wikimedia.org/wiki/File:Abbosbek_Fayzullaev_11_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_UECL_20250821_(5).jpg) · Zafer · CC BY 4.0
+- 1115 · Sherzod Esanov：[来源](https://commons.wikimedia.org/wiki/File:Sherzod_Esanov.jpg) · NOC of Uzbekistan · CC BY 4.0
+- 1118 · Jakhongir Urozov：[来源](https://commons.wikimedia.org/wiki/File:Jahongir_O%CA%BBrozov.jpg) · NOC of Uzbekistan · CC BY 4.0
+- 1119 · David Ospina：[来源](https://commons.wikimedia.org/wiki/File:David_Ospina_en_2026.jpg) · Fotografía oficial de la Presidencia de Colombia · Public domain
+- 1122 · Santiago Arias：[来源](https://commons.wikimedia.org/wiki/File:ATL-Madrid-Lokomotiv001-Arias.jpg) · Anna Nessie · CC BY-SA 3.0
+- 1138 · Juan Fernando Quintero：[来源](https://commons.wikimedia.org/wiki/File:Juan_Quintero_(cropped).jpg) · RamosFils2Chèvre · CC BY-SA 4.0
+- 1140 · Deiver Machado：[来源](https://commons.wikimedia.org/wiki/File:Lens_-_Reims_(12-05-2023)_33.jpg) · Supporterhéninois · CC0
+- 1148 · Declan Rice：[来源](https://commons.wikimedia.org/wiki/File:Declan_Rice_England_v_Ghana_23_June_2026-150.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1149 · John Stones：[来源](https://commons.wikimedia.org/wiki/File:John_Stones_England_v_Ghana_23_June_2026-038.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1153 · Harry Edward Kane：[来源](https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1154 · Jude Victor William Bellingham：[来源](https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1155 · Marcus Rashford：[来源](https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1174 · Joško Gvardiol：[来源](https://commons.wikimedia.org/wiki/File:Josko_Gvardiol_Croatia_v_Portugal_2_July_2026-262.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1177 · Nikola Moro：[来源](https://commons.wikimedia.org/wiki/File:Nikola_Moro_Croatia_v_Portugal_2_July_2026-018.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1181 · Ante Budimir：[来源](https://commons.wikimedia.org/wiki/File:Ante_Budimir_Croatia_v_Portugal_2_July_2026-034.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1182 · Ivor Pandur：[来源](https://commons.wikimedia.org/wiki/File:Ivor_Pandur_Croatia_v_Portugal_2_July_2026-011.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1186 · Martin Baturina：[来源](https://commons.wikimedia.org/wiki/File:Martin_Baturina_Croatia_v_Portugal_2_July_2026-148.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1193 · Dominik Kotarski：[来源](https://commons.wikimedia.org/wiki/File:Dominik_Kotarski_Croatia_v_Portugal_2_July_2026-012.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1196 · Petar Musa：[来源](https://commons.wikimedia.org/wiki/File:Petar_Musa_Croatia_v_Portugal_2_July_2026-015.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1204 · Kwasi Sibo：[来源](https://commons.wikimedia.org/wiki/File:Kwasi_Sibo_England_v_Ghana_23_June_2026-104_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1211 · Elisha Owusu：[来源](https://commons.wikimedia.org/wiki/File:Lens_-_Sochaux_(15-09-2018)_175_(cropped).jpg) · Supporterhéninois · CC0
+- 1212 · Benjamin Asare：[来源](https://commons.wikimedia.org/wiki/File:Benjamin_Asare_England_v_Ghana_23_June_2026-217.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1214 · Jerome Opoku：[来源](https://commons.wikimedia.org/wiki/File:Jerome_Opoku_England_v_Ghana_23_June_2026-234_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1216 · Augustine Boakye：[来源](https://commons.wikimedia.org/wiki/File:Augustine_Boakye_England_v_Ghana_23_June_2026-233_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1217 · Kojo Peprah Oppong：[来源](https://commons.wikimedia.org/wiki/File:Kojo_Peprah_Oppong_England_v_Ghana_23_June_2026-111.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1219 · Derrick Luckassen：[来源](https://commons.wikimedia.org/wiki/File:Derrick_Luckassen_England_v_Ghana_23_June_2026-229_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1221 · Prince Kwabena Adu：[来源](https://commons.wikimedia.org/wiki/File:Prince_Kwabena_Adu_England_v_Ghana_23_June_2026-230.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1226 · Fidel Escobar：[来源](https://commons.wikimedia.org/wiki/File:Fidel_Escobar_England_v_Panama_27_June_26-085.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1244 · Orlando Mosquera：[来源](https://commons.wikimedia.org/wiki/File:Orlando_Mosquera_England_v_Panama_27_June_26-167.jpg) · Bryan Berlin · CC BY-SA 4.0
+- 1245 · Michael Amir Murillo：[来源](https://commons.wikimedia.org/wiki/File:Amir_Murillo_England_v_Panama_27_June_26-002_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 114 · Jonathan Christian David：[来源](https://commons.wikimedia.org/wiki/File:JonathanDavidCanadaBelgium2022.jpg) · Hossein Zohrevand · CC BY 4.0
+- 1151 · Bukayo Ayoyinka Saka：[来源](https://commons.wikimedia.org/wiki/File:Bukayo_Saka.jpg) · حسین ظهروند · CC BY 4.0
+- 332 · Folarin Jolaoluwa Balogun：[来源](https://commons.wikimedia.org/wiki/File:Arsenal_v_Everton_-_52222904853_(cropped).jpg) · Maryland GovPics · CC BY 2.0
+- 423 · Kai Lukas Havertz：[来源](https://commons.wikimedia.org/wiki/File:Kai_Havertz_2020.jpg) · Дмитрий Пукалик · CC BY-SA 3.0
+- 531 · Cody Mathès Gakpo：[来源](https://commons.wikimedia.org/wiki/File:Cody_Gakpo_04012026_(1).jpg) · Timmy96 · CC0
+- 539 · Brian Ebenezer Adjei Brobbey：[来源](https://commons.wikimedia.org/wiki/File:Brian_Brobbey_05092026_(1).jpg) · Timmy96 · CC0
+- 641 · Charles Marc De Ketelaere：[来源](https://commons.wikimedia.org/wiki/File:Charles_De_Ketelaere_2022_Salzburg_vs_AC_Milan_2022-09-06.jpg) · Werner100359 · CC BY-SA 4.0
+- 713 · Elijah Henry Just：[来源](https://commons.wikimedia.org/wiki/File:Elijah_Just_(cropped).jpg) · JaumeBG · CC BY-SA 4.0
+- 876 · Ismaila Sarr：[来源](https://commons.wikimedia.org/wiki/File:Ismaila_Sarr_2022.jpg) · SENEGO TV HD · CC BY 3.0
+- 1047 · Ronaldo Cristiano Ronaldo：[来源](https://commons.wikimedia.org/wiki/File:Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg) · Ludovic Péron · CC BY-SA 3.0
+- 113 · Cyle Christopher Larin：[来源](https://commons.wikimedia.org/wiki/File:Cyle_Larin_(2021-22_S%C3%BCper_Lig)_-_Resim1_(cropped).png) · beIN SPORTS Türkiye · CC BY 3.0
+- 189 · Breel Donald Embolo：[来源](https://commons.wikimedia.org/wiki/File:Breel_Embolo.jpg) · Mr.Drax · CC BY-SA 3.0
+- 217 · Matheus Matheus Cunha：[来源](https://commons.wikimedia.org/wiki/File:Matheus_Cunha_(cropped)_20180920_Fussball,_UEFA_Europa_League,_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_7968_(cropped).jpg) · crop by Ugogames · CC BY-SA 4.0
+- 242 · Azz-Eddine Ounahi：[来源](https://commons.wikimedia.org/wiki/File:Ounahi.jpg) · Nawfel Ajari · CC BY-SA 4.0
+- 329 · Malik Leon Tillman：[来源](https://commons.wikimedia.org/wiki/File:Malik_Tillman_2022.jpg) · Jim Easton · CC BY 2.0
+- 487 · Nicolas Pepe：[来源](https://commons.wikimedia.org/wiki/File:Nicolas_Pepe_LOSC.jpg) · Bigmatbasket · CC BY-SA 4.0
+- 544 · Crysencio Jilbert Sylverio Cir Summerville：[来源](https://commons.wikimedia.org/wiki/File:Crysencio_Summerville_July_2019.jpg) · Werner100359 · CC BY-SA 4.0
+- 583 · Anthony David Junior Elanga：[来源](https://commons.wikimedia.org/wiki/File:Anthony_Elanga_(Sweden_vs_Moldova,_12_October_2023).jpg) · Amanda Aikioniemi · Public domain
+- 658 · Ashour Metwaly Emam：[来源](https://commons.wikimedia.org/wiki/File:Emam_Ashour_(cropped).jpg) · Mokhtar JR · CC BY 4.0
+- 879 · Habib Mbacke Diarra：[来源](https://commons.wikimedia.org/wiki/File:Diarra_asse_rcsa_2425.jpg) · Paté kroute · CC0
+- 9 · Raúl Alonso Jimenez：[来源](https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Jim%C3%A9nez.jpg) · Tirado.fj · CC BY-SA 3.0
+- 958 · Lautaro Javier Martinez：[来源](https://commons.wikimedia.org/wiki/File:Lautaro_Mart%C3%ADnez_(cropped).jpg) · Agencia de Noticias ANDES · CC BY-SA 2.0
+- 1120 · Daniel Munoz：[来源](https://commons.wikimedia.org/wiki/File:Daniel_Mu%C3%B1oz,_Colombia_NT_presidential_send-off,_Jun_2026.jpg) · Fotografía oficial de la Presidencia de Colombia · Public domain
+- 156 · Ermin Mahmic：[来源](https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SV_Lafnitz_(2024-05-25)_25_(Ermin_Mahmi%C4%87).jpg) · Werner100359 · CC BY-SA 4.0
+- 191 · Johan Manzambi：[来源](https://www.fotmob.com/players/1520063/johan-manzambi) · FotMob / 原权利人 · © 原权利人
+- 661 · Mohamed Zaky Mostafa Zico：[来源](https://commons.wikimedia.org/wiki/File:Mostafa_Ziko.jpg) · FeaturingDallas · CC BY-SA 4.0
+- 747 · Lamine Yamal Yamal：[来源](https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg) · Biso · CC BY 4.0
+- 884 · Pape Alassane Gueye：[来源](https://commons.wikimedia.org/wiki/File:Pape_Gueye_France_v_Senegal_16_June_2026-359_(cropped).jpg) · Bryan Berlin · CC BY-SA 4.0
+- 995 · Marko Arnautovic：[来源](https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marko_Arnautovi%C4%87_850_1633.jpg) · Granada · CC BY-SA 4.0
+- 826 · Maximiliano Araújo：[来源](https://www.sporting.pt/en/football/main-team/squad/maximiliano-javier-araujo-vilches) · Sporting Clube de Portugal · © Sporting CP / 原权利人
