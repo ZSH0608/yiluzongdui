@@ -101,17 +101,52 @@ class PlayerModel extends Model
         );
     }
 
-    /** 身价榜选择面板：关键词匹配英文名，再由控制器补中文名过滤 */
-    public function searchForPicker($keyword = '', $limit = 60)
+    /**
+     * 身价榜选择面板检索：英文名 / 球队中文名 / 译名反查
+     */
+    public function searchForPicker($keyword = '', $limit = 80)
     {
-        $limit = max(1, min(100, (int)$limit));
+        $limit = max(1, min(120, (int)$limit));
         $keyword = trim((string)$keyword);
         if ($keyword === '') {
             return $this->getTopMarketValue($limit);
         }
-        return $this->query(
-            "SELECT p.*, n.name_cn AS nation_name FROM `player` p LEFT JOIN `nation` n ON n.id = p.nation_id WHERE p.name LIKE ? ORDER BY p.market_value DESC LIMIT {$limit}",
-            ['%' . $keyword . '%']
+
+        $like = '%' . $keyword . '%';
+        $rows = $this->query(
+            "SELECT p.*, n.name_cn AS nation_name
+             FROM `player` p
+             LEFT JOIN `nation` n ON n.id = p.nation_id
+             WHERE p.name LIKE ? OR IFNULL(n.name_cn,'') LIKE ? OR IFNULL(n.name_en,'') LIKE ?
+             ORDER BY p.market_value DESC
+             LIMIT {$limit}",
+            [$like, $like, $like]
         );
+
+        $enNames = Translate::matchingEnglishNames($keyword);
+        if ($enNames) {
+            $enNames = array_slice($enNames, 0, 80);
+            $placeholders = implode(',', array_fill(0, count($enNames), '?'));
+            $extra = $this->query(
+                "SELECT p.*, n.name_cn AS nation_name
+                 FROM `player` p
+                 LEFT JOIN `nation` n ON n.id = p.nation_id
+                 WHERE p.name IN ({$placeholders})
+                 ORDER BY p.market_value DESC",
+                $enNames
+            );
+            $seen = array_fill_keys(array_column($rows, 'id'), true);
+            foreach ($extra as $row) {
+                if (!isset($seen[$row['id']])) {
+                    $rows[] = $row;
+                    $seen[$row['id']] = true;
+                }
+            }
+            usort($rows, function ($a, $b) {
+                return ((float)$b['market_value'] <=> (float)$a['market_value']);
+            });
+        }
+
+        return array_slice($rows, 0, $limit);
     }
 }

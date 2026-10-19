@@ -183,4 +183,26 @@ class Translate
         $d = self::loadData();
         return isset($d['player'][$name]) ? $d['player'][$name] : $name;
     }
+
+    /** 按中文关键词反查英文球员名（供搜索面板使用） */
+    public static function matchingEnglishNames($keyword)
+    {
+        $keyword = trim((string)$keyword);
+        if ($keyword === '') {
+            return [];
+        }
+        $hits = [];
+        foreach (self::$player as $en => $cn) {
+            if (mb_strpos($cn, $keyword) !== false) {
+                $hits[] = $en;
+            }
+        }
+        $d = self::loadData();
+        foreach ($d['player'] as $en => $cn) {
+            if (is_string($cn) && mb_strpos($cn, $keyword) !== false) {
+                $hits[] = $en;
+            }
+        }
+        return array_values(array_unique($hits));
+    }
 }

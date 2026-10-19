@@ -12,7 +12,7 @@
     <h3 class="section-title">更多赛事视角</h3>
 
     <div class="row g-3">
-        <div class="col-12 col-lg-6">
+        <div class="col-12">
             <div class="chart-box">
                 <div class="chart-box-head">
                     <h5 class="mb-0">🏆 球队指标雷达图</h5>
@@ -25,14 +25,16 @@
                 <div id="chartRadar" class="chart"></div>
             </div>
         </div>
-        <div class="col-12 col-lg-6">
+        <div class="col-12">
             <div class="chart-box">
                 <div class="chart-box-head">
                     <h5 class="mb-0">💰 球员身价倒序榜（万欧元）</h5>
                     <div class="chart-actions">
                         <button type="button" class="btn btn-sm btn-success" id="btnAddPlayer">添加球员</button>
+                        <button type="button" class="btn btn-sm btn-outline-secondary" id="btnResetMarket">恢复默认 TOP10</button>
                     </div>
                 </div>
+                <div id="marketTags" class="picker-tags"></div>
                 <div id="chartMarket" class="chart" style="height:420px;"></div>
             </div>
         </div>
@@ -170,14 +172,42 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
     // ---------- 身价榜 ----------
-    var marketIds = []; // 空 = 默认 TOP10；有值 = 自定义集合
+    var marketIds = []; // 空 = 使用默认 TOP10；有值 = 自定义集合
+    var marketNames = {};
+    var marketUseCustom = false;
     var marketChart = null;
     var marketEl = document.getElementById('chartMarket');
 
+    function renderMarketTags() {
+        var box = document.getElementById('marketTags');
+        if (!marketUseCustom || !marketIds.length) {
+            box.innerHTML = '<span class="text-muted small">当前：默认身价 TOP10；可通过「添加球员」扩充榜单</span>';
+            return;
+        }
+        box.innerHTML = marketIds.map(function (id) {
+            return '<span class="picker-tag">' + (marketNames[id] || ('#' + id)) +
+                ' <button type="button" data-id="' + id + '" aria-label="移除">&times;</button></span>';
+        }).join('');
+        box.querySelectorAll('button').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var id = parseInt(btn.getAttribute('data-id'), 10);
+                marketIds = marketIds.filter(function (x) { return x !== id; });
+                delete marketNames[id];
+                if (!marketIds.length) {
+                    marketUseCustom = false;
+                }
+                loadMarket();
+            });
+        });
+    }
+
     function loadMarket() {
+        renderMarketTags();
         marketEl.textContent = '正在读取数据…';
         var url = 'index.php?c=chart&a=market';
-        if (marketIds.length) { url += '&ids=' + marketIds.join(','); }
+        if (marketUseCustom && marketIds.length) {
+            url += '&ids=' + marketIds.join(',');
+        }
         fetch(url).then(function (r) {
             if (!r.ok) { throw new Error('HTTP'); }
             return r.json();
@@ -188,8 +218,11 @@ document.addEventListener('DOMContentLoaded', function () {
                 marketEl.textContent = '暂无数据';
                 return;
             }
-            // 同步当前榜单 ID（保持身价倒序对应的集合）
-            marketIds = d.items.slice().reverse().map(function (item) { return item.id; });
+            // 同步当前榜单（按身价从高到低）
+            var ordered = d.items.slice().reverse();
+            marketIds = ordered.map(function (item) { return item.id; });
+            ordered.forEach(function (item) { marketNames[item.id] = item.name_cn; });
+            renderMarketTags();
 
             var rich = {};
             d.items.forEach(function (item) {
@@ -200,6 +233,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     backgroundColor: { image: item.avatar }
                 };
             });
+            marketEl.style.height = Math.max(420, d.items.length * 42 + 48) + 'px';
             marketEl.textContent = '';
             if (marketChart) { marketChart.dispose(); }
             marketChart = echarts.init(marketEl);
@@ -213,8 +247,15 @@ document.addEventListener('DOMContentLoaded', function () {
                             + (item && item.nation_name ? '<br/>球队：' + item.nation_name : '');
                     }
                 },
-                grid: { left: 150, right: 36, top: 16, bottom: 24 },
-                xAxis: { type: 'value', name: '万欧元' },
+                grid: { left: 150, right: 72, top: 16, bottom: 36, containLabel: false },
+                xAxis: {
+                    type: 'value',
+                    name: '万欧元',
+                    nameGap: 8,
+                    max: function (value) {
+                        return Math.ceil(value.max * 1.08);
+                    }
+                },
                 yAxis: {
                     type: 'category',
                     data: d.items.map(function (item) { return String(item.id); }),
@@ -235,7 +276,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     type: 'bar',
                     data: d.items.map(function (item) { return item.market_value; }),
                     itemStyle: { color: '#28a745' },
-                    label: { show: true, position: 'right' }
+                    label: { show: true, position: 'right', distance: 6 }
                 }]
             });
             window.addEventListener('resize', function () { if (marketChart) marketChart.resize(); });
@@ -245,6 +286,12 @@ document.addEventListener('DOMContentLoaded', function () {
     // ---------- 球员选择面板 ----------
     var playerModal = new bootstrap.Modal(document.getElementById('playerPickerModal'));
     var pendingPlayerIds = {};
+    var pendingPlayerNames = {};
+
+    function hasMarketId(id) {
+        id = parseInt(id, 10);
+        return marketIds.some(function (x) { return parseInt(x, 10) === id; });
+    }
 
     function loadPlayerOptions(q) {
         var list = document.getElementById('playerPickerList');
@@ -252,36 +299,53 @@ document.addEventListener('DOMContentLoaded', function () {
         fetch('index.php?c=chart&a=playerOptions&q=' + encodeURIComponent(q || '')).then(function (r) {
             return r.json();
         }).then(function (res) {
-            if (res.code !== 0 || !res.data.length) {
-                list.innerHTML = '<div class="text-muted small p-2">未找到匹配球员</div>';
+            if (res.code !== 0 || !res.data || !res.data.length) {
+                list.innerHTML = '<div class="text-muted small p-2">未找到匹配球员，可换中文名 / 英文名 / 球队名再试</div>';
                 return;
             }
             list.innerHTML = res.data.map(function (p) {
-                var checked = marketIds.indexOf(p.id) !== -1 || pendingPlayerIds[p.id] ? ' checked' : '';
-                var disabled = marketIds.indexOf(p.id) !== -1 ? ' disabled' : '';
+                var id = parseInt(p.id, 10);
+                var already = hasMarketId(id);
+                var pending = !!pendingPlayerIds[id];
+                var checked = (already || pending) ? ' checked' : '';
+                var disabled = already ? ' disabled' : '';
                 return '<label class="picker-item">' +
-                    '<input type="checkbox" value="' + p.id + '"' + checked + disabled + '>' +
+                    '<input type="checkbox" value="' + id + '" data-name="' + String(p.name_cn).replace(/"/g, '&quot;') + '"' + checked + disabled + '>' +
                     '<img src="' + p.avatar + '" alt="">' +
                     '<span class="picker-item-text"><strong>' + p.name_cn + '</strong>' +
-                    '<small>' + (p.nation_name || '') + ' · ' + p.market_value + ' 万欧</small></span></label>';
+                    '<small>' + (p.nation_name || '') + ' · ' + p.market_value + ' 万欧'
+                    + (already ? ' · 已在榜' : '') + '</small></span></label>';
             }).join('');
             list.querySelectorAll('input[type=checkbox]').forEach(function (cb) {
                 cb.addEventListener('change', function () {
                     var id = parseInt(cb.value, 10);
-                    if (cb.checked) { pendingPlayerIds[id] = true; }
-                    else { delete pendingPlayerIds[id]; }
+                    var name = cb.getAttribute('data-name') || ('#' + id);
+                    if (cb.checked) {
+                        pendingPlayerIds[id] = true;
+                        pendingPlayerNames[id] = name;
+                    } else {
+                        delete pendingPlayerIds[id];
+                        delete pendingPlayerNames[id];
+                    }
                 });
             });
         }).catch(function () {
-            list.innerHTML = '<div class="text-danger small p-2">加载失败</div>';
+            list.innerHTML = '<div class="text-danger small p-2">加载失败，请重试</div>';
         });
     }
 
     document.getElementById('btnAddPlayer').addEventListener('click', function () {
         pendingPlayerIds = {};
+        pendingPlayerNames = {};
         document.getElementById('playerSearch').value = '';
         loadPlayerOptions('');
         playerModal.show();
+    });
+    document.getElementById('btnResetMarket').addEventListener('click', function () {
+        marketUseCustom = false;
+        marketIds = [];
+        marketNames = {};
+        loadMarket();
     });
     var playerSearchTimer = null;
     document.getElementById('playerSearch').addEventListener('input', function () {
@@ -290,10 +354,24 @@ document.addEventListener('DOMContentLoaded', function () {
         playerSearchTimer = setTimeout(function () { loadPlayerOptions(q); }, 250);
     });
     document.getElementById('btnConfirmPlayers').addEventListener('click', function () {
-        Object.keys(pendingPlayerIds).forEach(function (id) {
-            id = parseInt(id, 10);
-            if (marketIds.indexOf(id) === -1) { marketIds.push(id); }
+        // 同时读取内存勾选与当前 DOM，避免搜索切换导致漏选
+        document.querySelectorAll('#playerPickerList input[type=checkbox]:checked:not([disabled])').forEach(function (cb) {
+            var id = parseInt(cb.value, 10);
+            pendingPlayerIds[id] = true;
+            pendingPlayerNames[id] = cb.getAttribute('data-name') || ('#' + id);
         });
+        var added = 0;
+        Object.keys(pendingPlayerIds).forEach(function (key) {
+            var id = parseInt(key, 10);
+            if (!hasMarketId(id)) {
+                marketIds.push(id);
+                marketNames[id] = pendingPlayerNames[id] || ('#' + id);
+                added += 1;
+            }
+        });
+        if (added > 0) {
+            marketUseCustom = true;
+        }
         playerModal.hide();
         loadMarket();
     });

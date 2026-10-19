@@ -77,33 +77,24 @@ class ChartController extends Controller
         ]]);
     }
 
-    /** 身价榜「添加球员」选择面板数据（中文名） */
+    /** 身价榜「添加球员」选择面板数据（中文名 / 英文名 / 球队名） */
     public function playerOptions()
     {
         $q = trim((string)($_GET['q'] ?? ''));
+        if (mb_strlen($q) > 40) {
+            $q = mb_substr($q, 0, 40);
+        }
         $playerModel = new PlayerModel();
-        // 中文关键词：先取一批高身价球员再按译名过滤；英文关键词走 SQL LIKE
-        $isCn = $q !== '' && preg_match('/[\x{4e00}-\x{9fff}]/u', $q);
-        $rows = $isCn
-            ? $playerModel->getTopMarketValue(200)
-            : $playerModel->searchForPicker($q, 60);
-
+        $rows = $playerModel->searchForPicker($q, 80);
         $list = [];
         foreach ($rows as $r) {
-            $nameCn = Translate::player($r['name']);
-            if ($isCn && mb_strpos($nameCn, $q) === false && mb_strpos($r['nation_name'] ?? '', $q) === false) {
-                continue;
-            }
             $list[] = [
                 'id'           => (int)$r['id'],
-                'name_cn'      => $nameCn,
+                'name_cn'      => Translate::player($r['name']),
                 'nation_name'  => $r['nation_name'] ?? '',
                 'market_value' => (float)$r['market_value'],
                 'avatar'       => View::playerAvatar($r['id']),
             ];
-            if (count($list) >= 40) {
-                break;
-            }
         }
         $this->json(['code' => 0, 'data' => $list]);
     }
