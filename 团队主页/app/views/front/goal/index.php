@@ -7,7 +7,7 @@
  */
 ?>
 <div class="container">
-    <h2 class="page-title">射手榜 <small class="text-muted">共 <?php echo $totalGoals; ?> 粒进球</small></h2>
+    <h2 class="page-title">射手榜 </h2>
     <div class="mb-3">
         <a class="btn btn-sm <?php echo $limit == 10 ? 'btn-success' : 'btn-outline-success'; ?>" href="<?php echo View::url('goal', 'index', ['top' => 10]); ?>">TOP10</a>
         <a class="btn btn-sm <?php echo $limit == 50 ? 'btn-success' : 'btn-outline-success'; ?>" href="<?php echo View::url('goal', 'index', ['top' => 50]); ?>">完整 TOP50</a>
