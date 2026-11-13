@@ -4,6 +4,10 @@
 # WordPress 个人作业3 安装目录（不纳入团队代码仓库，避免提交 wp-config.php 密码与 34MB 核心文件）
 个人作业3-WordPress/
 
+# 个人作业原始文件夹（已打包为 团队主页/data/personal/学号_姓名/作业N(学号_姓名).zip）
+/个人作业2/
+/作业1_Web前端初探/
+
 # 临时文件
 *.log
 *.tmp

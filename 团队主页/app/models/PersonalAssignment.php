@@ -2,19 +2,52 @@
 /** 何熹淳 2410721：随仓库分发的个人作业清单，无需重新导入数据库。 */
 class PersonalAssignment
 {
+    /** 个人作业编号 => 名称（与作业要求 PPT 一致） */
+    const TITLES = [1 => 'Web 前端初探', 2 => 'Web 前端设计', 3 => '开源建站工具初试'];
+
+    /** 组员名单：作业文件放在 data/personal/学号_姓名/作业N(学号_姓名).zip */
+    public static function members()
+    {
+        return [
+            ['student_id' => '2413157', 'name' => '张书晗', 'role' => '队长'],
+            ['student_id' => '2410721', 'name' => '何熹淳', 'role' => '队员'],
+            ['student_id' => '2412806', 'name' => '阳雨洁', 'role' => '队员'],
+            ['student_id' => '待补学号', 'name' => '张哲宇', 'role' => '队员'],
+        ];
+    }
+
+    /** 按组员分组的作业列表，未上传的作业 available 为 false */
+    public static function grouped()
+    {
+        $groups = [];
+        foreach (self::members() as $member) {
+            $tag = $member['student_id'] . '_' . $member['name'];
+            $items = [];
+            foreach (self::TITLES as $number => $title) {
+                $id = $member['student_id'] . '-' . $number;
+                $filename = '作业' . $number . '(' . $tag . ').zip';
+                $path = APP_ROOT . '/data/personal/' . $tag . '/' . $filename;
+                $available = is_file($path);
+                $items[] = [
+                    'id'        => $id,
+                    'title'     => $member['name'] . '（' . $member['student_id'] . '）· 作业' . $number . '：' . $title,
+                    'filename'  => $filename,
+                    'path'      => $path,
+                    'available' => $available,
+                    'size'      => $available ? filesize($path) : 0,
+                    'file_path' => 'index.php?c=resource&a=personal&id=' . rawurlencode($id),
+                ];
+            }
+            $groups[] = ['member' => $member, 'items' => $items];
+        }
+        return $groups;
+    }
+
     public static function all()
     {
-        $titles = [1 => 'Web 前端初探', 2 => '页面原型与模板选型', 3 => 'WordPress 建站'];
         $items = [];
-        foreach ($titles as $number => $title) {
-            $id = '2410721-' . $number;
-            $items[] = [
-                'id' => $id,
-                'title' => '何熹淳（2410721）· 作业' . $number . '：' . $title,
-                'filename' => '作业' . $number . '(2410721_何熹淳).zip',
-                'file_path' => 'index.php?c=resource&a=personal&id=' . $id,
-                'upload_time' => '2026-10-07',
-            ];
+        foreach (self::grouped() as $group) {
+            $items = array_merge($items, $group['items']);
         }
         return $items;
     }

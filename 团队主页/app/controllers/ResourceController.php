@@ -9,17 +9,24 @@
  */
 class ResourceController extends Controller
 {
-    /** 作业下载（团队作业 + 个人作业） */
+    /** 作业下载（团队作业 + 每位组员的个人作业 + 后台发布的其他资源） */
     public function index()
     {
+        $otherResources = [];
         $resourceModel = new ResourceModel();
-        $teamResources     = $resourceModel->getByType(1);
-        $personalResources = $resourceModel->getByType(2);
-        $personalResources = array_merge($personalResources, PersonalAssignment::all());
+        foreach ($resourceModel->findAll('1=1', [], 'id ASC') as $r) {
+            if (preg_match('#^https?://#i', $r['file_path'])) {
+                $otherResources[] = $r;
+            } elseif ($this->resolveDataPath($r['file_path']) !== null) {
+                $r['file_path'] = 'index.php?c=resource&a=file&id=' . (int)$r['id'];
+                $otherResources[] = $r;
+            }
+        }
         $this->render('front/resource/index', [
-            'title'             => '作业下载',
-            'teamResources'     => $teamResources,
-            'personalResources' => $personalResources,
+            'title'          => '作业下载',
+            'teamResources'  => TeamAssignment::all(),
+            'personalGroups' => PersonalAssignment::grouped(),
+            'otherResources' => $otherResources,
         ]);
     }
 
@@ -27,21 +34,73 @@ class ResourceController extends Controller
     public function personal($id = '')
     {
         $item = PersonalAssignment::find($id);
-        if ($item === null) {
-            http_response_code(404);
-            echo '作业不存在';
+        if ($item === null || !$item['available']) {
+            $this->notFound('作业不存在或暂未提交');
             return;
         }
-        $path = APP_ROOT . '/data/personal/' . $item['filename'];
+        $this->sendFile($item['path'], $item['filename'], 'assignment-' . $item['id']);
+    }
+
+    /** 下载 data/team/ 下的团队作业 */
+    public function team($id = '')
+    {
+        $item = TeamAssignment::find($id);
+        if ($item === null || !$item['available']) {
+            $this->notFound('团队作业暂未提交');
+            return;
+        }
+        $this->sendFile($item['path'], $item['filename'], 'team-' . $item['id']);
+    }
+
+    /** 下载后台「资源管理」中登记的文件（路径必须位于 data/ 目录内） */
+    public function file($id = 0)
+    {
+        $resourceModel = new ResourceModel();
+        $r = $resourceModel->findById((int)$id);
+        $path = $r ? $this->resolveDataPath($r['file_path']) : null;
+        if ($path === null) {
+            $this->notFound('资源文件不存在');
+            return;
+        }
+        $this->sendFile($path, basename($path), 'resource-' . (int)$id);
+    }
+
+    /** 把 /data/xxx 形式的路径解析为真实文件，越出 data/ 目录则返回 null */
+    private function resolveDataPath($filePath)
+    {
+        $dataRoot = realpath(APP_ROOT . '/data');
+        $path = realpath(APP_ROOT . '/' . ltrim((string)$filePath, '/'));
+        if ($dataRoot === false || $path === false || !is_file($path)) {
+            return null;
+        }
+        return str_starts_with($path, $dataRoot . DIRECTORY_SEPARATOR) ? $path : null;
+    }
+
+    private function notFound($message)
+    {
+        http_response_code(404);
+        echo $message;
+    }
+
+    private function sendFile($path, $filename, $asciiName)
+    {
         if (!is_file($path) || !is_readable($path)) {
-            http_response_code(404);
-            echo '作业文件暂不可用';
+            $this->notFound('文件暂不可用');
             return;
         }
-        header('Content-Type: application/zip');
+        $types = [
+            'zip'  => 'application/zip',
+            'pdf'  => 'application/pdf',
+            'ppt'  => 'application/vnd.ms-powerpoint',
+            'pptx' => 'application/vnd.openxmlformats-officedocument.presentationml.presentation',
+            'doc'  => 'application/msword',
+            'docx' => 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+        ];
+        $ext = strtolower(pathinfo($filename, PATHINFO_EXTENSION));
+        header('Content-Type: ' . ($types[$ext] ?? 'application/octet-stream'));
         header('Content-Length: ' . filesize($path));
         header('X-Content-Type-Options: nosniff');
-        header('Content-Disposition: attachment; filename="assignment-' . $item['id'] . '.zip"; filename*=UTF-8\'\'' . rawurlencode($item['filename']));
+        header('Content-Disposition: attachment; filename="' . $asciiName . '.' . $ext . '"; filename*=UTF-8\'\'' . rawurlencode($filename));
         if (session_status() === PHP_SESSION_ACTIVE) {
             session_write_close();
         }
