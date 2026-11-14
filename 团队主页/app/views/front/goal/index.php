@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 射手榜视图（头像 + 中文名，TOP10/TOP50）
- * 团队  : 一路纵队
- * 日期  : 2026-10-04
+ * Team: 一路纵队
+ * Coding by 张哲宇（2412101）
+ * This is the top scorers page view.
  */
+
 ?>
 <div class="container">
     <h2 class="page-title">射手榜 </h2>

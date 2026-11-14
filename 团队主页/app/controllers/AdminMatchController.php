@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: AdminMatchController.php
- * 功能  : 后台比赛管理（赛程录入、比分更新）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the admin controller for match CRUD and scores.
  */
+
 class AdminMatchController extends AdminController
 {
     /** 比赛列表 */

@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: HomeController.php
- * 功能  : 首页控制器（团队简介 + 数据概览 + 最新资讯）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the home page controller.
  */
+
 class HomeController extends Controller
 {
     /**

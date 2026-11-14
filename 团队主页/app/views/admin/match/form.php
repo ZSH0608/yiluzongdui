@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: form.php
- * 功能  : 后台比赛表单视图（新增/编辑共用）
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the admin match create/edit form view.
  */
+
 $stageOptions = ['小组赛', '32强', '16强', '8强', '半决赛', '季军赛', '决赛'];
 ?>
 <div class="admin-card">

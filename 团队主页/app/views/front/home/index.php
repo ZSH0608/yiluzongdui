@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 前台首页视图（视频 Hero + 团队 + 资讯）
- * 团队  : 一路纵队
- * 日期  : 2026-10-04
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）
+ * This is the frontend home page view.
  */
+
 ?>
 <div class="container-fluid px-0">
     <section class="hero-video-wrap">

@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: GoalModel.php
- * 功能  : 进球记录表模型（射手榜）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张哲宇（2412101）
+ * This is the goal model that builds the top scorers ranking.
  */
+
 class GoalModel extends Model
 {
     protected $table = 'goal';

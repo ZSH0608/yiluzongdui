@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: AdminMessageController.php
- * 功能  : 后台留言管理（审核/回复/删除）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）
+ * This is the admin controller for guestbook moderation.
  */
+
 class AdminMessageController extends AdminController
 {
     /** 留言列表（按状态筛选） */

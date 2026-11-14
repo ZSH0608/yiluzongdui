@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 作业下载视图
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）、阳雨洁（2412806）、张哲宇（2412101）
+ * This is the frontend view of the homework download page.
  */
+
 $sizeText = function ($bytes) {
     return $bytes >= 1048576 ? round($bytes / 1048576, 1) . ' MB' : max(1, round($bytes / 1024)) . ' KB';
 };

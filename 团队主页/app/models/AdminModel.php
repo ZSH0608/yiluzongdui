@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: AdminModel.php
- * 功能  : 管理员表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the admin account model used by backend login.
  */
+
 class AdminModel extends Model
 {
     protected $table = 'admin';

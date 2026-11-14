@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: form.php
- * 功能  : 后台资源表单视图（新增/编辑共用）
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the admin resource create/edit form view.
  */
+
 ?>
 <div class="admin-card">
     <h5 class="mb-3"><?php echo View::e($title); ?></h5>

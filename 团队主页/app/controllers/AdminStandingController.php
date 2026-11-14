@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: AdminStandingController.php
- * 功能  : 后台积分榜管理（查看 + 自动重算）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the admin controller for standing view and recalculation.
  */
+
 class AdminStandingController extends AdminController
 {
     /** 积分榜列表 */

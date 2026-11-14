@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 后台资讯列表视图
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the admin news list view.
  */
+
 ?>
 <div class="admin-card">
     <div class="d-flex justify-content-between align-items-center mb-3">

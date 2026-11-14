@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: GoalController.php
- * 功能  : 射手榜控制器（TOP10 展示 / TOP50 数据）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张哲宇（2412101）
+ * This is the top scorers page controller.
  */
+
 class GoalController extends Controller
 {
     /** 射手榜 */

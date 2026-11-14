@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: AdminController.php
- * 功能  : 后台控制器基类（登录/退出/仪表盘 + 鉴权）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the admin base controller for login, logout and dashboard.
  */
+
 class AdminController extends Controller
 {
     /** 登录鉴权：未登录跳转登录页 */

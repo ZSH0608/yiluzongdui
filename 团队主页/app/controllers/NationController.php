@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: NationController.php
- * 功能  : 球队控制器（球队列表/详情 + 阵容）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the nation list and detail controller.
  */
+
 class NationController extends Controller
 {
     /** 球队列表（按小组） */

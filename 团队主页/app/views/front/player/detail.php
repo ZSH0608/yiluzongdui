@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: detail.php
- * 功能  : 球员详情视图（头像 + 中文名 + 球衣号 + 中文俱乐部）
- * 团队  : 一路纵队
- * 日期  : 2026-10-04
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）、张哲宇（2412101）、何熹淳（2410721）
+ * This is the player detail page view.
  */
+
 ?>
 <div class="container">
     <div class="card-custom">

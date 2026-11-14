@@ -1,17 +1,10 @@
 <?php
 /**
- * 文件名: App.php
- * 功能  : 框架核心 —— 应用启动与路由分发
- * 团队  : 一路纵队
- * 日期  : 2026-09-25
- * 版本  : v1.0
- * 说明  : 解析 URL，将请求分发到对应的控制器与方法（MVC 中的调度层）
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the application router that dispatches controllers and actions.
  */
 
-/**
- * 注册自动加载器：按类名在 core / controllers / models 目录中查找对应文件
- * 这样无需手动 require 每个类，框架自动按需加载
- */
 spl_autoload_register(function ($class) {
     $dirs = [
         APP_ROOT . '/app/core/',

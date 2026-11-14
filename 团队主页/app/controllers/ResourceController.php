@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: ResourceController.php
- * 功能  : 作业下载资源控制器
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）、阳雨洁（2412806）、张哲宇（2412101）
+ * This is the homework download page controller.
  */
+
 class ResourceController extends Controller
 {
     /** 作业下载（团队作业 + 每位组员的个人作业 + 后台发布的其他资源） */

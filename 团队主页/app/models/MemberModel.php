@@ -1,13 +1,10 @@
 <?php
 /**
- * 文件名: MemberModel.php
- * 功能  : 团队成员表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.1
- * 说明  : Profile 仅补全空字段；后台已保存的邮箱/简介等以数据库为准
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the team member model that loads member list and profile merges.
  */
+
 class MemberModel extends Model
 {
     protected $table = 'member';

@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: MessageController.php
- * 功能  : 留言板控制器（查看已审核留言 + 提交留言）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）
+ * This is the frontend guestbook controller.
  */
+
 class MessageController extends Controller
 {
     /** 留言板（仅显示审核通过的留言） */

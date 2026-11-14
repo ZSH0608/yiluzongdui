@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: CommercialModel.php
- * 功能  : 球员商业价值表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the player commercial value model for the dashboard market chart.
  */
+
 class CommercialModel extends Model
 {
     protected $table = 'player_commercial';

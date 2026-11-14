@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 后台团队信息与成员管理视图
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the admin team and member management view.
  */
+
 ?>
 <div class="admin-card mb-3">
     <h5 class="mb-3">团队信息</h5>

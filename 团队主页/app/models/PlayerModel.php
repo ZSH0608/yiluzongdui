@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: PlayerModel.php
- * 功能  : 球员表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）、张书晗（2413157）
+ * This is the player model for lists, squads, search and market-value queries.
  */
+
 class PlayerModel extends Model
 {
     protected $table = 'player';

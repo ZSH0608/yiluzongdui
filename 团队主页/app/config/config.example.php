@@ -1,11 +1,8 @@
 <?php
 /**
- * 文件名: config.php
- * 功能  : 全局配置文件
- * 团队  : 一路纵队
- * 日期  : 2026-09-25
- * 版本  : v1.0
- * 说明  : 站点名称、数据库连接信息等全局常量
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the example config template for database and app settings.
  */
 
 return [

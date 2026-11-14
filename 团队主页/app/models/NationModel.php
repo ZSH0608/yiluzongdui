@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: NationModel.php
- * 功能  : 参赛球队表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the nation (team) model for group listings and details.
  */
+
 class NationModel extends Model
 {
     protected $table = 'nation';

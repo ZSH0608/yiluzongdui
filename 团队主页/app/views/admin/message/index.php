@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 后台留言审核视图（审核/回复/删除）
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）
+ * This is the admin guestbook moderation view.
  */
+
 $statusLabels = [0 => '待审核', 1 => '已通过', 2 => '已驳回'];
 ?>
 <div class="admin-card">

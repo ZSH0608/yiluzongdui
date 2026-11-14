@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: MatchController.php
- * 功能  : 赛程与对阵图控制器（小组赛 + 完整淘汰赛对阵树）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-05
- * 版本  : v2.0
+ * Team: 一路纵队
+ * Coding by 张哲宇（2412101）
+ * This is the schedule and knockout bracket controller.
  */
+
 class MatchController extends Controller
 {
     /** 淘汰赛阶段（从左到右） */

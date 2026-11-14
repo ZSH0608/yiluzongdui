@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 留言板视图（查看已审核留言 + 提交留言）
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）
+ * This is the frontend guestbook page view.
  */
+
 ?>
 <div class="container">
     <h2 class="page-title">留言板</h2>

@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: NewsController.php
- * 功能  : 资讯控制器（列表/详情 + 评论）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the news list and detail controller with visual matching.
  */
+
 class NewsController extends Controller
 {
     /** 资讯列表 */

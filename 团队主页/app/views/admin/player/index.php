@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 后台球员列表视图（中文名 + 搜索 + 多行分页）
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the admin player list view.
  */
+
 $q = $q ?? '';
 $pagerBase = View::url('adminPlayer', 'index', $q !== '' ? ['q' => $q] : []);
 ?>

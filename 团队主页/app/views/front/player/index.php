@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 球员列表视图（分页）
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the player list page view.
  */
+
 ?>
 <div class="container">
     <h2 class="page-title">参赛球员（<?php echo $total; ?> 人，按身价排序）</h2>

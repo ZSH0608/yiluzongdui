@@ -1,11 +1,10 @@
 <?php
 /**
- * 文件名: admin.php
- * 功能  : 后台公共布局（AdminLTE 风格：左侧菜单 + 顶部栏 + 内容区）
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
- * 版本  : v2.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the main layout of backend admin web.
  */
+
 $menuItems = [
     '仪表盘'    => View::url('admin', 'index'),
     '团队管理'  => View::url('adminTeam', 'index'),

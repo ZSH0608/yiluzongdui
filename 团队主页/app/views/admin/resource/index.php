@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 后台资源列表视图
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the admin resource list view.
  */
+
 ?>
 <div class="admin-card">
     <div class="d-flex justify-content-between align-items-center mb-3">

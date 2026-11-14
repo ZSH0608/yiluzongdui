@@ -1,5 +1,10 @@
 <?php
-/** 何熹淳 2410721：同一筛选范围下的射正率及进球原始分钟分布。 */
+/**
+ * Team: 一路纵队
+ * Coding by 何熹淳（2410721）
+ * This is the match analysis model for shooting accuracy and goal-time charts.
+ */
+
 class MatchAnalysisModel extends Model
 {
     protected function loadSnapshot()

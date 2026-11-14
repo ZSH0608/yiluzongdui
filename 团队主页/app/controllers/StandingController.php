@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: StandingController.php
- * 功能  : 积分榜控制器
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the group standing page controller.
  */
+
 class StandingController extends Controller
 {
     /** 小组积分榜 */

@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: dashboard.php
- * 功能  : 后台首页仪表盘视图
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the admin dashboard view.
  */
+
 ?>
 <div class="row g-3">
     <?php

@@ -1,5 +1,10 @@
 <?php
-/** 已确认的队员丙资料；用于已安装数据库与新安装保持一致。 */
+/**
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the personal profile data of Yang Yujie for the team page.
+ */
+
 class YangProfile
 {
     public static function data($id = 4)

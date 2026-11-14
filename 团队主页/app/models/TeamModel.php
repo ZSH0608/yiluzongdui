@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: TeamModel.php
- * 功能  : 团队信息表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the team info model for the project team profile.
  */
+
 class TeamModel extends Model
 {
     protected $table = 'team';

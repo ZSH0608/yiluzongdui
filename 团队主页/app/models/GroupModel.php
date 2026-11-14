@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: GroupModel.php
- * 功能  : 小组表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the match group model for World Cup groups.
  */
+
 class GroupModel extends Model
 {
     protected $table = 'match_group';

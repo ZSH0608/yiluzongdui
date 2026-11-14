@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: detail.php
- * 功能  : 球队详情视图（国旗 + 信息 + 阵容卡片）
- * 团队  : 一路纵队
- * 日期  : 2026-10-04
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the nation detail and squad page view.
  */
+
 ?>
 <div class="container">
     <h2 class="page-title">

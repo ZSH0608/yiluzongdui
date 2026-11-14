@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 赛程与对阵图视图（完整淘汰赛对阵树 + 小组赛）
- * 团队  : 一路纵队
- * 日期  : 2026-10-05
+ * Team: 一路纵队
+ * Coding by 张哲宇（2412101）
+ * This is the match schedule page view with knockout bracket.
  */
+
 ?>
 <div class="container match-page">
     <h2 class="page-title">赛程与对阵图</h2>

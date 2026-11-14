@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 球队列表视图（国旗卡片，按小组）
- * 团队  : 一路纵队
- * 日期  : 2026-10-04
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the nation list page view.
  */
+
 ?>
 <div class="container">
     <h2 class="page-title">参赛球队（48 队 · 12 组）</h2>

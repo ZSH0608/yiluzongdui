@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: AdminPlayerController.php
- * 功能  : 后台球员管理（增删改查）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the admin controller for player CRUD and search.
  */
+
 class AdminPlayerController extends AdminController
 {
     /** 球员列表（分页 + 球员名/球队名搜索） */

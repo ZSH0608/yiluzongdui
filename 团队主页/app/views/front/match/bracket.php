@@ -1,6 +1,10 @@
 <?php
-/** 文件名: bracket.php；功能: 必应风格淘汰赛签表；团队: 一路纵队；日期: 2026-10-14 */
-// Mirrored bracket: the final's home/away feeder trees meet at the centre.
+/**
+ * Team: 一路纵队
+ * Coding by 张哲宇（2412101）
+ * This is the knockout bracket view.
+ */
+
 $positions = [];
 $leftColumns = [0, 200, 310, 420];
 $rightColumns = [1330, 1130, 1020, 910];

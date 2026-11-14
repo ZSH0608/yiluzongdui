@@ -1,11 +1,8 @@
 <?php
 /**
- * 文件名: database.php
- * 功能  : 数据库连接类（单例 PDO 连接）
- * 团队  : 一路纵队
- * 日期  : 2026-09-25
- * 版本  : v1.0
- * 说明  : 读取 config.php 中的数据库配置，建立并复用 PDO 连接
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the singleton PDO database connection helper.
  */
 
 class Database

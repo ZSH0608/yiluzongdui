@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: screen.php
- * 功能  : 数据大屏视图（ECharts 动态图表）
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）
+ * This is the data dashboard page (market/radar/standing by Zhang; shooting analysis by He; shared shell).
  */
+
 ?>
 <div class="container-fluid px-4">
     <h2 class="page-title">📊 世界杯数据大屏</h2>
@@ -42,7 +42,7 @@
             <div class="chart-box"><h5>📈 各小组积分榜（按积分）</h5><div id="chartStanding" class="chart" style="height:520px;"></div></div>
         </div>
         <div class="col-12 col-lg-6">
-            <div class="chart-box"><h5>🏢 赞助商行业分布</h5><div id="chartSponsor" class="chart"></div></div>
+            <div class="chart-box"><h5>🏢 赞助商行业分布（占位）</h5><div id="chartSponsor" class="chart"></div></div>
         </div>
         <div class="col-12 col-lg-6">
             <div class="chart-box"><h5>🔥 球员热度趋势（占位数据）</h5><div id="chartHeat" class="chart"></div></div>
@@ -454,13 +454,13 @@ document.addEventListener('DOMContentLoaded', function () {
             series: [{ name: d.series[0].name, type: 'bar', data: d.series[0].data, itemStyle: { color: '#0b3d2e' } }] };
     });
 
-    // 赞助商饼图
+    // 占位区块（不纳入已交付图表）
     render('chartSponsor', 'index.php?c=chart&a=sponsor', function (d) {
         return { tooltip: { trigger: 'item' }, legend: { bottom: 0 },
             series: [{ type: 'pie', radius: ['35%', '65%'], data: d.series, label: { formatter: '{b}: {c}' } }] };
     });
 
-    // 热度趋势
+    // 占位区块（不纳入已交付图表）
     render('chartHeat', 'index.php?c=chart&a=heat&player=842', function (d) {
         return { tooltip: { trigger: 'axis' }, legend: { data: ['中国热度', '全球热度'] },
             xAxis: { type: 'category', data: d.categories },
@@ -469,7 +469,7 @@ document.addEventListener('DOMContentLoaded', function () {
                      { name: '全球热度', type: 'line', smooth: true, data: d.series[1].data }] };
     });
 
-    // 赔率柱状
+    // 占位区块（不纳入已交付图表）
     render('chartOdds', 'index.php?c=chart&a=odds&match=104', function (d) {
         return { tooltip: { trigger: 'axis' }, legend: { data: ['主胜', '平局', '客胜'] },
             xAxis: { type: 'category', data: d.categories },

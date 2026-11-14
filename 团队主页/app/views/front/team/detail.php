@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: detail.php
- * 功能  : 成员详情视图
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）
+ * This is the team member detail page view.
  */
+
 ?>
 <div class="container">
     <h2 class="page-title">成员详情</h2>

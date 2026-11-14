@@ -1,11 +1,10 @@
 <?php
 /**
- * 文件名: admin_login.php
- * 功能  : 后台登录页布局
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the layout of the admin login page.
  */
+
 ?>
 <!DOCTYPE html>
 <html lang="zh-CN">

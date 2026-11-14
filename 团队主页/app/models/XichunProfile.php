@@ -1,5 +1,10 @@
 <?php
-/** 已确认的本人资料；其他成员仍由数据库维护。 */
+/**
+ * Team: 一路纵队
+ * Coding by 何熹淳（2410721）
+ * This is the personal profile data of He Xichun for the team page.
+ */
+
 class XichunProfile
 {
     public static function data($id = 2410721)

@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: TeamController.php
- * 功能  : 团队展示控制器（团队介绍 + 成员列表/详情）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the team introduction and member detail controller.
  */
+
 class TeamController extends Controller
 {
     /** 团队介绍 + 成员列表 */

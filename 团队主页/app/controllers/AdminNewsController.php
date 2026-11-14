@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: AdminNewsController.php
- * 功能  : 后台资讯管理（发布/编辑/删除）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the admin controller for news CRUD.
  */
+
 class AdminNewsController extends AdminController
 {
     /** 资讯列表 */

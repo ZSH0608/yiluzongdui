@@ -1,11 +1,8 @@
 <?php
 /**
- * 文件名: Model.php
- * 功能  : MVC 框架 —— 模型基类（M 层），封装 PDO 数据库操作
- * 团队  : 一路纵队
- * 日期  : 2026-09-25
- * 版本  : v1.0
- * 说明  : 所有数据模型继承本类，提供查询、插入、更新、删除等通用方法
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the base model with shared PDO CRUD helpers.
  */
 
 require_once APP_ROOT . '/app/config/database.php';

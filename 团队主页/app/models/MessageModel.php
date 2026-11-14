@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: MessageModel.php
- * 功能  : 留言表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）
+ * This is the guestbook message model for approved and moderated messages.
  */
+
 class MessageModel extends Model
 {
     protected $table = 'message';

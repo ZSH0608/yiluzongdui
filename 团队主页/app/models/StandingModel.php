@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: StandingModel.php
- * 功能  : 积分榜表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the standing model for group ranking tables.
  */
+
 class StandingModel extends Model
 {
     protected $table = 'standing';

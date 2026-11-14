@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: PlayerController.php
- * 功能  : 球员控制器（球员列表/详情）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the player detail controller.
  */
+
 class PlayerController extends Controller
 {
     /** 球员独立列表页已取消，跳转到球队页（球员通过球队阵容/射手榜进入） */

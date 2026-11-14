@@ -1,11 +1,8 @@
 <?php
 /**
- * 文件名: View.php
- * 功能  : MVC 框架 —— 视图辅助类（V 层），提供公共模板函数
- * 团队  : 一路纵队
- * 日期  : 2026-09-25
- * 版本  : v1.0
- * 说明  : 提供 HTML 转义、分页等视图层通用工具，视图文件中可直接调用
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）、阳雨洁（2412806）、张哲宇（2412101）
+ * This is the view helper for escaping, assets, flags, avatars, URLs and match time.
  */
 
 class View

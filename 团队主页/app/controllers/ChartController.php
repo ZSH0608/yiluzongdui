@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: ChartController.php
- * 功能  : 数据可视化控制器（ECharts JSON 接口 + 数据大屏）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）
+ * This is the data dashboard controller (standing/market/radar by Zhang; analysis by He; shared shell).
  */
+
 class ChartController extends Controller
 {
     /** 数据大屏 */
@@ -115,7 +113,7 @@ class ChartController extends Controller
         $this->json(['code' => 0, 'data' => $list]);
     }
 
-    /** 赞助商行业分布（饼图） */
+    /** 占位接口：不纳入已交付图表 */
     public function sponsor()
     {
         $sponsorModel = new SponsorModel();
@@ -132,7 +130,7 @@ class ChartController extends Controller
         ]]);
     }
 
-    /** 球员热度趋势（折线图） */
+    /** 占位接口：不纳入已交付图表 */
     public function heat()
     {
         $playerId = (int)($_GET['player'] ?? 842);
@@ -226,7 +224,7 @@ class ChartController extends Controller
         $this->json(['code' => 0, 'data' => ['indicator' => $indicator, 'series' => $series]]);
     }
 
-    /** 竞彩赔率（柱状图，按玩法对比主胜/平/客胜） */
+    /** 占位接口：不纳入已交付图表 */
     public function odds()
     {
         $matchId = (int)($_GET['match'] ?? 104);

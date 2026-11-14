@@ -1,13 +1,10 @@
 <?php
 /**
- * 文件名: Translate.php
- * 功能  : 中文翻译辅助类（大洲 / 俱乐部 / 球员姓名）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-04
- * 版本  : v1.0
- * 说明  : 数据源为英文，前台展示时调用本类翻译为中文；未收录的返回原文
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the name translation helper for players, clubs and confederations.
  */
+
 class Translate
 {
     /** 大洲中文映射 */

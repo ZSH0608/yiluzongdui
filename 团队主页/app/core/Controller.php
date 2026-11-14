@@ -1,11 +1,8 @@
 <?php
 /**
- * 文件名: Controller.php
- * 功能  : MVC 框架 —— 控制器基类（C 层）
- * 团队  : 一路纵队
- * 日期  : 2026-09-25
- * 版本  : v1.0
- * 说明  : 所有业务控制器继承本类，提供视图渲染、重定向、JSON 输出等通用能力
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the base controller with render, json and redirect helpers.
  */
 
 class Controller

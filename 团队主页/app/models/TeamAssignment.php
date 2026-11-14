@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: TeamAssignment.php
- * 功能  : 团队作业清单（扫描 data/team/ 目录，文件按「一路纵队_XX文档(学号…)」命名）
- * 团队  : 一路纵队
- * 日期  : 2026-11-13
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the team homework checklist scanned from data/team.
  */
+
 class TeamAssignment
 {
     const TEAM_NAME = '一路纵队';

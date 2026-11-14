@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: login.php
- * 功能  : 后台登录视图
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the admin login form view.
  */
+
 ?>
 <div class="login-card">
     <h2>一路纵队 · 后台登录</h2>

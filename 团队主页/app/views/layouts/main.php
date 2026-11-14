@@ -1,11 +1,10 @@
 <?php
 /**
- * 文件名: main.php
- * 功能  : 前台公共布局模板
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
- * 版本  : v2.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the main layout of frontend web.
  */
+
 $current = $_GET['c'] ?? 'home';
 $isHome  = ($current === 'home' || $current === '');
 $navItems = [

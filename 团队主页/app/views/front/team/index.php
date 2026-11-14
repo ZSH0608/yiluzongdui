@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 团队介绍视图
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the team introduction page view.
  */
+
 ?>
 <div class="container">
     <h2 class="page-title">团队介绍</h2>

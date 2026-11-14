@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: detail.php
- * 功能  : 资讯详情视图（含评论）
- * 团队  : 一路纵队
- * 日期  : 2026-10-03
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the news detail page view with comments.
  */
+
 ?>
 <div class="container">
     <h2 class="page-title"><?php echo View::e($news['title']); ?></h2>

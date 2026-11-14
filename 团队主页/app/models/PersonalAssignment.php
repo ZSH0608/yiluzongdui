@@ -1,5 +1,10 @@
 <?php
-/** 何熹淳 2410721：随仓库分发的个人作业清单，无需重新导入数据库。 */
+/**
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）、何熹淳（2410721）、阳雨洁（2412806）、张哲宇（2412101）
+ * This is the personal homework list used by the assignment download page.
+ */
+
 class PersonalAssignment
 {
     /** 个人作业编号 => 名称（与作业要求 PPT 一致） */

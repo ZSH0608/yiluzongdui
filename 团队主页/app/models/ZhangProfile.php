@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: ZhangProfile.php
- * 功能  : 队长张书晗个人资料（头像与简介覆盖，兼容已安装库）
- * 团队  : 一路纵队
- * 日期  : 2026-10-14
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the personal profile data of Zhang Shuhan for the team page.
  */
+
 class ZhangProfile
 {
     public static function data($id = 1)

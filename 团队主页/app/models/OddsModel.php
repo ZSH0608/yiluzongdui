@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: OddsModel.php
- * 功能  : 竞彩赔率快照表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is a placeholder model for betting_odds (chart not delivered).
  */
+
 class OddsModel extends Model
 {
     protected $table = 'betting_odds';

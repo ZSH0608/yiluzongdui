@@ -1,6 +1,10 @@
 <?php
-// Run with PHP 8+ and pdo_sqlite: php tests/match_analysis_test.php
-// Tests run only in SQLite memory; no project MySQL writes.
+/**
+ * Team: 一路纵队
+ * Coding by 何熹淳（2410721）
+ * This is the unit test for MatchAnalysisModel.
+ */
+
 define('APP_ROOT', dirname(__DIR__));
 require APP_ROOT . '/app/core/Model.php';
 require APP_ROOT . '/app/models/MatchAnalysisModel.php';

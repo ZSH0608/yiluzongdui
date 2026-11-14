@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: AdminUserController.php
- * 功能  : 后台管理员账号管理（增删改查）
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 张书晗（2413157）
+ * This is the admin controller for administrator accounts.
  */
+
 class AdminUserController extends AdminController
 {
     /** 管理员列表 */

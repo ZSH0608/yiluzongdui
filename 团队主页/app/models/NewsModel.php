@@ -1,12 +1,10 @@
 <?php
 /**
- * 文件名: NewsModel.php
- * 功能  : 资讯表模型
- * 团队  : 一路纵队
- * 作者  : 学号_姓名
- * 日期  : 2026-10-03
- * 版本  : v1.0
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the news model for published articles and view counts.
  */
+
 class NewsModel extends Model
 {
     protected $table = 'news';

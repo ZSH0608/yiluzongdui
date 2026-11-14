@@ -1,10 +1,10 @@
 <?php
 /**
- * 文件名: index.php
- * 功能  : 积分榜视图（参照必应世界杯积分榜：排名+国旗+球队+已赛+胜+负+平+进+失+净胜+积分）
- * 团队  : 一路纵队
- * 日期  : 2026-10-04
+ * Team: 一路纵队
+ * Coding by 阳雨洁（2412806）
+ * This is the group standing page view.
  */
+
 ?>
 <div class="container">
     <h2 class="page-title">小组积分榜</h2>

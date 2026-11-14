@@ -1,4 +1,11 @@
-<?php /* 何熹淳 2410721：射正率与进球时段，复用项目 ECharts。 */ ?>
+<?php
+/**
+ * Team: 一路纵队
+ * Coding by 何熹淳（2410721）
+ * This is the shooting accuracy and goal-time analysis panel view.
+ */
+
+ ?>
 <section class="match-analysis mb-4" aria-labelledby="analysisTitle">
     <div class="analysis-heading">
         <div><h3 id="analysisTitle">比赛统计</h3></div>
