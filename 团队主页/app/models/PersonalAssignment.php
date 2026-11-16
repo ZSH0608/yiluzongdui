@@ -17,7 +17,7 @@ class PersonalAssignment
             ['student_id' => '2413157', 'name' => '张书晗', 'role' => '队长'],
             ['student_id' => '2410721', 'name' => '何熹淳', 'role' => '队员'],
             ['student_id' => '2412806', 'name' => '阳雨洁', 'role' => '队员'],
-            ['student_id' => '待补学号', 'name' => '张哲宇', 'role' => '队员'],
+            ['student_id' => '2412101', 'name' => '张哲宇', 'role' => '队员'],
         ];
     }
 
