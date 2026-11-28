@@ -12,7 +12,7 @@ class TeamAssignment
     /** 团队作业编号 => 名称（与作业要求 PPT 一致） */
     const TITLES = [1 => '需求文档', 2 => '设计文档', 3 => '实现文档', 4 => '用户手册', 5 => '部署文档', 6 => '项目展示'];
 
-    const EXTENSIONS = ['pdf', 'ppt', 'pptx', 'doc', 'docx', 'zip'];
+    const EXTENSIONS = ['pdf', 'ppt', 'pptx', 'doc', 'docx', 'md', 'zip'];
 
     /** 学号串，如 2413157_2410721_2412806_xxxxxxx */
     public static function studentIds()
