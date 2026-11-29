@@ -1,6 +1,6 @@
 -- ============================================================
 -- 文件名 : install.sql
--- 功能   : 一路纵队团队主页 数据库初始化脚本（17 张表 + 种子数据）
+-- 功能   : 一路纵队团队主页 数据库初始化脚本（14 张表 + 种子数据）
 -- 团队   : 一路纵队
 -- 日期   : 2026-10-03
 -- 版本   : v2.0
@@ -12,6 +12,11 @@ USE `yilu_team`;
 
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS = 0;
+
+-- 清理历史占位表（若存在）
+DROP TABLE IF EXISTS `betting_odds`;
+DROP TABLE IF EXISTS `heat_record`;
+DROP TABLE IF EXISTS `sponsor`;
 
 -- ============================================================
 -- 表 1：admin 管理员表
@@ -244,60 +249,8 @@ CREATE TABLE IF NOT EXISTS `player_commercial` (
   KEY `idx_player` (`player_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='球员商业价值表';
 
--- ============================================================
--- 表 15：heat_record 讨论度记录表
--- ============================================================
-CREATE TABLE IF NOT EXISTS `heat_record` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `player_id` INT NOT NULL COMMENT '球员',
-  `nation_id` INT NOT NULL COMMENT '球队',
-  `stat_date` DATE NOT NULL COMMENT '统计日期',
-  `china_heat` DECIMAL(5,2) DEFAULT NULL COMMENT '中国热度指数',
-  `global_heat` DECIMAL(5,2) DEFAULT NULL COMMENT '全球热度指数',
-  `weibo_count` INT DEFAULT 0 COMMENT '微博热搜次数',
-  `douyin_count` INT DEFAULT 0 COMMENT '抖音热榜次数',
-  `google_trends` DECIMAL(8,2) DEFAULT NULL COMMENT 'Google Trends值',
-  `created_at` DATETIME DEFAULT CURRENT_TIMESTAMP,
-  PRIMARY KEY (`id`),
-  KEY `idx_player` (`player_id`),
-  KEY `idx_date` (`stat_date`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='讨论度记录表';
 
--- ============================================================
--- 表 16：betting_odds 竞彩赔率快照表
--- ============================================================
-CREATE TABLE IF NOT EXISTS `betting_odds` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `match_id` INT NOT NULL COMMENT '比赛',
-  `play_type` VARCHAR(10) NOT NULL COMMENT '玩法',
-  `home_odds` DECIMAL(8,3) DEFAULT NULL,
-  `draw_odds` DECIMAL(8,3) DEFAULT NULL,
-  `away_odds` DECIMAL(8,3) DEFAULT NULL,
-  `goal_line` VARCHAR(10) DEFAULT '' COMMENT '让球数',
-  `support_home` DECIMAL(5,2) DEFAULT NULL COMMENT '主胜支持率%',
-  `support_draw` DECIMAL(5,2) DEFAULT NULL,
-  `support_away` DECIMAL(5,2) DEFAULT NULL,
-  `snapshot_time` DATETIME DEFAULT NULL,
-  `created_at` DATETIME DEFAULT CURRENT_TIMESTAMP,
-  PRIMARY KEY (`id`),
-  KEY `idx_match` (`match_id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='竞彩赔率快照表';
 
--- ============================================================
--- 表 17：sponsor 赞助商表
--- ============================================================
-CREATE TABLE IF NOT EXISTS `sponsor` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `name` VARCHAR(100) NOT NULL,
-  `tier` TINYINT DEFAULT 1 COMMENT '1合作伙伴 2世界杯赞助商 3区域支持商',
-  `country` VARCHAR(50) DEFAULT '',
-  `industry` VARCHAR(50) DEFAULT '',
-  `amount_range` VARCHAR(50) DEFAULT '',
-  `contract_period` VARCHAR(50) DEFAULT '',
-  `created_at` DATETIME DEFAULT CURRENT_TIMESTAMP,
-  PRIMARY KEY (`id`),
-  KEY `idx_tier` (`tier`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='赞助商表';
 
 -- ============================================================
 -- 种子数据（手工部分）
@@ -354,28 +307,6 @@ INSERT INTO `resource` (`id`,`title`,`type`,`owner`,`file_path`,`upload_time`,`c
 (8,'个人作业2_前后台模板',2,'个人','/data/personal/个人作业2_前后台模板.pdf','2026-10-20 10:00:00',NOW()),
 (9,'个人作业3_WordPress',2,'个人','/data/personal/个人作业3_WordPress.pdf','2026-10-20 10:00:00',NOW());
 
--- 表17 sponsor：赞助商（数据来源 Brand Finance 2026 世界杯赞助报告 + FIFA 官方名单）
-INSERT INTO `sponsor` (`id`,`name`,`tier`,`country`,`industry`,`amount_range`,`contract_period`,`created_at`) VALUES
-(1,'阿迪达斯 Adidas',1,'德国','体育用品','约2亿美元/4年','2024-2027',NOW()),
-(2,'可口可乐 Coca-Cola',1,'美国','饮料','约2亿美元/4年','2024-2027',NOW()),
-(3,'现代起亚 Hyundai-Kia',1,'韩国','汽车','约2亿美元/4年','2024-2027',NOW()),
-(4,'沙特阿美 Aramco',1,'沙特阿拉伯','能源','约2亿美元/4年','2024-2027',NOW()),
-(5,'联想 Lenovo',1,'中国','科技','约2亿美元/4年','2024-2027',NOW()),
-(6,'卡塔尔航空 Qatar Airways',1,'卡塔尔','航空','约2亿美元/4年','2024-2027',NOW()),
-(7,'Visa',1,'美国','金融支付','约2亿美元/4年','2024-2027',NOW()),
-(8,'美国银行 Bank of America',2,'美国','金融','约1亿美元/4年','2024-2027',NOW()),
-(9,'百威英博 AB InBev',2,'比利时','啤酒','约1亿美元/4年','2024-2027',NOW()),
-(10,'乐事 Lay''s',2,'美国','食品','约1亿美元/4年','2024-2027',NOW()),
-(11,'海信 Hisense',2,'中国','家电','约1亿美元/4年','2024-2027',NOW()),
-(12,'麦当劳 McDonald''s',2,'美国','餐饮','约1亿美元/4年','2024-2027',NOW()),
-(13,'蒙牛 Mengniu',2,'中国','乳制品','约1亿美元/4年','2024-2027',NOW()),
-(14,'联合利华 Unilever',2,'英国/荷兰','快消','约1亿美元/4年','2024-2027',NOW()),
-(15,'Verizon',2,'美国','电信','约1亿美元/4年','2024-2027',NOW()),
-(16,'爱彼迎 Airbnb',3,'美国','旅游住宿','约5000万美元/4年','2024-2027',NOW()),
-(17,'美国航空 American Airlines',3,'美国','航空','约5000万美元/4年','2024-2027',NOW()),
-(18,'帝亚吉欧 Diageo',3,'英国','酒类','约5000万美元/4年','2024-2027',NOW()),
-(19,'DoorDash',3,'美国','外卖','约5000万美元/4年','2024-2027',NOW()),
-(20,'Kraken',3,'美国','加密货币','约5000万美元/4年','2024-2027',NOW());
 
 -- 表14 player_commercial：球员商业价值（数据来源 Forbes/Sportico/SportsPro，手工整理）
 INSERT INTO `player_commercial` (`id`,`player_id`,`off_field_income`,`marketability_score`,`social_followers`,`source`,`stat_year`,`created_at`) VALUES
@@ -390,74 +321,7 @@ INSERT INTO `player_commercial` (`id`,`player_id`,`off_field_income`,`marketabil
 (9,747,1200.00,90.00,5000,'Sportico/SportsPro',2026,NOW()),
 (10,1047,6500.00,92.00,64000,'Sportico/SportsPro',2026,NOW());
 
--- ============================================================
--- 以下为自动生成的赛事/热度/赔率数据（追加）
--- ============================================================
--- 表15 heat_record 讨论度（占位/模拟数据，真实值需运行采集脚本）
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (842,33,'2026-06-11',45,35,0,2,26.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (842,33,'2026-06-16',44,42,5,0,35.6,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (842,33,'2026-06-21',58,61,0,4,48.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (842,33,'2026-06-26',53,50,0,1,38.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (842,33,'2026-07-01',67,56,4,1,46.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (842,33,'2026-07-06',75,79,3,1,63.2,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (842,33,'2026-07-11',80,76,0,1,62.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (842,33,'2026-07-16',83,84,2,1,65.2,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (842,33,'2026-07-19',95,90,0,0,72.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (946,37,'2026-06-11',39,46,2,4,35.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (946,37,'2026-06-16',56,42,5,3,34.6,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (946,37,'2026-06-21',51,59,0,4,46.2,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (946,37,'2026-06-26',69,64,4,1,53.2,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (946,37,'2026-07-01',63,60,5,1,51.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (946,37,'2026-07-06',72,67,1,0,53.6,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (946,37,'2026-07-11',78,85,5,2,66.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (946,37,'2026-07-16',85,88,1,2,72.4,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (946,37,'2026-07-19',96,85,4,1,69.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (919,36,'2026-06-11',52,45,1,3,36.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (919,36,'2026-06-16',51,61,1,2,51.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (919,36,'2026-06-21',65,51,1,0,43.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (919,36,'2026-06-26',64,68,2,0,52.4,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (919,36,'2026-07-01',74,72,1,3,57.6,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (919,36,'2026-07-06',81,82,1,2,63.6,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (919,36,'2026-07-11',80,91,4,2,74.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (919,36,'2026-07-16',92,93,4,3,73.4,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (919,36,'2026-07-19',92,90,4,3,69.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1154,45,'2026-06-11',56,42,0,1,35.6,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1154,45,'2026-06-16',52,60,4,0,48.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1154,45,'2026-06-21',62,67,4,2,54.6,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1154,45,'2026-06-26',75,59,5,0,49.2,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1154,45,'2026-07-01',76,73,5,2,55.4,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1154,45,'2026-07-06',78,84,1,3,64.2,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1154,45,'2026-07-11',91,85,4,1,69.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1154,45,'2026-07-16',87,92,5,4,74.6,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1154,45,'2026-07-19',95,93,2,1,75.4,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (747,29,'2026-06-11',59,60,0,4,47.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (747,29,'2026-06-16',60,50,0,2,43.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (747,29,'2026-06-21',71,65,1,0,50.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (747,29,'2026-06-26',74,64,0,3,54.2,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (747,29,'2026-07-01',72,85,1,1,70.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (747,29,'2026-07-06',84,91,1,2,73.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (747,29,'2026-07-11',96,93,1,4,77.4,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (747,29,'2026-07-16',100,92,5,2,73.6,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (747,29,'2026-07-19',100,100,3,4,80.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1047,41,'2026-06-11',51,54,1,0,42.2,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1047,41,'2026-06-16',56,71,4,1,57.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1047,41,'2026-06-21',65,59,0,0,45.2,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1047,41,'2026-06-26',69,66,2,0,53.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1047,41,'2026-07-01',77,79,5,3,61.2,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1047,41,'2026-07-06',88,81,5,4,65.8,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1047,41,'2026-07-11',93,90,3,3,70.0,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1047,41,'2026-07-16',93,92,5,3,72.6,NOW());
-INSERT INTO `heat_record` (`player_id`,`nation_id`,`stat_date`,`china_heat`,`global_heat`,`weibo_count`,`douyin_count`,`google_trends`,`created_at`) VALUES (1047,41,'2026-07-19',100,100,3,0,82.0,NOW());
 
--- 表16 betting_odds 竞彩赔率（占位/模拟数据，真实值需运行体彩采集脚本）
-INSERT INTO `betting_odds` (`match_id`,`play_type`,`home_odds`,`draw_odds`,`away_odds`,`goal_line`,`support_home`,`support_draw`,`support_away`,`snapshot_time`,`created_at`) VALUES (104,'had',2.40,3.10,2.90,'',39.8,31.46,25.91,'2026-07-18 12:00:00',NOW());
-INSERT INTO `betting_odds` (`match_id`,`play_type`,`home_odds`,`draw_odds`,`away_odds`,`goal_line`,`support_home`,`support_draw`,`support_away`,`snapshot_time`,`created_at`) VALUES (104,'hhad',2.40,3.10,2.90,'',40.92,33.01,26.64,'2026-07-18 12:00:00',NOW());
-INSERT INTO `betting_odds` (`match_id`,`play_type`,`home_odds`,`draw_odds`,`away_odds`,`goal_line`,`support_home`,`support_draw`,`support_away`,`snapshot_time`,`created_at`) VALUES (104,'crs',2.40,3.10,2.90,'',32.87,30.36,27.1,'2026-07-18 12:00:00',NOW());
-INSERT INTO `betting_odds` (`match_id`,`play_type`,`home_odds`,`draw_odds`,`away_odds`,`goal_line`,`support_home`,`support_draw`,`support_away`,`snapshot_time`,`created_at`) VALUES (104,'ttg',2.40,3.10,2.90,'',32.75,29.63,38.12,'2026-07-18 12:00:00',NOW());
-INSERT INTO `betting_odds` (`match_id`,`play_type`,`home_odds`,`draw_odds`,`away_odds`,`goal_line`,`support_home`,`support_draw`,`support_away`,`snapshot_time`,`created_at`) VALUES (104,'hafu',2.40,3.10,2.90,'',31.13,33.08,37.84,'2026-07-18 12:00:00',NOW());
-INSERT INTO `betting_odds` (`match_id`,`play_type`,`home_odds`,`draw_odds`,`away_odds`,`goal_line`,`support_home`,`support_draw`,`support_away`,`snapshot_time`,`created_at`) VALUES (1,'had',1.7,3.32,3.35,'',30.3,21.4,35.07,'2026-06-10 12:00:00',NOW());
-INSERT INTO `betting_odds` (`match_id`,`play_type`,`home_odds`,`draw_odds`,`away_odds`,`goal_line`,`support_home`,`support_draw`,`support_away`,`snapshot_time`,`created_at`) VALUES (2,'had',1.97,3.13,3.2,'',47.29,33.54,23.29,'2026-06-10 12:00:00',NOW());
-INSERT INTO `betting_odds` (`match_id`,`play_type`,`home_odds`,`draw_odds`,`away_odds`,`goal_line`,`support_home`,`support_draw`,`support_away`,`snapshot_time`,`created_at`) VALUES (3,'had',1.5,3.11,4.32,'',45.7,24.28,33.93,'2026-06-10 12:00:00',NOW());
 -- ============================================================
 -- 种子数据：2026 世界杯赛事数据（自动生成）
 -- 数据来源: https://github.com/mominullptr/FIFA-World-Cup-2026-Dataset
@@ -2262,6 +2126,3 @@ ALTER TABLE `goal` ADD CONSTRAINT `fk_goal_nation` FOREIGN KEY (`nation_id`) REF
 ALTER TABLE `news` ADD CONSTRAINT `fk_news_author` FOREIGN KEY (`author_id`) REFERENCES `admin`(`id`);
 ALTER TABLE `comment` ADD CONSTRAINT `fk_comment_news` FOREIGN KEY (`news_id`) REFERENCES `news`(`id`);
 ALTER TABLE `player_commercial` ADD CONSTRAINT `fk_commercial_player` FOREIGN KEY (`player_id`) REFERENCES `player`(`id`);
-ALTER TABLE `heat_record` ADD CONSTRAINT `fk_heat_player` FOREIGN KEY (`player_id`) REFERENCES `player`(`id`);
-ALTER TABLE `heat_record` ADD CONSTRAINT `fk_heat_nation` FOREIGN KEY (`nation_id`) REFERENCES `nation`(`id`);
-ALTER TABLE `betting_odds` ADD CONSTRAINT `fk_odds_match` FOREIGN KEY (`match_id`) REFERENCES `match`(`id`);

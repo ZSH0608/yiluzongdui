@@ -1,86 +1,75 @@
 # 一路纵队 · 团队主页（课程设计）
 
-> 南开大学《互联网数据库开发》课程设计 —— PHP + MySQL + MVC 团队项目
+南开大学《互联网数据库开发》—— PHP + MySQL + 原生 MVC 世界杯主题站点。
 
-## 2026-10-07 图表与页面更新（何熹淳）
+## 项目结构
 
-“数据大屏”顶部新增球队射正率、进球原始分钟分布，支持赛事阶段和小组筛选、悬停原始次数、明细表及数据覆盖提示。此前的修订方案图与实测截图位于 `docs/`，统计口径和测试边界见 [图表接入说明](docs/图表接入说明.txt)。
-
-直接拉取即可使用，不需要重新导入数据库。射门统计使用固定版本的本地快照，并与当前比赛日期、主客队及比分核对；进球分布查询当前数据库。没有把方案图的虚拟数值写入数据库。首页补齐足球封面，已授权的球员照片及其来源见 `public/assets/images/players/ATTRIBUTION.md`，未匹配球员显示内置备用头像。
-
-模型检查：`php tests/match_analysis_test.php`（需要 PHP 8+ 和 `pdo_sqlite`，仅操作内存测试库）。
-
-## 一、项目简介
-
-本仓库为「一路纵队」团队的课程设计项目，主题为**世界杯**。项目包含：
-
-- **前台**：团队及个人展示、留言板、世界杯赛事数据可视化等
-- **后台**：团队/个人信息编辑、资讯发布、赛事数据管理等
-- **数据库**：> 10 张数据表（`data/install.sql`）
-- **动态图形**：使用 ECharts / Chart.js 展示数据
-
-## 二、目录结构
-
-```
+```text
 团队主页/
-├── public/                 # Web 根目录（对外访问入口）
-│   ├── index.php           # 统一入口（前端控制器）
-│   └── assets/             # 静态资源 css/js/图片/上传文件（含48支参赛球队国旗）
-├── app/                    # 应用代码
-│   ├── config/             # 配置（数据库连接等）
-│   ├── core/               # 框架核心（App/Controller/Model/View）
-│   ├── controllers/        # 控制器层（C）
-│   ├── models/             # 模型层（M）
-│   └── views/              # 视图层（V）
-│       ├── front/          # 前台视图
-│       ├── admin/          # 后台视图
-│       └── layouts/        # 公共布局
-├── data/                   # 作业要求目录
-│   ├── install.sql         # 数据库初始化脚本
-│   ├── team/               # 团队作业：一路纵队_XX文档(学号1_学号2_学号3_学号4).pdf
-│   └── personal/           # 个人作业：每人一个「学号_姓名」文件夹，内含 作业N(学号_姓名).zip
-└── database/               # 数据库相关说明
+├── install.sh / install.ps1   # 一键部署
+├── public/                    # Web 根目录（对外唯一入口）
+│   ├── index.php              # 前端控制器入口
+│   └── assets/                # 静态资源（样式、脚本、国旗、球员照片）
+├── app/
+│   ├── config/                # config.example.php → 本机 config.php（不入库）
+│   ├── core/                  # App / Controller / Model / View / Database
+│   ├── controllers/           # 前后台控制器
+│   ├── models/                # 数据访问
+│   └── views/                 # front / admin / layouts
+├── data/
+│   ├── install.sql            # 14 张表 + 种子数据
+│   ├── team/                  # 团队文档、PPT、Tower 截图
+│   ├── personal/              # 个人作业 zip
+│   └── analysis/              # 大屏统计快照
+├── database/                  # 数据来源与种子构建说明
+├── docs/                      # 图表等修订说明
+├── tests/                     # 测试脚本
+└── tools/                     # 辅助脚本（含 write_config.php）
 ```
 
-## 三、运行环境
+### 主要模块
 
-| 组件 | 版本 |
+| 模块 | 说明 |
 |------|------|
-| PHP | ≥ 8.0 |
-| MySQL | 8.x |
-| Web 服务器 | Apache / Nginx / PHP 内置服务器 |
+| 前台 | 首页、球队、球员、赛程/对阵、积分榜、射手榜、数据大屏、资讯、留言、作业下载 |
+| 后台 | 管理员登录后维护球队/球员/赛程/积分/资讯/留言等 |
+| 数据库 | `admin` `team` `member` `nation` `player` `match_group` `match` `standing` `goal` `news` `message` `comment` `resource` `player_commercial` |
 
-## 四、本地启动
+## 一键部署
+
+### 环境
+
+- PHP ≥ 8.0，扩展：`pdo_mysql`
+- MySQL 8.x，命令行可执行 `mysql`
+
+### macOS / Linux
 
 ```bash
-# 进入 public 目录，用 PHP 内置服务器启动
-cd 团队主页/public
+cd 团队主页
+bash install.sh
+cd public && php -S 127.0.0.1:8000
+```
+
+### Windows
+
+```powershell
+cd 团队主页
+Set-ExecutionPolicy -Scope Process Bypass
+.\install.ps1
+cd public
 php -S 127.0.0.1:8000
-
-# 浏览器访问
-# 首页:    http://127.0.0.1:8000/index.php
-# 指定路由: http://127.0.0.1:8000/index.php?c=home&a=index
 ```
 
-首次使用需先导入数据库：
+脚本会：检查环境 → 生成 `app/config/config.php`（已存在则不覆盖）→ 导入 `data/install.sql` → 冒烟检查。
 
-```bash
-mysql -u root -p < data/install.sql
-```
+- 前台：http://127.0.0.1:8000/index.php  
+- 后台：http://127.0.0.1:8000/index.php?c=admin&a=login  
+- 默认账号：`admin` / `admin123`
 
-## 五、编码规范（作业硬性要求）
+生产环境请将站点根目录指向本目录下的 `public/`。详细说明见 `data/team/` 中的《部署文档》《用户手册》。
 
-1. **统一命名规范**
-   - 类名：大驼峰 `HomeController`
-   - 方法名：小驼峰 `getUserList`
-   - 变量：小驼峰 `$userName`
-   - 数据库表：小写下划线 `team_member`
-   - 数据库字段：小写下划线 `user_id`
-2. **每个 PHP 文件加注释头**（文件顶部统一块注释：文件名/功能/团队/日期/版本）
-3. **MVC 分层**：每个组员至少编写 Model / View / Controller 三层各一个文件
+## 编码约定
 
-## 六、团队协作
-
-- 代码版本控制：Git（本仓库）
-- 项目管理：Trello / Tower
-- 分工记录：见《实现文档》
+- 类名大驼峰、方法/变量小驼峰；数据表与字段小写下划线  
+- 每个 PHP 文件保留团队注释头  
+- MVC 分层：业务走 Controller → Model → View  

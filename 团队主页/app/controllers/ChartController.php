@@ -113,49 +113,6 @@ class ChartController extends Controller
         $this->json(['code' => 0, 'data' => $list]);
     }
 
-    /** 占位接口：不纳入已交付图表 */
-    public function sponsor()
-    {
-        $sponsorModel = new SponsorModel();
-        $rows = $sponsorModel->getIndustryStats();
-        $categories = [];
-        $data = [];
-        foreach ($rows as $r) {
-            $categories[] = $r['industry'];
-            $data[] = ['name' => $r['industry'], 'value' => (int)$r['cnt']];
-        }
-        $this->json(['code' => 0, 'data' => [
-            'categories' => $categories,
-            'series'     => $data,
-        ]]);
-    }
-
-    /** 占位接口：不纳入已交付图表 */
-    public function heat()
-    {
-        $playerId = (int)($_GET['player'] ?? 842);
-        $heatModel = new HeatModel();
-        $rows = $heatModel->getByPlayer($playerId);
-        $playerModel = new PlayerModel();
-        $player = $playerModel->findById($playerId);
-        $categories = [];
-        $china = [];
-        $global = [];
-        foreach ($rows as $r) {
-            $categories[] = $r['stat_date'];
-            $china[] = (float)$r['china_heat'];
-            $global[] = (float)$r['global_heat'];
-        }
-        $this->json(['code' => 0, 'data' => [
-            'title'      => $player ? $player['name'] : '球员',
-            'categories' => $categories,
-            'series'     => [
-                ['name' => '中国热度', 'data' => $china],
-                ['name' => '全球热度', 'data' => $global],
-            ],
-        ]]);
-    }
-
     /** 球队实力雷达图（默认空；由前端传入 ids 后绘制对比） */
     public function radar()
     {
@@ -222,31 +179,5 @@ class ChartController extends Controller
             ];
         }
         $this->json(['code' => 0, 'data' => ['indicator' => $indicator, 'series' => $series]]);
-    }
-
-    /** 占位接口：不纳入已交付图表 */
-    public function odds()
-    {
-        $matchId = (int)($_GET['match'] ?? 104);
-        $oddsModel = new OddsModel();
-        $rows = $oddsModel->getByMatch($matchId);
-        $categories = [];
-        $home = [];
-        $draw = [];
-        $away = [];
-        foreach ($rows as $r) {
-            $categories[] = strtoupper($r['play_type']);
-            $home[] = (float)$r['home_odds'];
-            $draw[] = (float)$r['draw_odds'];
-            $away[] = (float)$r['away_odds'];
-        }
-        $this->json(['code' => 0, 'data' => [
-            'categories' => $categories,
-            'series'     => [
-                ['name' => '主胜', 'data' => $home],
-                ['name' => '平局', 'data' => $draw],
-                ['name' => '客胜', 'data' => $away],
-            ],
-        ]]);
     }
 }

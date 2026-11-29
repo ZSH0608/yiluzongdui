@@ -1,67 +1,86 @@
-# 互联网数据库开发 —— 作业总览
+# 一路纵队 · 互联网数据库开发
 
-> 南开大学《互联网数据库开发》课程 · 队长工作台
-> 团队：**一路纵队** ｜ 提交截止：**2026-11-30** 前发送至 `nkdbis_homework@163.com`
+南开大学《互联网数据库开发》课程设计仓库。团队：**一路纵队**（张书晗 2413157、何熹淳 2410721、阳雨洁 2412806、张哲宇 2412101）。主题：2026 世界杯数据平台（PHP + MySQL + 原生 MVC）。
 
 ## 一、仓库结构
 
-团队成员：张书晗（队长，2413157）、何熹淳（2410721）、阳雨洁（2412806）、张哲宇（2412101）。
-
-```
+```text
 yiluzongdui/
-├── 互联网数据库开发所有作业.pdf     # 作业要求（原始 PDF）
-└── 团队主页/                        # 课程设计 PHP + MySQL + MVC 项目（项目根目录）
-    ├── app/                         # MVC 代码：models / views / controllers + core 框架
-    ├── public/                      # Web 根目录（index.php 统一入口 + 静态资源）
-    ├── data/                        # ★ 作业要求目录
-    │   ├── install.sql              # 数据库抽取的 SQL 文件
-    │   ├── team/                    # 团队作业文档 / PPT / Tower 截图
-    │   ├── personal/                # 所有个人作业，每人一个文件夹
-    │   │   ├── 2413157_张书晗/      # 作业1/2/3(2413157_张书晗).zip
-    │   │   ├── 2410721_何熹淳/      # 作业1/2/3(2410721_何熹淳).zip
-    │   │   ├── 2412806_阳雨洁/
-    │   │   └── 2412101_张哲宇/
-    │   └── analysis/                # 图表用的统计快照（程序数据）
-    ├── database/                    # 种子数据脚本与数据来源
-    ├── docs/ tests/ tools/          # 修订说明 / 测试 / 数据采集脚本
-    └── install.sh                   # 一键部署脚本
+├── README.md                         # 本说明（结构 + 一键部署）
+├── 互联网数据库开发所有作业.pdf       # 课程作业要求（如有）
+└── 团队主页/                         # ★ 课程设计项目根目录（在此执行部署）
+    ├── install.sh / install.ps1      # 一键部署脚本（macOS·Linux / Windows）
+    ├── public/                       # Web 根目录（对外访问入口）
+    │   ├── index.php                 # 统一入口
+    │   └── assets/                   # CSS / JS / 国旗 / 球员图片等静态资源
+    ├── app/
+    │   ├── config/                   # 配置：config.example.php（模板）→ config.php（本机，不入库）
+    │   ├── core/                     # 框架核心：路由 / Controller / Model / View / Database
+    │   ├── controllers/              # 控制器（前后台）
+    │   ├── models/                   # 数据模型
+    │   └── views/                    # 视图（front / admin / layouts）
+    ├── data/
+    │   ├── install.sql               # 建库建表 + 种子数据（14 张表）
+    │   ├── team/                     # 团队作业：需求/设计/实现/用户/部署文档、PPT、截图
+    │   ├── personal/                 # 个人作业：学号_姓名/作业N(学号_姓名).zip
+    │   └── analysis/                 # 数据大屏统计快照
+    ├── database/                     # 种子脚本与数据来源说明
+    ├── docs/                         # 项目内修订说明（非根目录 docs）
+    ├── tests/                        # 简单测试脚本
+    └── tools/                        # 采集/生成辅助脚本（含 write_config.php）
 ```
 
-网站「作业下载」页（`index.php?c=resource`）会自动列出 `data/team/` 与 `data/personal/` 中的文件并提供下载链接。
+作业下载页：`index.php?c=resource`，自动扫描 `data/team/` 与 `data/personal/`。
 
-## 二、作业清单速览
+## 二、各目录/文件作用（摘要）
 
-| 类型 | 作业 | 关键要求 | 对应文档 |
-|------|------|----------|----------|
-| 个人1 | Web前端初探 | GET/POST 请求抓包、jQuery 触发事件(≥3条)、浏览器插件 | `作业1_*` |
-| 个人2 | Web前端设计 | Axure 设计页面、选前台+后台模板 | `作业2_*` |
-| 个人3 | 开源建站 | 安装 WordPress + 记录步骤 + 设计布局 | `作业3_*` |
-| 团队 | 课程设计 | 团队主页(前后台) + 数据库>10表 + 动态图形 | `课程设计_*`、`团队主页_*` |
+| 路径 | 作用 |
+|------|------|
+| `团队主页/public/` | 唯一应对外暴露的 Web 根；静态资源与 `index.php` |
+| `团队主页/app/` | MVC 业务代码与本机数据库配置 |
+| `团队主页/data/install.sql` | 初始化数据库（导入后即可运行） |
+| `团队主页/data/team/` | 团队文档与展示材料，供网站下载 |
+| `团队主页/data/personal/` | 四人个人作业压缩包 |
+| `团队主页/install.sh` / `install.ps1` | 一键检查环境、生成配置、导入 SQL、冒烟自检 |
 
-## 三、技术栈（课程明确要求 PHP + MySQL + MVC）
+## 三、一键部署
 
-- **语言/框架**：原生 PHP（自写 MVC，见 `团队主页/app/core/`）
-- **数据库**：MySQL 8.4（本机 `127.0.0.1:3306`，root / `你的MySQL密码`）
-- **前端**：HTML/CSS/JS + jQuery + Bootstrap + ECharts（动态图形）
-- **版本控制**：Git（`团队主页/` 已初始化仓库）
-- **建站工具**：WordPress 7.1.2（已装，见 `个人作业3-WordPress/`）
+前置：本机已安装 **PHP ≥ 8.0（含 pdo_mysql）** 与 **MySQL 8.x**，且命令行能执行 `php`、`mysql`。
 
-## 四、本机环境一览
+### macOS / Linux
 
-| 组件 | 版本 | 状态 |
-|------|------|------|
-| PHP | 8.5.11 (Homebrew) | ✅ 已装 |
-| MySQL | 8.4.0 | ✅ 运行中 |
-| Apache | 2.4.62 | ✅ 系统自带 |
-| Git | 2.39.5 | ✅ |
-| Composer | 2.10.3 | ✅ 已装 |
-| WP-CLI | 2.12.0 | ✅ 已装 |
-| Node.js | 24.10.0 | ✅ |
-| WordPress | 7.1.2 (中文) | ✅ 已装 |
+```bash
+cd 团队主页
+bash install.sh
+```
 
-## 五、下一步（队长待办）
+按提示输入 MySQL 主机 / 端口 / 库名 / 用户 / 密码。成功后：
 
-1. 确认团队最终主题与队名（暂定「一路纵队」/ 世界杯主题）
-2. 定稿数据库 13 张表结构 → 填充 `团队主页/data/install.sql`
-3. 分工：每人至少写 Model / View / Controller 三层各一个文件
-4. 撰写需求/设计/实现/用户/部署文档 + 项目展示 PPT
+```bash
+cd public
+php -S 127.0.0.1:8000
+```
+
+### Windows PowerShell
+
+```powershell
+cd 团队主页
+Set-ExecutionPolicy -Scope Process Bypass
+.\install.ps1
+cd public
+php -S 127.0.0.1:8000
+```
+
+### 访问地址
+
+| 页面 | URL |
+|------|-----|
+| 前台首页 | http://127.0.0.1:8000/index.php |
+| 后台登录 | http://127.0.0.1:8000/index.php?c=admin&a=login |
+| 默认管理员 | `admin` / `admin123`（登录后请修改） |
+
+更细的参数、手动部署与生产环境说明见：
+
+- `团队主页/data/team/一路纵队_部署文档(...).md`
+- `团队主页/data/team/一路纵队_用户手册(...).md`
+- `团队主页/README.md`
