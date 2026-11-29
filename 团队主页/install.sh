@@ -163,7 +163,7 @@ cat <<EOF
 访问:
   前台  http://127.0.0.1:8000/index.php
   后台  http://127.0.0.1:8000/index.php?c=admin&a=login
-  默认管理员  admin / admin123（登录后请修改）
+  默认管理员  用户名与密码均为成员学号（如 2413157 / 2413157）
 
 生产环境请将 Web 根目录指向:
   $ROOT_DIR/public

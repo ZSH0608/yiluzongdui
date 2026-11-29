@@ -256,9 +256,12 @@ CREATE TABLE IF NOT EXISTS `player_commercial` (
 -- 种子数据（手工部分）
 -- ============================================================
 
--- 表1 admin：默认管理员 admin / admin123（登录后请修改密码）
+-- 表1 admin：四人账号与密码均为本人学号（password_hash）
 INSERT INTO `admin` (`id`,`username`,`password`,`real_name`,`role`,`status`,`created_at`) VALUES
-(1,'admin','$2y$12$tnUYfZ0r7d4CTx7kGkuhVOTf8JWWejC3VcKkVsrLrHoykYQEistTq','管理员',1,1,NOW());
+(1,'2413157','$2y$12$u35LhjqDzUQ5iRgYbGDbwu6RALyL9x77zPEM63KK1tDosmtgfpPri','张书晗',1,1,NOW()),
+(2,'2410721','$2y$12$vgcLJi96KWZ6OLDseZW2BOUeNL4Ex5g0yZ1PXfysqfUGWBLtYoXTq','何熹淳',1,1,NOW()),
+(3,'2412101','$2y$12$DR37Cd5LFPqjj7ZEzr9pD.zVjNUyaxwcvT7ZBYiNAa8HXWCKvWZCS','张哲宇',1,1,NOW()),
+(4,'2412806','$2y$12$tpY2hCq/9oKJwNN4Ya3dzux57Nxd8pIazO/evSsE6.3uG/2qmF/WC','阳雨洁',1,1,NOW());
 
 -- 表2 team：团队信息
 INSERT INTO `team` (`id`,`team_name`,`slogan`,`logo`,`description`,`founded_at`,`created_at`) VALUES
