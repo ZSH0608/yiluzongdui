@@ -10,7 +10,8 @@
 | 4 | 用户手册 | `一路纵队_用户手册(2413157_2410721_2412806_2412101).pdf` |
 | 5 | 部署文档 | `一路纵队_部署文档(2413157_2410721_2412806_2412101).pdf` |
 | 6 | 项目展示PPT | `一路纵队_项目展示_批注修订版_v2.pptx` |
+| 7 | 演示视频 | `演示.mp4` |
 
-支持的格式：pdf / ppt / pptx / doc / docx / md / zip。下载入口：导航作业下载（`index.php?c=resource`）。
+支持的格式：pdf / ppt / pptx / doc / docx / md / zip / mp4。下载入口：导航作业下载（`index.php?c=resource`）。
 
 本目录另含实现文档配套 Tower 截图（tower1.png–tower3.png）与设计文档用 ER 图源文件；五份作业正文以 PDF 提交。

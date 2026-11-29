@@ -94,6 +94,7 @@ class ResourceController extends Controller
             'doc'  => 'application/msword',
             'docx' => 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
             'md'   => 'text/markdown; charset=utf-8',
+            'mp4'  => 'video/mp4',
         ];
         $ext = strtolower(pathinfo($filename, PATHINFO_EXTENSION));
         header('Content-Type: ' . ($types[$ext] ?? 'application/octet-stream'));
