@@ -13,4 +13,4 @@
 
 支持的格式：pdf / ppt / pptx / doc / docx / md / zip。下载入口：导航「作业下载」（`index.php?c=resource`）。
 
-> 需求、设计、实现、用户手册、部署五份文档同时以 Markdown 副本放在本目录，供网站直接下载；原始版本见仓库根目录 `docs/`。
+> 需求、设计、实现、用户手册、部署五份 Markdown 与项目展示 PPT、实现文档配套截图（`tower1.png`–`tower3.png`）均放在本目录，供网站直接下载与本地预览。
